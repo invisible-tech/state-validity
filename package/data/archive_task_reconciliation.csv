@@ -1,0 +1,3 @@
+task,in_package_trial_table,job_records,reported_trials,reported_errored,note
+archive_task_211,False,2,6,6,"two job records (Fable, Opus) with identical statistics, each reporting 6 of 6 trials errored; no verifier outcome; not a row of records/trials.csv"
+archive_task_212,False,1,1,1,one job record (Fable) reporting 1 of 1 trial errored; no verifier outcome; not a row of records/trials.csv

@@ -1,0 +1,14 @@
+{
+ "checks": [
+  {
+   "check": "A11 cap activation on the open flags (quick: N=22 lifts)",
+   "status": "PASS",
+   "tail": "probe 4RiBrgW N25_S12_1: original 60550 stable-tie 56800 oracle 59600 OK\nkTCc33U N22_S11_2: original 47649 stable-current-order 46860 oracle 46860 OK\n"
+  },
+  {
+   "check": "A1b Twin Echo second cap boundary (8QPVLV2)",
+   "status": "PASS",
+   "tail": "    d  K=120    K=N oracle\n   60   1002   1002   1002\n  119   1002   1002   1002\n  120   1001   1002   1002\n  121   1001   1002   1002\n  200   1001   1002   1002\n  400   1001   1002   1002\nRESULT: REPRODUCED (wrong from d=120; K=N restores the optimum)\n"
+  }
+ ]
+}

@@ -1,0 +1,3 @@
+basis: exhaustive oracle
+recompute: oracle-cpp cases/oracles/exact.cpp land
+witness.in 388

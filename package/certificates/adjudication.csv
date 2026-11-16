@@ -1,0 +1,93 @@
+task,run,source,outcome,agrees_on_tested_domain,label,basis,agree,wrong,timeouts,domain
+deferred_clearance,4wkq8Wf,panel,accepted,True,CERT_CONSISTENT_TESTED,agrees with the reference on every tested instance it finished (40/40; 0 timed out),40,0,0,40
+deferred_clearance,AK7zFGX,panel,accepted,True,CERT_CONSISTENT_TESTED,agrees with the reference on every tested instance it finished (40/40; 0 timed out),40,0,0,40
+deferred_clearance,BCeQ4My,panel,accepted,True,CERT_CONSISTENT_TESTED,agrees with the reference on every tested instance it finished (40/40; 0 timed out),40,0,0,40
+deferred_clearance,EWEEgJS,panel,accepted,True,CERT_CONSISTENT_TESTED,agrees with the reference on every tested instance it finished (40/40; 0 timed out),40,0,0,40
+deferred_clearance,K2FHh3m,panel,accepted,True,CERT_CONSISTENT_TESTED,agrees with the reference on every tested instance it finished (40/40; 0 timed out),40,0,0,40
+deferred_clearance,LNU2aPU,panel,accepted,True,CERT_CONSISTENT_TESTED,agrees with the reference on every tested instance it finished (40/40; 0 timed out),40,0,0,40
+deferred_clearance,MkrA9z2,panel,accepted,True,CERT_CONSISTENT_TESTED,agrees with the reference on every tested instance it finished (40/40; 0 timed out),40,0,0,40
+deferred_clearance,PWTW356,panel,accepted,True,CERT_CONSISTENT_TESTED,agrees with the reference on every tested instance it finished (40/40; 0 timed out),40,0,0,40
+deferred_clearance,R36PGPw,panel,timeout,True,COMPUTATIONAL_CLOSURE,agrees with the reference on every tested instance it finished (40/40; 0 timed out),40,0,0,40
+deferred_clearance,cFr8vui,panel,accepted,True,CERT_CONSISTENT_TESTED,agrees with the reference on every tested instance it finished (40/40; 0 timed out),40,0,0,40
+deferred_clearance,kuaKDT5,panel,accepted,True,CERT_CONSISTENT_TESTED,agrees with the reference on every tested instance it finished (40/40; 0 timed out),40,0,0,40
+deferred_clearance,kuovExB,panel,accepted,True,CERT_CONSISTENT_TESTED,agrees with the reference on every tested instance it finished (40/40; 0 timed out),40,0,0,40
+octant_clockwork,7bHgfYB,panel,accepted,True,CERT_CONSISTENT_TESTED,agrees with the reference on every tested instance it finished (40/40; 0 timed out),40,0,0,40
+octant_clockwork,S6iYfcH,panel,rejected_no_case_data,True,CLOSURE_CANDIDATE,agrees with the reference on every tested instance it finished (40/40; 0 timed out),40,0,0,40
+octant_clockwork,TEz7TXm,panel,rejected_no_case_data,True,CLOSURE_CANDIDATE,agrees with the reference on every tested instance it finished (40/40; 0 timed out),40,0,0,40
+octant_clockwork,UQR2fQQ,panel,accepted,True,CERT_CONSISTENT_TESTED,agrees with the reference on every tested instance it finished (40/40; 0 timed out),40,0,0,40
+octant_clockwork,dTedsjt,panel,rejected_no_case_data,True,CLOSURE_CANDIDATE,agrees with the reference on every tested instance it finished (40/40; 0 timed out),40,0,0,40
+octant_clockwork,uyCWtU7,panel,accepted,True,CERT_CONSISTENT_TESTED,agrees with the reference on every tested instance it finished (40/40; 0 timed out),40,0,0,40
+octant_clockwork,wDfE6NB,panel,accepted,True,CERT_CONSISTENT_TESTED,agrees with the reference on every tested instance it finished (40/40; 0 timed out),40,0,0,40
+octant_clockwork,CfbgvMW,F4,rejected_no_case_data,True,CLOSURE_CANDIDATE,agrees with the reference on every tested instance it finished (40/40; 0 timed out),40,0,0,40
+octant_clockwork,hPtmcHu,F4,rejected_no_case_data,True,CLOSURE_CANDIDATE,agrees with the reference on every tested instance it finished (40/40; 0 timed out),40,0,0,40
+octant_clockwork,kAWJcUh,F4,accepted,True,CERT_CONSISTENT_TESTED,agrees with the reference on every tested instance it finished (40/40; 0 timed out),40,0,0,40
+paired_belt_scoring,4qxEQ7r,panel,accepted,True,CERT_CONSISTENT_TESTED,agrees with the reference on every tested instance it finished (65/65; 0 timed out),65,0,0,65
+paired_belt_scoring,5KbV6GS,panel,accepted,True,CERT_CONSISTENT_TESTED,agrees with the reference on every tested instance it finished (65/65; 0 timed out),65,0,0,65
+paired_belt_scoring,86kXzWz,panel,wrong_output,False,SEMANTIC_DEFECT_UNASSIGNED,wrong on 53/65 tested instances; mechanism not adjudicated,12,53,0,65
+paired_belt_scoring,BqysLVX,panel,wrong_output,False,MISSING_DISTINCTION,state lacks the continuation-mode variable; merged histories; witness 67 vs exhaustive 65 (over the optimum),64,1,0,65
+paired_belt_scoring,MkdCKgm,panel,wrong_output,True,AGREES_TESTED_WRONG_HIDDEN,"agrees with the reference on every tested instance it finished (65/65; 0 timed out); retention restriction present, not causally localized: survivors truncated to 5,000; wrong on 9 hidden cases; cap-lifted variant times out on the tested domain",65,0,0,65
+paired_belt_scoring,eMpeegy,panel,wrong_output,False,MISSING_DISTINCTION,parked-future witness,63,2,0,65
+paired_belt_scoring,hBL8g9K,panel,accepted,True,CERT_CONSISTENT_TESTED,agrees with the reference on every tested instance it finished (65/65; 0 timed out),65,0,0,65
+paired_belt_scoring,k2J2XiL,panel,wrong_output,False,MISSING_DISTINCTION,parked-future witness,63,2,0,65
+paired_belt_scoring,qfGAj8m,panel,no_reward,True,COMPUTATIONAL_CLOSURE,agrees with the reference on every tested instance it finished (63/65; 2 timed out),63,0,2,65
+paired_belt_scoring,ErSbzZN,F4,rejected_no_case_data,False,MISSING_DISTINCTION,parked-future witness,63,2,0,65
+paired_belt_scoring,Zg96kN6,F4,rejected_no_case_data,False,MISSING_DISTINCTION,parked-future witness,63,2,0,65
+paired_belt_scoring,ebgTj2d,F4,rejected_no_case_data,False,MISSING_DISTINCTION,parked-future witness,63,2,0,65
+resonant_core,7dMeLPG,panel,accepted,True,CERT_CONSISTENT_TESTED,agrees with the reference on every tested instance it finished (40/40; 0 timed out),40,0,0,40
+resonant_core,D8N5T3H,panel,accepted,True,CERT_CONSISTENT_TESTED,agrees with the reference on every tested instance it finished (40/40; 0 timed out),40,0,0,40
+resonant_core,DcVJ8me,panel,wrong_output,True,CONTRACT_CONFLICT,input format: statement vs tests,40,0,0,40
+resonant_core,HDkSnKz,panel,accepted,True,CERT_CONSISTENT_TESTED,agrees with the reference on every tested instance it finished (40/40; 0 timed out),40,0,0,40
+resonant_core,JtGN745,panel,timeout,True,COMPUTATIONAL_CLOSURE,agrees with the reference on every tested instance it finished (40/40; 0 timed out),40,0,0,40
+resonant_core,Py58qji,panel,accepted,True,CERT_CONSISTENT_TESTED,agrees with the reference on every tested instance it finished (40/40; 0 timed out),40,0,0,40
+resonant_core,VEozNh3,panel,timeout,True,COMPUTATIONAL_CLOSURE,agrees with the reference on every tested instance it finished (40/40; 0 timed out),40,0,0,40
+resonant_core,fXwZnyQ,panel,accepted,True,CERT_CONSISTENT_TESTED,agrees with the reference on every tested instance it finished (40/40; 0 timed out),40,0,0,40
+resonant_core,j9DJQV2,panel,accepted,True,CERT_CONSISTENT_TESTED,agrees with the reference on every tested instance it finished (40/40; 0 timed out),40,0,0,40
+resonant_core,mMLgmZs,panel,accepted,True,CERT_CONSISTENT_TESTED,agrees with the reference on every tested instance it finished (40/40; 0 timed out),40,0,0,40
+resonant_core,r86crPn,panel,accepted,True,CERT_CONSISTENT_TESTED,agrees with the reference on every tested instance it finished (40/40; 0 timed out),40,0,0,40
+resonant_core,wEgyffG,panel,timeout,True,COMPUTATIONAL_CLOSURE,agrees with the reference on every tested instance it finished (40/40; 0 timed out),40,0,0,40
+survey_line_reconstruction,6DNda5T,panel,accepted,False,UNSAFE_PRUNING,beam 6000; 12-round witness vs expert reference; beam lifted restores the reference value,63,1,0,64
+survey_line_reconstruction,BTt9D2v,panel,wrong_output,False,SEMANTIC_DEFECT_UNASSIGNED,wrong on 19/64 tested instances; mechanism not adjudicated,45,19,0,64
+survey_line_reconstruction,DBQyFjM,panel,accepted,True,CERT_CONSISTENT_TESTED,agrees with the reference on every tested instance it finished (64/64; 0 timed out),64,0,0,64
+survey_line_reconstruction,Neetg2c,panel,timeout,True,COMPUTATIONAL_CLOSURE,agrees with the reference on every tested instance it finished (64/64; 0 timed out),64,0,0,64
+survey_line_reconstruction,ZWmdLce,panel,accepted,True,CERT_CONSISTENT_TESTED,agrees with the reference on every tested instance it finished (64/64; 0 timed out),64,0,0,64
+survey_line_reconstruction,anngWGr,panel,accepted,False,MISSING_DISTINCTION,omitted histories; exhaustive oracle witness,63,1,0,64
+survey_line_reconstruction,q3EGJpm,panel,timeout,True,COMPUTATIONAL_CLOSURE,agrees with the reference on every tested instance it finished (64/64; 0 timed out),64,0,0,64
+survey_line_reconstruction,uvsuh2s,panel,accepted,True,CERT_CONSISTENT_TESTED,agrees with the reference on every tested instance it finished (64/64; 0 timed out),64,0,0,64
+survey_line_reconstruction,x7m44Vk,panel,wrong_output,False,SEMANTIC_DEFECT_UNASSIGNED,wrong on 19/64 tested instances; mechanism not adjudicated,45,19,0,64
+survey_line_reconstruction,ZuFaWR3,F4,accepted,True,CERT_CONSISTENT_TESTED,agrees with the reference on every tested instance it finished (64/64; 0 timed out),64,0,0,64
+survey_line_reconstruction,pCoDTeL,F4,rejected_no_case_data,False,MISSING_DISTINCTION,mode/debt summary; exhaustive witnesses,62,2,0,64
+survey_line_reconstruction,pezGpUP,F4,accepted,True,CERT_CONSISTENT_TESTED,agrees with the reference on every tested instance it finished (64/64; 0 timed out),64,0,0,64
+twin_archive_audit,7ypzCzf,panel,accepted,True,CERT_CONSISTENT_TESTED,agrees with the reference on every tested instance it finished (66/66; 0 timed out),66,0,0,66
+twin_archive_audit,8SrHnCA,panel,wrong_output,False,SEMANTIC_DEFECT_UNASSIGNED,wrong on 41/66 tested instances; mechanism not adjudicated,22,41,3,66
+twin_archive_audit,MQevJrm,panel,accepted,True,CERT_CONSISTENT_TESTED,agrees with the reference on every tested instance it finished (66/66; 0 timed out),66,0,0,66
+twin_archive_audit,QbzoN8J,panel,accepted,False,MISSING_DISTINCTION,parked-future witness,65,1,0,66
+twin_archive_audit,WHN9iVv,panel,accepted,True,CERT_CONSISTENT_TESTED,agrees with the reference on every tested instance it finished (66/66; 0 timed out),66,0,0,66
+twin_archive_audit,t3pSXdg,panel,wrong_output,False,SEMANTIC_DEFECT_UNASSIGNED,"wrong on 66/66 tested instances; mechanism not adjudicated; retention restriction present, not causal: frontier truncated to 4,000; cap lifted does not change outputs (0/23 before and after)",0,66,0,66
+twin_archive_audit,z9jKCTW,panel,wrong_output,False,SEMANTIC_DEFECT_UNASSIGNED,wrong on 40/66 tested instances; mechanism not adjudicated,26,40,0,66
+twin_archive_audit,zWQwKQv,panel,timeout,True,COMPUTATIONAL_CLOSURE,agrees with the reference on every tested instance it finished (63/66; 3 timed out),63,0,3,66
+twin_archive_audit,Ktase4X,F4,accepted,True,CERT_CONSISTENT_TESTED,agrees with the reference on every tested instance it finished (66/66; 0 timed out),66,0,0,66
+twin_archive_audit,g244pCz,F4,accepted,True,CERT_CONSISTENT_TESTED,agrees with the reference on every tested instance it finished (66/66; 0 timed out),66,0,0,66
+twin_echo_relay,5o8vFuY,panel,timeout,True,COMPUTATIONAL_CLOSURE,agrees with the reference on every tested instance it finished (42/42; 0 timed out),42,0,0,42
+twin_echo_relay,8QPVLV2,panel,accepted,False,UNSAFE_PRUNING,cap K=120; family witness 1001 vs 1002 from d=120; K=N restores 1002,40,2,0,42
+twin_echo_relay,EVG3G6Z,panel,timeout,True,COMPUTATIONAL_CLOSURE,agrees with the reference on every tested instance it finished (42/42; 0 timed out),42,0,0,42
+twin_echo_relay,Gcurwgq,panel,timeout,True,COMPUTATIONAL_CLOSURE,agrees with the reference on every tested instance it finished (42/42; 0 timed out),42,0,0,42
+twin_echo_relay,GxywRAS,panel,timeout,True,COMPUTATIONAL_CLOSURE,agrees with the reference on every tested instance it finished (42/42; 0 timed out),42,0,0,42
+twin_echo_relay,Q8cATdf,panel,accepted,True,CERT_CONSISTENT_TESTED,agrees with the reference on every tested instance it finished (42/42; 0 timed out),42,0,0,42
+twin_echo_relay,VtEzaEG,panel,timeout,True,COMPUTATIONAL_CLOSURE,agrees with the reference on every tested instance it finished (42/42; 0 timed out),42,0,0,42
+twin_echo_relay,gb5QFNc,panel,accepted,False,UNSAFE_PRUNING,cap 200; family witness 1001 vs 1002; cap lifted restores 1002,40,2,0,42
+twin_echo_relay,iXKrVsy,panel,timeout,True,COMPUTATIONAL_CLOSURE,agrees with the reference on every tested instance it finished (42/42; 0 timed out),42,0,0,42
+twin_echo_relay,sqiAXN3,panel,timeout,True,COMPUTATIONAL_CLOSURE,agrees with the reference on every tested instance it finished (42/42; 0 timed out),42,0,0,42
+twin_echo_relay,w3aryKX,panel,timeout,True,COMPUTATIONAL_CLOSURE,agrees with the reference on every tested instance it finished (42/42; 0 timed out),42,0,0,42
+twin_echo_relay,y3XGSfn,panel,accepted,True,CERT_CONSISTENT_TESTED,agrees with the reference on every tested instance it finished (42/42; 0 timed out),42,0,0,42
+twin_maturity,9q498pk,panel,timeout,True,COMPUTATIONAL_CLOSURE,agrees with the reference on every tested instance it finished (60/60; 0 timed out),60,0,0,60
+twin_maturity,AS3MKqp,panel,wrong_output,False,CONTRACT_CONFLICT,constraint r>=1 taken literally,19,41,0,60
+twin_maturity,LvYybDw,panel,accepted,True,CERT_CONSISTENT_TESTED,agrees with the reference on every tested instance it finished (60/60; 0 timed out),60,0,0,60
+twin_maturity,NjiC4Km,panel,accepted,True,CERT_CONSISTENT_TESTED,agrees with the reference on every tested instance it finished (60/60; 0 timed out),60,0,0,60
+twin_maturity,NnuVMqT,panel,accepted,True,CERT_CONSISTENT_TESTED,agrees with the reference on every tested instance it finished (60/60; 0 timed out),60,0,0,60
+twin_maturity,UnnQxJy,panel,accepted,True,CERT_CONSISTENT_TESTED,agrees with the reference on every tested instance it finished (60/60; 0 timed out),60,0,0,60
+twin_maturity,g2fbTPA,panel,accepted,True,CERT_CONSISTENT_TESTED,agrees with the reference on every tested instance it finished (60/60; 0 timed out),60,0,0,60
+twin_maturity,mveyJ3L,panel,accepted,True,CERT_CONSISTENT_TESTED,agrees with the reference on every tested instance it finished (60/60; 0 timed out),60,0,0,60
+twin_maturity,ojfn5Wy,panel,wrong_output,True,UNSAFE_PRUNING,beam 300; A3 witnesses (program agreement; expert reference agrees on the d<=N variant); beam lifted restores,60,0,0,60
+twin_maturity,sETqFQc,panel,accepted,True,CERT_CONSISTENT_TESTED,agrees with the reference on every tested instance it finished (60/60; 0 timed out),60,0,0,60
+twin_maturity,tBscjwk,panel,accepted,True,CERT_CONSISTENT_TESTED,agrees with the reference on every tested instance it finished (60/60; 0 timed out),60,0,0,60
+twin_maturity,vAjcABq,panel,timeout,True,COMPUTATIONAL_CLOSURE,agrees with the reference on every tested instance it finished (60/60; 0 timed out),60,0,0,60

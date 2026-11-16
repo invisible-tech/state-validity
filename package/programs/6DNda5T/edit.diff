@@ -1,0 +1,11 @@
+--- a/program.py
++++ b/edited.py
+@@ -5,7 +5,7 @@
+     D1 = [0] + [P[0][j] - P[0][j-1] if j > 0 else P[0][0] for j in range(n)]
+     D2 = [0] + [P[1][j] - P[1][j-1] if j > 0 else P[1][0] for j in range(n)]
+     
+-    beam_size = 6000
++    beam_size = 20000
+     
+     initial_state = (tuple(range(1, n + 1)), tuple(range(1, n + 1)))
+     states = {initial_state: 0}

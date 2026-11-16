@@ -1,0 +1,20 @@
+--- a/program.py
++++ b/edited.py
+@@ -3,7 +3,7 @@
+ from itertools import combinations
+ 
+ _START = time.time()
+-_TIME_BUDGET = 8.0
++_TIME_BUDGET = 10**9
+ 
+ 
+ def _merge(mods, cycle):
+@@ -92,7 +92,7 @@
+         return simulate(base, frozenset(range(n)))
+ 
+     best = None
+-    if _num_combinations(n, s) <= 3000000:
++    if _num_combinations(n, s) <= 10**12:
+         exhausted = True
+         for comb in combinations(range(n), s):
+             v = simulate(base, frozenset(comb))

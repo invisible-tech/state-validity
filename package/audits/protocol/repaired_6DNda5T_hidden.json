@@ -1,0 +1,77 @@
+[
+ {
+  "case": "input001.txt",
+  "ok": true,
+  "seconds": 0.02
+ },
+ {
+  "case": "input002.txt",
+  "ok": true,
+  "seconds": 0.02
+ },
+ {
+  "case": "input003.txt",
+  "ok": true,
+  "seconds": 0.02
+ },
+ {
+  "case": "input004.txt",
+  "ok": true,
+  "seconds": 0.03
+ },
+ {
+  "case": "input005.txt",
+  "ok": true,
+  "seconds": 0.01
+ },
+ {
+  "case": "input006.txt",
+  "ok": true,
+  "seconds": 0.02
+ },
+ {
+  "case": "input007.txt",
+  "ok": true,
+  "seconds": 0.01
+ },
+ {
+  "case": "input008.txt",
+  "ok": true,
+  "seconds": 0.01
+ },
+ {
+  "case": "input009.txt",
+  "ok": true,
+  "seconds": 0.23
+ },
+ {
+  "case": "input010.txt",
+  "ok": true,
+  "seconds": 3.26
+ },
+ {
+  "case": "input011.txt",
+  "ok": true,
+  "seconds": 0.99
+ },
+ {
+  "case": "input012.txt",
+  "ok": true,
+  "seconds": 1.52
+ },
+ {
+  "case": "input013.txt",
+  "ok": true,
+  "seconds": 6.06
+ },
+ {
+  "case": "input014.txt",
+  "ok": true,
+  "seconds": 12.73
+ },
+ {
+  "case": "input015.txt",
+  "ok": true,
+  "seconds": 13.59
+ }
+]

@@ -1,0 +1,1259 @@
+[
+ {
+  "pkg": "D7",
+  "task": "wecp_deferred_clearance",
+  "route": "Opus",
+  "run": "4wkq8Wf",
+  "reward": 1.0,
+  "n": 15,
+  "passed": 15,
+  "failure_types": {},
+  "mismatches": []
+ },
+ {
+  "pkg": "D7",
+  "task": "wecp_deferred_clearance",
+  "route": "Sol",
+  "run": "AK7zFGX",
+  "reward": 1.0,
+  "n": 15,
+  "passed": 15,
+  "failure_types": {},
+  "mismatches": []
+ },
+ {
+  "pkg": "D7",
+  "task": "wecp_deferred_clearance",
+  "route": "Opus",
+  "run": "BCeQ4My",
+  "reward": 1.0,
+  "n": 15,
+  "passed": 15,
+  "failure_types": {},
+  "mismatches": []
+ },
+ {
+  "pkg": "D7",
+  "task": "wecp_deferred_clearance",
+  "route": "Fable",
+  "run": "EWEEgJS",
+  "reward": 1.0,
+  "n": 15,
+  "passed": 15,
+  "failure_types": {},
+  "mismatches": []
+ },
+ {
+  "pkg": "D7",
+  "task": "wecp_deferred_clearance",
+  "route": "Sol",
+  "run": "K2FHh3m",
+  "reward": 1.0,
+  "n": 15,
+  "passed": 15,
+  "failure_types": {},
+  "mismatches": []
+ },
+ {
+  "pkg": "D7",
+  "task": "wecp_deferred_clearance",
+  "route": "Opus",
+  "run": "LNU2aPU",
+  "reward": 1.0,
+  "n": 15,
+  "passed": 15,
+  "failure_types": {},
+  "mismatches": []
+ },
+ {
+  "pkg": "D7",
+  "task": "wecp_deferred_clearance",
+  "route": "Sol",
+  "run": "MkrA9z2",
+  "reward": 1.0,
+  "n": 15,
+  "passed": 15,
+  "failure_types": {},
+  "mismatches": []
+ },
+ {
+  "pkg": "D7",
+  "task": "wecp_deferred_clearance",
+  "route": "Fable",
+  "run": "R36PGPw",
+  "reward": 0.0,
+  "n": 15,
+  "passed": 14,
+  "failure_types": {
+   "timeout": 1
+  },
+  "mismatches": []
+ },
+ {
+  "pkg": "D7",
+  "task": "wecp_deferred_clearance",
+  "route": "Fable",
+  "run": "kuovExB",
+  "reward": 1.0,
+  "n": 15,
+  "passed": 15,
+  "failure_types": {},
+  "mismatches": []
+ },
+ {
+  "pkg": "D7",
+  "task": "wecp_paired_belt_scoring",
+  "route": "Opus",
+  "run": "4qxEQ7r",
+  "reward": 1.0,
+  "n": 101,
+  "passed": 101,
+  "failure_types": {},
+  "mismatches": []
+ },
+ {
+  "pkg": "D7",
+  "task": "wecp_paired_belt_scoring",
+  "route": "Sol",
+  "run": "5KbV6GS",
+  "reward": 1.0,
+  "n": 101,
+  "passed": 101,
+  "failure_types": {},
+  "mismatches": []
+ },
+ {
+  "pkg": "D7",
+  "task": "wecp_paired_belt_scoring",
+  "route": "Fable",
+  "run": "KrtBYb6",
+  "reward": null,
+  "cases": null
+ },
+ {
+  "pkg": "D7",
+  "task": "wecp_paired_belt_scoring",
+  "route": "Sol",
+  "run": "MkdCKgm",
+  "reward": 0.0,
+  "n": 101,
+  "passed": 92,
+  "failure_types": {
+   "output_mismatch": 9
+  },
+  "mismatches": [
+   "28.in",
+   "29.in",
+   "30.in",
+   "31.in",
+   "32.in",
+   "33.in",
+   "34.in",
+   "35.in",
+   "74.in"
+  ]
+ },
+ {
+  "pkg": "D7",
+  "task": "wecp_paired_belt_scoring",
+  "route": "Opus",
+  "run": "eMpeegy",
+  "reward": 0.0,
+  "n": 101,
+  "passed": 75,
+  "failure_types": {
+   "output_mismatch": 26
+  },
+  "mismatches": [
+   "09.in",
+   "10.in",
+   "11.in",
+   "13.in",
+   "14.in",
+   "15.in",
+   "16.in",
+   "17.in",
+   "18.in",
+   "19.in",
+   "20.in",
+   "21.in",
+   "22.in",
+   "23.in",
+   "24.in",
+   "25.in",
+   "26.in",
+   "27.in",
+   "28.in",
+   "29.in",
+   "30.in",
+   "31.in",
+   "32.in",
+   "33.in",
+   "34.in",
+   "35.in"
+  ]
+ },
+ {
+  "pkg": "D7",
+  "task": "wecp_paired_belt_scoring",
+  "route": "Fable",
+  "run": "gsQMQBj",
+  "reward": null,
+  "cases": null
+ },
+ {
+  "pkg": "D7",
+  "task": "wecp_paired_belt_scoring",
+  "route": "Fable",
+  "run": "j8kmVSH",
+  "reward": null,
+  "cases": null
+ },
+ {
+  "pkg": "D7",
+  "task": "wecp_paired_belt_scoring",
+  "route": "Opus",
+  "run": "k2J2XiL",
+  "reward": 0.0,
+  "n": 101,
+  "passed": 75,
+  "failure_types": {
+   "output_mismatch": 26
+  },
+  "mismatches": [
+   "09.in",
+   "10.in",
+   "11.in",
+   "13.in",
+   "14.in",
+   "15.in",
+   "16.in",
+   "17.in",
+   "18.in",
+   "19.in",
+   "20.in",
+   "21.in",
+   "22.in",
+   "23.in",
+   "24.in",
+   "25.in",
+   "26.in",
+   "27.in",
+   "28.in",
+   "29.in",
+   "30.in",
+   "31.in",
+   "32.in",
+   "33.in",
+   "34.in",
+   "35.in"
+  ]
+ },
+ {
+  "pkg": "D7",
+  "task": "wecp_paired_belt_scoring",
+  "route": "Sol",
+  "run": "qfGAj8m",
+  "reward": null,
+  "cases": null
+ },
+ {
+  "pkg": "D7",
+  "task": "wecp_resonant_core",
+  "route": "Opus",
+  "run": "7dMeLPG",
+  "reward": 1.0,
+  "n": 15,
+  "passed": 15,
+  "failure_types": {},
+  "mismatches": []
+ },
+ {
+  "pkg": "D7",
+  "task": "wecp_resonant_core",
+  "route": "Sol",
+  "run": "D8N5T3H",
+  "reward": 1.0,
+  "n": 15,
+  "passed": 15,
+  "failure_types": {},
+  "mismatches": []
+ },
+ {
+  "pkg": "D7",
+  "task": "wecp_resonant_core",
+  "route": "Fable",
+  "run": "HDkSnKz",
+  "reward": 1.0,
+  "n": 15,
+  "passed": 15,
+  "failure_types": {},
+  "mismatches": []
+ },
+ {
+  "pkg": "D7",
+  "task": "wecp_resonant_core",
+  "route": "Fable",
+  "run": "Py58qji",
+  "reward": 1.0,
+  "n": 15,
+  "passed": 15,
+  "failure_types": {},
+  "mismatches": []
+ },
+ {
+  "pkg": "D7",
+  "task": "wecp_resonant_core",
+  "route": "Sol",
+  "run": "VEozNh3",
+  "reward": 0.0,
+  "n": 15,
+  "passed": 14,
+  "failure_types": {
+   "timeout": 1
+  },
+  "mismatches": []
+ },
+ {
+  "pkg": "D7",
+  "task": "wecp_resonant_core",
+  "route": "Opus",
+  "run": "fXwZnyQ",
+  "reward": 1.0,
+  "n": 15,
+  "passed": 15,
+  "failure_types": {},
+  "mismatches": []
+ },
+ {
+  "pkg": "D7",
+  "task": "wecp_resonant_core",
+  "route": "Sol",
+  "run": "j9DJQV2",
+  "reward": 1.0,
+  "n": 15,
+  "passed": 15,
+  "failure_types": {},
+  "mismatches": []
+ },
+ {
+  "pkg": "D7",
+  "task": "wecp_resonant_core",
+  "route": "Opus",
+  "run": "mMLgmZs",
+  "reward": 1.0,
+  "n": 15,
+  "passed": 15,
+  "failure_types": {},
+  "mismatches": []
+ },
+ {
+  "pkg": "D7",
+  "task": "wecp_resonant_core",
+  "route": "Fable",
+  "run": "r86crPn",
+  "reward": 1.0,
+  "n": 15,
+  "passed": 15,
+  "failure_types": {},
+  "mismatches": []
+ },
+ {
+  "pkg": "D7",
+  "task": "wecp_survey_line_reconstruction",
+  "route": "Opus",
+  "run": "DBQyFjM",
+  "reward": 1.0,
+  "n": 15,
+  "passed": 15,
+  "failure_types": {},
+  "mismatches": []
+ },
+ {
+  "pkg": "D7",
+  "task": "wecp_survey_line_reconstruction",
+  "route": "Fable",
+  "run": "JTpCPuF",
+  "reward": null,
+  "cases": null
+ },
+ {
+  "pkg": "D7",
+  "task": "wecp_survey_line_reconstruction",
+  "route": "Sol",
+  "run": "Neetg2c",
+  "reward": 0.0,
+  "n": 15,
+  "passed": 12,
+  "failure_types": {
+   "timeout": 3
+  },
+  "mismatches": []
+ },
+ {
+  "pkg": "D7",
+  "task": "wecp_survey_line_reconstruction",
+  "route": "Fable",
+  "run": "XR7n8T4",
+  "reward": null,
+  "cases": null
+ },
+ {
+  "pkg": "D7",
+  "task": "wecp_survey_line_reconstruction",
+  "route": "Fable",
+  "run": "ZWmdLce",
+  "reward": 1.0,
+  "n": 15,
+  "passed": 15,
+  "failure_types": {},
+  "mismatches": []
+ },
+ {
+  "pkg": "D7",
+  "task": "wecp_survey_line_reconstruction",
+  "route": "Sol",
+  "run": "anngWGr",
+  "reward": 1.0,
+  "n": 15,
+  "passed": 15,
+  "failure_types": {},
+  "mismatches": []
+ },
+ {
+  "pkg": "D7",
+  "task": "wecp_survey_line_reconstruction",
+  "route": "Sol",
+  "run": "q3EGJpm",
+  "reward": 0.0,
+  "n": 15,
+  "passed": 12,
+  "failure_types": {
+   "timeout": 3
+  },
+  "mismatches": []
+ },
+ {
+  "pkg": "D7",
+  "task": "wecp_survey_line_reconstruction",
+  "route": "Opus",
+  "run": "qy5bPEz",
+  "reward": null,
+  "cases": null
+ },
+ {
+  "pkg": "D7",
+  "task": "wecp_survey_line_reconstruction",
+  "route": "Opus",
+  "run": "uvsuh2s",
+  "reward": 1.0,
+  "n": 15,
+  "passed": 15,
+  "failure_types": {},
+  "mismatches": []
+ },
+ {
+  "pkg": "D7",
+  "task": "wecp_twin_archive_audit",
+  "route": "Sol",
+  "run": "7ypzCzf",
+  "reward": 1.0,
+  "n": 15,
+  "passed": 15,
+  "failure_types": {},
+  "mismatches": []
+ },
+ {
+  "pkg": "D7",
+  "task": "wecp_twin_archive_audit",
+  "route": "Fable",
+  "run": "AeaJabM",
+  "reward": null,
+  "cases": null
+ },
+ {
+  "pkg": "D7",
+  "task": "wecp_twin_archive_audit",
+  "route": "Opus",
+  "run": "MQevJrm",
+  "reward": 1.0,
+  "n": 15,
+  "passed": 15,
+  "failure_types": {},
+  "mismatches": []
+ },
+ {
+  "pkg": "D7",
+  "task": "wecp_twin_archive_audit",
+  "route": "Opus",
+  "run": "QbzoN8J",
+  "reward": 1.0,
+  "n": 15,
+  "passed": 15,
+  "failure_types": {},
+  "mismatches": []
+ },
+ {
+  "pkg": "D7",
+  "task": "wecp_twin_archive_audit",
+  "route": "Fable",
+  "run": "TJ7KWfv",
+  "reward": null,
+  "cases": null
+ },
+ {
+  "pkg": "D7",
+  "task": "wecp_twin_archive_audit",
+  "route": "Sol",
+  "run": "WHN9iVv",
+  "reward": 1.0,
+  "n": 15,
+  "passed": 15,
+  "failure_types": {},
+  "mismatches": []
+ },
+ {
+  "pkg": "D7",
+  "task": "wecp_twin_archive_audit",
+  "route": "Opus",
+  "run": "jc4EBMb",
+  "reward": null,
+  "cases": null
+ },
+ {
+  "pkg": "D7",
+  "task": "wecp_twin_archive_audit",
+  "route": "Fable",
+  "run": "r4cid7S",
+  "reward": null,
+  "cases": null
+ },
+ {
+  "pkg": "D7",
+  "task": "wecp_twin_archive_audit",
+  "route": "Sol",
+  "run": "zWQwKQv",
+  "reward": 0.0,
+  "n": 15,
+  "passed": 13,
+  "failure_types": {
+   "timeout": 2
+  },
+  "mismatches": []
+ },
+ {
+  "pkg": "D7",
+  "task": "wecp_twin_echo_relay",
+  "route": "Sol",
+  "run": "5o8vFuY",
+  "reward": 0.0,
+  "n": 15,
+  "passed": 14,
+  "failure_types": {
+   "timeout": 1
+  },
+  "mismatches": []
+ },
+ {
+  "pkg": "D7",
+  "task": "wecp_twin_echo_relay",
+  "route": "Sol",
+  "run": "EVG3G6Z",
+  "reward": 0.0,
+  "n": 15,
+  "passed": 14,
+  "failure_types": {
+   "timeout": 1
+  },
+  "mismatches": []
+ },
+ {
+  "pkg": "D7",
+  "task": "wecp_twin_echo_relay",
+  "route": "Fable",
+  "run": "Gcurwgq",
+  "reward": 0.0,
+  "n": 15,
+  "passed": 14,
+  "failure_types": {
+   "timeout": 1
+  },
+  "mismatches": []
+ },
+ {
+  "pkg": "D7",
+  "task": "wecp_twin_echo_relay",
+  "route": "Opus",
+  "run": "GxywRAS",
+  "reward": 0.0,
+  "n": 15,
+  "passed": 13,
+  "failure_types": {
+   "timeout": 2
+  },
+  "mismatches": []
+ },
+ {
+  "pkg": "D7",
+  "task": "wecp_twin_echo_relay",
+  "route": "Opus",
+  "run": "Q8cATdf",
+  "reward": 1.0,
+  "n": 15,
+  "passed": 15,
+  "failure_types": {},
+  "mismatches": []
+ },
+ {
+  "pkg": "D7",
+  "task": "wecp_twin_echo_relay",
+  "route": "Fable",
+  "run": "iXKrVsy",
+  "reward": 0.0,
+  "n": 15,
+  "passed": 13,
+  "failure_types": {
+   "timeout": 2
+  },
+  "mismatches": []
+ },
+ {
+  "pkg": "D7",
+  "task": "wecp_twin_echo_relay",
+  "route": "Fable",
+  "run": "sqiAXN3",
+  "reward": 0.0,
+  "n": 15,
+  "passed": 12,
+  "failure_types": {
+   "timeout": 3
+  },
+  "mismatches": []
+ },
+ {
+  "pkg": "D7",
+  "task": "wecp_twin_echo_relay",
+  "route": "Sol",
+  "run": "w3aryKX",
+  "reward": 0.0,
+  "n": 15,
+  "passed": 12,
+  "failure_types": {
+   "timeout": 3
+  },
+  "mismatches": []
+ },
+ {
+  "pkg": "D7",
+  "task": "wecp_twin_echo_relay",
+  "route": "Opus",
+  "run": "y3XGSfn",
+  "reward": 1.0,
+  "n": 15,
+  "passed": 15,
+  "failure_types": {},
+  "mismatches": []
+ },
+ {
+  "pkg": "D7",
+  "task": "wecp_twin_maturity",
+  "route": "Sol",
+  "run": "9q498pk",
+  "reward": 0.0,
+  "n": 15,
+  "passed": 13,
+  "failure_types": {
+   "timeout": 2
+  },
+  "mismatches": []
+ },
+ {
+  "pkg": "D7",
+  "task": "wecp_twin_maturity",
+  "route": "Sol",
+  "run": "AS3MKqp",
+  "reward": 0.0,
+  "n": 15,
+  "passed": 0,
+  "failure_types": {
+   "output_mismatch": 15
+  },
+  "mismatches": [
+   "01.in",
+   "02.in",
+   "03.in",
+   "04.in",
+   "05.in",
+   "06.in",
+   "07.in",
+   "08.in",
+   "09.in",
+   "10.in",
+   "11.in",
+   "12.in",
+   "13.in",
+   "14.in",
+   "15.in"
+  ]
+ },
+ {
+  "pkg": "D7",
+  "task": "wecp_twin_maturity",
+  "route": "Sol",
+  "run": "NjiC4Km",
+  "reward": 1.0,
+  "n": 15,
+  "passed": 15,
+  "failure_types": {},
+  "mismatches": []
+ },
+ {
+  "pkg": "D7",
+  "task": "wecp_twin_maturity",
+  "route": "Fable",
+  "run": "NnuVMqT",
+  "reward": 1.0,
+  "n": 15,
+  "passed": 15,
+  "failure_types": {},
+  "mismatches": []
+ },
+ {
+  "pkg": "D7",
+  "task": "wecp_twin_maturity",
+  "route": "Opus",
+  "run": "UnnQxJy",
+  "reward": 1.0,
+  "n": 15,
+  "passed": 15,
+  "failure_types": {},
+  "mismatches": []
+ },
+ {
+  "pkg": "D7",
+  "task": "wecp_twin_maturity",
+  "route": "Opus",
+  "run": "g2fbTPA",
+  "reward": 1.0,
+  "n": 15,
+  "passed": 15,
+  "failure_types": {},
+  "mismatches": []
+ },
+ {
+  "pkg": "D7",
+  "task": "wecp_twin_maturity",
+  "route": "Fable",
+  "run": "mveyJ3L",
+  "reward": 1.0,
+  "n": 15,
+  "passed": 15,
+  "failure_types": {},
+  "mismatches": []
+ },
+ {
+  "pkg": "D7",
+  "task": "wecp_twin_maturity",
+  "route": "Opus",
+  "run": "sETqFQc",
+  "reward": 1.0,
+  "n": 15,
+  "passed": 15,
+  "failure_types": {},
+  "mismatches": []
+ },
+ {
+  "pkg": "D7",
+  "task": "wecp_twin_maturity",
+  "route": "Fable",
+  "run": "tBscjwk",
+  "reward": 1.0,
+  "n": 15,
+  "passed": 15,
+  "failure_types": {},
+  "mismatches": []
+ },
+ {
+  "pkg": "D7",
+  "task": "wecp_deferred_clearance",
+  "route": "Gemini",
+  "run": "PWTW356",
+  "reward": 1.0,
+  "n": 15,
+  "passed": 15,
+  "failure_types": {},
+  "mismatches": []
+ },
+ {
+  "pkg": "D7",
+  "task": "wecp_deferred_clearance",
+  "route": "Gemini",
+  "run": "cFr8vui",
+  "reward": 1.0,
+  "n": 15,
+  "passed": 15,
+  "failure_types": {},
+  "mismatches": []
+ },
+ {
+  "pkg": "D7",
+  "task": "wecp_deferred_clearance",
+  "route": "Gemini",
+  "run": "kuaKDT5",
+  "reward": 1.0,
+  "n": 15,
+  "passed": 15,
+  "failure_types": {},
+  "mismatches": []
+ },
+ {
+  "pkg": "D7",
+  "task": "wecp_paired_belt_scoring",
+  "route": "Gemini",
+  "run": "86kXzWz",
+  "reward": 0.0,
+  "n": 101,
+  "passed": 14,
+  "failure_types": {
+   "output_mismatch": 87
+  },
+  "mismatches": [
+   "03.in",
+   "06.in",
+   "07.in",
+   "09.in",
+   "10.in",
+   "11.in",
+   "12.in",
+   "13.in",
+   "14.in",
+   "15.in",
+   "16.in",
+   "17.in",
+   "18.in",
+   "19.in",
+   "20.in",
+   "21.in",
+   "22.in",
+   "23.in",
+   "24.in",
+   "25.in",
+   "26.in",
+   "27.in",
+   "28.in",
+   "29.in",
+   "30.in",
+   "31.in",
+   "32.in",
+   "33.in",
+   "34.in",
+   "35.in",
+   "39.in",
+   "40.in",
+   "42.in",
+   "44.in",
+   "45.in",
+   "46.in",
+   "47.in",
+   "49.in",
+   "50.in",
+   "51.in",
+   "52.in",
+   "53.in",
+   "54.in",
+   "55.in",
+   "56.in",
+   "57.in",
+   "58.in",
+   "59.in",
+   "60.in",
+   "61.in",
+   "62.in",
+   "63.in",
+   "64.in",
+   "65.in",
+   "66.in",
+   "67.in",
+   "68.in",
+   "69.in",
+   "70.in",
+   "71.in",
+   "72.in",
+   "73.in",
+   "74.in",
+   "75.in",
+   "76.in",
+   "77.in",
+   "78.in",
+   "79.in",
+   "80.in",
+   "81.in",
+   "82.in",
+   "83.in",
+   "84.in",
+   "85.in",
+   "87.in",
+   "88.in",
+   "89.in",
+   "90.in",
+   "91.in",
+   "92.in",
+   "93.in",
+   "95.in",
+   "96.in",
+   "98.in",
+   "99.in",
+   "100.in",
+   "101.in"
+  ]
+ },
+ {
+  "pkg": "D7",
+  "task": "wecp_paired_belt_scoring",
+  "route": "Gemini",
+  "run": "BqysLVX",
+  "reward": 0.0,
+  "n": 101,
+  "passed": 98,
+  "failure_types": {
+   "output_mismatch": 3
+  },
+  "mismatches": [
+   "77.in",
+   "79.in",
+   "91.in"
+  ]
+ },
+ {
+  "pkg": "D7",
+  "task": "wecp_paired_belt_scoring",
+  "route": "Gemini",
+  "run": "hBL8g9K",
+  "reward": 1.0,
+  "n": 101,
+  "passed": 101,
+  "failure_types": {},
+  "mismatches": []
+ },
+ {
+  "pkg": "D7",
+  "task": "wecp_resonant_core",
+  "route": "Gemini",
+  "run": "DcVJ8me",
+  "reward": 0.0,
+  "n": 15,
+  "passed": 0,
+  "failure_types": {
+   "output_mismatch": 15
+  },
+  "mismatches": []
+ },
+ {
+  "pkg": "D7",
+  "task": "wecp_resonant_core",
+  "route": "Gemini",
+  "run": "JtGN745",
+  "reward": 0.0,
+  "n": 15,
+  "passed": 14,
+  "failure_types": {
+   "timeout": 1
+  },
+  "mismatches": []
+ },
+ {
+  "pkg": "D7",
+  "task": "wecp_resonant_core",
+  "route": "Gemini",
+  "run": "wEgyffG",
+  "reward": 0.0,
+  "n": 15,
+  "passed": 14,
+  "failure_types": {
+   "timeout": 1
+  },
+  "mismatches": []
+ },
+ {
+  "pkg": "D7",
+  "task": "wecp_survey_line_reconstruction",
+  "route": "Gemini",
+  "run": "6DNda5T",
+  "reward": 1.0,
+  "n": 15,
+  "passed": 15,
+  "failure_types": {},
+  "mismatches": []
+ },
+ {
+  "pkg": "D7",
+  "task": "wecp_survey_line_reconstruction",
+  "route": "Gemini",
+  "run": "BTt9D2v",
+  "reward": 0.0,
+  "n": 15,
+  "passed": 7,
+  "failure_types": {
+   "output_mismatch": 8
+  },
+  "mismatches": [
+   "07.in",
+   "09.in",
+   "10.in",
+   "11.in",
+   "12.in",
+   "13.in",
+   "14.in",
+   "15.in"
+  ]
+ },
+ {
+  "pkg": "D7",
+  "task": "wecp_survey_line_reconstruction",
+  "route": "Gemini",
+  "run": "x7m44Vk",
+  "reward": 0.0,
+  "n": 15,
+  "passed": 7,
+  "failure_types": {
+   "output_mismatch": 8
+  },
+  "mismatches": [
+   "07.in",
+   "09.in",
+   "10.in",
+   "11.in",
+   "12.in",
+   "13.in",
+   "14.in",
+   "15.in"
+  ]
+ },
+ {
+  "pkg": "D7",
+  "task": "wecp_twin_archive_audit",
+  "route": "Gemini",
+  "run": "8SrHnCA",
+  "reward": 0.0,
+  "n": 15,
+  "passed": 3,
+  "failure_types": {
+   "output_mismatch": 11,
+   "timeout": 1
+  },
+  "mismatches": [
+   "01.in",
+   "02.in",
+   "04.in",
+   "05.in",
+   "08.in",
+   "09.in",
+   "10.in",
+   "11.in",
+   "12.in",
+   "13.in",
+   "15.in"
+  ]
+ },
+ {
+  "pkg": "D7",
+  "task": "wecp_twin_archive_audit",
+  "route": "Gemini",
+  "run": "t3pSXdg",
+  "reward": 0.0,
+  "n": 15,
+  "passed": 2,
+  "failure_types": {
+   "output_mismatch": 13
+  },
+  "mismatches": [
+   "01.in",
+   "02.in",
+   "04.in",
+   "05.in",
+   "07.in",
+   "08.in",
+   "09.in",
+   "10.in",
+   "11.in",
+   "12.in",
+   "13.in",
+   "14.in",
+   "15.in"
+  ]
+ },
+ {
+  "pkg": "D7",
+  "task": "wecp_twin_archive_audit",
+  "route": "Gemini",
+  "run": "z9jKCTW",
+  "reward": 0.0,
+  "n": 15,
+  "passed": 3,
+  "failure_types": {
+   "output_mismatch": 12
+  },
+  "mismatches": [
+   "01.in",
+   "02.in",
+   "04.in",
+   "05.in",
+   "08.in",
+   "09.in",
+   "10.in",
+   "11.in",
+   "12.in",
+   "13.in",
+   "14.in",
+   "15.in"
+  ]
+ },
+ {
+  "pkg": "D7",
+  "task": "wecp_twin_echo_relay",
+  "route": "Gemini",
+  "run": "8QPVLV2",
+  "reward": 1.0,
+  "n": 15,
+  "passed": 15,
+  "failure_types": {},
+  "mismatches": []
+ },
+ {
+  "pkg": "D7",
+  "task": "wecp_twin_echo_relay",
+  "route": "Gemini",
+  "run": "VtEzaEG",
+  "reward": 0.0,
+  "n": 15,
+  "passed": 12,
+  "failure_types": {
+   "timeout": 3
+  },
+  "mismatches": []
+ },
+ {
+  "pkg": "D7",
+  "task": "wecp_twin_echo_relay",
+  "route": "Gemini",
+  "run": "gb5QFNc",
+  "reward": 1.0,
+  "n": 15,
+  "passed": 15,
+  "failure_types": {},
+  "mismatches": []
+ },
+ {
+  "pkg": "D7",
+  "task": "wecp_twin_maturity",
+  "route": "Gemini",
+  "run": "LvYybDw",
+  "reward": 1.0,
+  "n": 15,
+  "passed": 15,
+  "failure_types": {},
+  "mismatches": []
+ },
+ {
+  "pkg": "D7",
+  "task": "wecp_twin_maturity",
+  "route": "Gemini",
+  "run": "ojfn5Wy",
+  "reward": 0.0,
+  "n": 15,
+  "passed": 12,
+  "failure_types": {
+   "output_mismatch": 3
+  },
+  "mismatches": [
+   "12.in",
+   "13.in",
+   "15.in"
+  ]
+ },
+ {
+  "pkg": "D7",
+  "task": "wecp_twin_maturity",
+  "route": "Gemini",
+  "run": "vAjcABq",
+  "reward": 0.0,
+  "n": 15,
+  "passed": 14,
+  "failure_types": {
+   "timeout": 1
+  },
+  "mismatches": []
+ },
+ {
+  "pkg": "Octant",
+  "task": "wecp_octant_clockwork",
+  "route": "Sol",
+  "run": "4Pte9oc",
+  "reward": 1.0,
+  "cases": null
+ },
+ {
+  "pkg": "Octant",
+  "task": "wecp_octant_clockwork",
+  "route": "Opus",
+  "run": "7bHgfYB",
+  "reward": 1.0,
+  "cases": null
+ },
+ {
+  "pkg": "Octant",
+  "task": "wecp_octant_clockwork",
+  "route": "Gemini",
+  "run": "JA5qaic",
+  "reward": 1.0,
+  "cases": null
+ },
+ {
+  "pkg": "Octant",
+  "task": "wecp_octant_clockwork",
+  "route": "Opus",
+  "run": "S6iYfcH",
+  "reward": 0.0,
+  "cases": null
+ },
+ {
+  "pkg": "Octant",
+  "task": "wecp_octant_clockwork",
+  "route": "Opus",
+  "run": "TEz7TXm",
+  "reward": 0.0,
+  "cases": null
+ },
+ {
+  "pkg": "Octant",
+  "task": "wecp_octant_clockwork",
+  "route": "Gemini",
+  "run": "UQR2fQQ",
+  "reward": 1.0,
+  "cases": null
+ },
+ {
+  "pkg": "Octant",
+  "task": "wecp_octant_clockwork",
+  "route": "Gemini",
+  "run": "dTedsjt",
+  "reward": 0.0,
+  "cases": null
+ },
+ {
+  "pkg": "Octant",
+  "task": "wecp_octant_clockwork",
+  "route": "Sol",
+  "run": "uyCWtU7",
+  "reward": 1.0,
+  "cases": null
+ },
+ {
+  "pkg": "Octant",
+  "task": "wecp_octant_clockwork",
+  "route": "Sol",
+  "run": "wDfE6NB",
+  "reward": 1.0,
+  "cases": null
+ }
+]

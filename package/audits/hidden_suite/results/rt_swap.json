@@ -1,0 +1,43 @@
+{
+ "task": "swap",
+ "seed": 20261007,
+ "results": {
+  "z2q3JRk": {
+   "instances": 200,
+   "agree": 198,
+   "disagree": 2,
+   "timeout": 0,
+   "error": 0,
+   "disagreements": [
+    {
+     "k": 59,
+     "meta": {
+      "n": 1800,
+      "K": 3,
+      "shape": "random"
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "30499"
+     ]
+    },
+    {
+     "k": 84,
+     "meta": {
+      "n": 1800,
+      "K": 2,
+      "shape": "random"
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "35251"
+     ]
+    }
+   ]
+  }
+ }
+}

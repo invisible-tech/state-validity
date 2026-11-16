@@ -1,0 +1,21 @@
+{
+ "program_output": 11003014,
+ "edited_output": 12001014,
+ "edit_diff": [
+  "-    beam_size = 6000",
+  "+    beam_size = 20000"
+ ],
+ "constructor": [
+  {
+   "width": 40000,
+   "plan_value": 11003014,
+   "forward_value": 11003014
+  },
+  {
+   "width": 400000,
+   "plan_value": 12001014,
+   "forward_value": 12001014
+  }
+ ],
+ "verified_plan": 12001014
+}

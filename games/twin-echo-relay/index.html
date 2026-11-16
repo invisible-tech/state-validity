@@ -1,0 +1,321 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Twin Echo Relay</title>
+<style>
+  :root {
+    --bg: #f7f7f4; --card: #ffffff; --ink: #1d1d1b; --muted: #5a5a55; --line: #d8d8d2;
+    --accent: #1f5fa8; --accent-ink: #ffffff; --ok: #1d7a3d; --ok-bg: #e3f3e8;
+    --bad: #a8321f; --bad-bg: #f9e5e1; --pick: #ffe9a8; --pick-line: #b58900; --dim: #efefeb;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #161614; --card: #22221f; --ink: #ecece6; --muted: #b3b3aa; --line: #3b3b36;
+      --accent: #7fb2ee; --accent-ink: #0f1a28; --ok: #7ed29a; --ok-bg: #1d3324;
+      --bad: #f09a88; --bad-bg: #3d1f19; --pick: #4a3d12; --pick-line: #e3b63a; --dim: #1b1b19;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 16px; }
+  h1 { font-size: 1.6rem; margin: 0.4rem 0; }
+  h2 { font-size: 1.2rem; margin: 1.6rem 0 0.4rem; }
+  p { margin: 0.5rem 0; }
+  .muted { color: var(--muted); }
+  details { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 8px 14px; margin: 10px 0; }
+  summary { cursor: pointer; font-weight: 600; }
+  button { font: inherit; border-radius: 8px; border: 1px solid var(--line); background: var(--card); color: var(--ink); padding: 8px 12px; min-height: 44px; cursor: pointer; }
+  button:hover { border-color: var(--accent); }
+  button:focus-visible, input:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+  button.primary { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
+  .row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 10px 0; }
+  .status { min-height: 1.5em; padding: 6px 10px; border-radius: 8px; background: var(--dim); }
+  .status.ok { background: var(--ok-bg); color: var(--ok); }
+  .status.bad { background: var(--bad-bg); color: var(--bad); }
+  .score { font-size: 1.15rem; font-weight: 600; }
+  .lanes { display: flex; justify-content: space-between; font-size: 0.85rem; color: var(--muted); padding: 0 4px; }
+  .timeline { display: flex; flex-direction: column; gap: 8px; }
+  .cp { width: 70%; text-align: left; padding: 8px 10px; border-width: 2px; display: block; }
+  .cp[data-side="0"] { align-self: flex-start; }
+  .cp[data-side="1"] { align-self: flex-end; }
+  .cp .top { display: flex; justify-content: space-between; font-weight: 600; }
+  .cp .sub { font-size: 0.82rem; color: var(--muted); line-height: 1.35; }
+  .cp.legal { border-color: var(--ok); }
+  .cp.picked { background: var(--pick); border-color: var(--pick-line); }
+  .cp.past { background: var(--dim); border-style: dashed; color: var(--muted); }
+  .cp.legal .sub, .cp.picked .sub { color: inherit; }
+  .reveal { border-left: 4px solid var(--accent); padding: 6px 12px; background: var(--card); border-radius: 0 8px 8px 0; }
+  table { border-collapse: collapse; width: 100%; font-size: 0.9rem; background: var(--card); }
+  th, td { border: 1px solid var(--line); padding: 4px 6px; text-align: left; }
+  tr.dropped td { color: var(--bad); text-decoration: line-through; }
+  tr.kept td { color: var(--ok); }
+  label.k { display: flex; gap: 10px; align-items: center; }
+  input[type=range] { width: 180px; }
+  .hidden { display: none; }
+  @media (max-width: 480px) { .cp { width: 86%; } }
+  @media (prefers-reduced-motion: no-preference) { .cp { transition: background 0.15s, border-color 0.15s; } }
+</style>
+</head>
+<body>
+<main>
+  <h1>Twin Echo Relay</h1>
+  <p class="muted">A small planning puzzle, playable by hand. The paper <em>Diagnosing State Validity in Agent-Generated Code</em> used larger inputs of the same kind.</p>
+
+  <details open>
+    <summary>How to play</summary>
+    <p>Checkpoints arrive in order, numbered 1 to 10. Each one sits on the left side or the right side and pays a reward. You pick some of them, always moving forward in time, and your total is the sum of the rewards you pick.</p>
+    <p>Two kinds of rules decide whether a checkpoint can be picked next:</p>
+    <ul>
+      <li>Each new pick must be on the opposite side from your previous pick, so your picks zigzag between the sides.</li>
+      <li>From your third pick on, the new checkpoint must be compatible with the two picks before it. Each checkpoint carries four tags (A, B, C, D) and three requirements. If the pick two steps back is h and the previous pick is j, the new checkpoint k is allowed only when A of h falls within k's range L to R, B of j is at most k's Q, and C of h plus D of j is at most k's Z.</li>
+    </ul>
+    <p>Your first and second picks only need to be on different sides. Tap a green checkpoint to pick it; tap your last pick to take it back. The goal is the highest possible total.</p>
+  </details>
+
+  <h2>Play</h2>
+  <div class="row">
+    <button id="newBtn">New instance</button>
+    <button id="undoBtn">Undo last pick</button>
+    <button id="resetBtn">Start over</button>
+    <span class="muted" id="seedLabel"></span>
+  </div>
+  <div class="row">
+    <span class="score" id="score">Your total: 0</span>
+    <span class="muted" id="picksLabel">No picks yet.</span>
+  </div>
+  <div class="status" id="status" role="status" aria-live="polite">Green checkpoints are legal next picks.</div>
+  <div class="lanes"><span>Left side</span><span>Right side</span></div>
+  <div class="timeline" id="timeline"></div>
+  <div class="row">
+    <button class="primary" id="revealBtn">Show the best possible</button>
+    <button id="loadBestBtn" class="hidden">Load that plan</button>
+  </div>
+  <div class="reveal hidden" id="reveal" aria-live="polite"></div>
+
+  <h2>The shortlist shortcut, at small scale</h2>
+  <p>This is an illustration of the idea in the paper, built on a tiny instance of our own, not the paper's actual input. A program that searches every partial plan always finds the best total. A "shortlist" program keeps, after each checkpoint, only the K two-pick histories with the highest scores so far, since the rules only ever look at the last two picks. The histories it keeps are the ones that look best right now, which is not the same as the ones that can reach the most valuable checkpoint later.</p>
+  <p>In this instance, checkpoint 1 is the only left-side checkpoint whose tag A is 0, and the final checkpoint accepts only a pick with A equal to 0 two steps back. Checkpoints 2 to 5 pay more than checkpoint 1, so after the right-side checkpoint 6, five histories compete and the one that goes through checkpoint 1 has the lowest score.</p>
+  <div id="curated"></div>
+  <label class="k">Shortlist size K: <input type="range" id="kRange" min="1" max="6" value="4"> <strong id="kVal">4</strong></label>
+  <div class="reveal" id="shortlistOut" aria-live="polite"></div>
+  <div id="trace"></div>
+  <p class="muted">In the paper, the corresponding program kept the 200 highest-scoring histories. On a constructed input where 201 histories competed for those places, it returned 1,001, while the proved best answer was 1,002. Removing the cap, and changing nothing else, restored 1,002 on that input. Two other accepted programs for the same task returned 1,002 on the members of that family that were tested (200, 201 and 400 decoys). This page does not reproduce that result; it only shows the same idea at a size you can inspect by hand.</p>
+</main>
+
+<script id="logic">
+/* LOGIC-BEGIN */
+// A checkpoint is an object with a side S (0 left, 1 right), a reward W, four tags (A, B, C, D) that later
+// checkpoints are checked against, and its own requirements on earlier picks: Q and Z are limits, L and R a range.
+function tripleOk(h, j, k) {
+  return h.A >= k.L && h.A <= k.R && j.B <= k.Q && h.C + j.D <= k.Z;
+}
+// Returns null when checkpoint k may be appended to picks, else a short reason.
+function whyIllegal(cp, picks, k) {
+  const n = picks.length;
+  if (n && k <= picks[n - 1]) return 'Picks must move forward in time.';
+  if (n && cp[k].S === cp[picks[n - 1]].S) return 'Consecutive picks must be on different sides.';
+  if (n >= 2) {
+    const h = cp[picks[n - 2]], j = cp[picks[n - 1]], c = cp[k];
+    if (h.A < c.L || h.A > c.R) return 'Tag A of pick ' + (picks[n - 2] + 1) + ' is ' + h.A + ', outside the range ' + c.L + ' to ' + c.R + '.';
+    if (j.B > c.Q) return 'Tag B of pick ' + (picks[n - 1] + 1) + ' is ' + j.B + ', above the limit Q = ' + c.Q + '.';
+    if (h.C + j.D > c.Z) return 'C of pick ' + (picks[n - 2] + 1) + ' plus D of pick ' + (picks[n - 1] + 1) + ' is ' + (h.C + j.D) + ', above the limit Z = ' + c.Z + '.';
+  }
+  return null;
+}
+function planScore(cp, picks) { return picks.reduce((s, i) => s + cp[i].W, 0); }
+// Exact optimum by dynamic programming over the last two picks. O(N^3).
+function solveExact(cp) {
+  const N = cp.length;
+  let best = 0, bestPlan = [];
+  const val = [], prev = [];
+  for (let i = 0; i < N; i++) {
+    val.push(new Array(N).fill(-Infinity)); prev.push(new Array(N).fill(-1));
+    if (cp[i].W > best) { best = cp[i].W; bestPlan = [i]; }
+  }
+  for (let k = 0; k < N; k++) {
+    for (let j = 0; j < k; j++) {
+      if (cp[j].S === cp[k].S) continue;
+      let v = cp[j].W + cp[k].W, p = -1;
+      for (let h = 0; h < j; h++) {
+        if (val[j][h] === -Infinity || !tripleOk(cp[h], cp[j], cp[k])) continue;
+        if (val[j][h] + cp[k].W > v) { v = val[j][h] + cp[k].W; p = h; }
+      }
+      val[k][j] = v; prev[k][j] = p;
+      if (v > best) {
+        best = v;
+        const plan = [k, j];
+        let a = k, b = j;
+        while (prev[a][b] !== -1) { const g = prev[a][b]; plan.push(g); a = b; b = g; }
+        bestPlan = plan.reverse();
+      }
+    }
+  }
+  return { best, plan: bestPlan };
+}
+// Illustrative shortlist program (our own, for this page). After each checkpoint it keeps only the
+// K two-pick histories with the highest scores. Single picks are always available as a fresh start.
+function solveShortlist(cp, K) {
+  let hist = [];      // {h, j, score, plan}
+  let best = 0, bestPlan = [];
+  const trace = [];
+  for (let k = 0; k < cp.length; k++) {
+    if (cp[k].W > best) { best = cp[k].W; bestPlan = [k]; }
+    const made = new Map();
+    const offer = (h, j, score, plan) => {
+      const key = h + ',' + j;
+      if (!made.has(key) || made.get(key).score < score) made.set(key, { h, j, score, plan });
+    };
+    for (let j = 0; j < k; j++) if (cp[j].S !== cp[k].S) offer(j, k, cp[j].W + cp[k].W, [j, k]);
+    for (const s of hist) {
+      if (cp[s.j].S !== cp[k].S && tripleOk(cp[s.h], cp[s.j], cp[k])) offer(s.j, k, s.score + cp[k].W, s.plan.concat([k]));
+    }
+    for (const s of made.values()) {
+      hist.push(s);
+      if (s.score > best) { best = s.score; bestPlan = s.plan; }
+    }
+    const before = hist.slice();
+    if (hist.length > K) {
+      const order = hist.map((s, i) => [s, i]).sort((x, y) => y[0].score - x[0].score || x[1] - y[1]);
+      hist = order.slice(0, K).map(x => x[0]);
+    }
+    const keptSet = new Set(hist);
+    trace.push({ step: k, histories: before.map(s => ({ plan: s.plan, score: s.score, kept: keptSet.has(s) })) });
+  }
+  return { best, plan: bestPlan, trace };
+}
+// Seeded random instance generator (mulberry32).
+function rng(seed) {
+  let a = seed >>> 0;
+  return function () {
+    a = (a + 0x6D2B79F5) >>> 0;
+    let t = a;
+    t = Math.imul(t ^ (t >>> 15), t | 1);
+    t ^= t + Math.imul(t ^ (t >>> 7), t | 61);
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+}
+function randomInstance(seed, N) {
+  const r = rng(seed), ri = (lo, hi) => lo + Math.floor(r() * (hi - lo + 1));
+  const cp = [];
+  for (let i = 0; i < N; i++) {
+    const L = ri(0, 5);
+    cp.push({ S: ri(0, 1), A: ri(0, 9), B: ri(0, 9), C: ri(0, 5), D: ri(0, 5), L, R: ri(L, 9), Q: ri(2, 9), Z: ri(3, 10), W: ri(1, 9) });
+  }
+  return cp;
+}
+// Curated instance for the shortlist illustration. Only checkpoint 1 has A = 0 on the left side;
+// the final checkpoint accepts only A = 0 two steps back. Every other requirement is slack.
+function curatedInstance() {
+  const slack = { B: 0, C: 0, D: 0, L: 0, R: 9, Q: 9, Z: 9 };
+  const cp = [];
+  cp.push(Object.assign({}, slack, { S: 0, A: 0, W: 1 }));
+  for (let i = 1; i <= 4; i++) cp.push(Object.assign({}, slack, { S: 0, A: i, W: 2 }));
+  cp.push(Object.assign({}, slack, { S: 1, A: 5, W: 1 }));
+  cp.push(Object.assign({}, slack, { S: 0, A: 6, W: 100, L: 0, R: 0 }));
+  return cp;
+}
+/* LOGIC-END */
+</script>
+
+<script>
+(function () {
+  const $ = id => document.getElementById(id);
+  let seed = 11, cp, picks = [], opt, revealed = false;
+
+  function pickInstance(s) {
+    // Keep seeds whose optimum uses at least three picks so the compatibility rules matter.
+    for (let t = s; ; t++) {
+      const inst = randomInstance(t, 10);
+      const o = solveExact(inst);
+      if (o.plan.length >= 3) return { seed: t, cp: inst, opt: o };
+    }
+  }
+  function load(s) {
+    const r = pickInstance(s);
+    seed = r.seed; cp = r.cp; opt = r.opt; picks = []; revealed = false;
+    $('seedLabel').textContent = 'Instance #' + seed;
+    $('reveal').classList.add('hidden'); $('loadBestBtn').classList.add('hidden');
+    setStatus('Green checkpoints are legal next picks.', '');
+    render();
+  }
+  function setStatus(text, kind) { $('status').textContent = text; $('status').className = 'status ' + kind; }
+  // focusIndex: after rebuilding the timeline, put keyboard focus back on that checkpoint's button.
+  function render(focusIndex) {
+    const tl = $('timeline'); tl.innerHTML = '';
+    const last = picks.length ? picks[picks.length - 1] : -1;
+    let focusTarget = null;
+    cp.forEach((c, i) => {
+      const b = document.createElement('button');
+      b.className = 'cp'; b.dataset.side = c.S; b.dataset.i = i;
+      const picked = picks.includes(i);
+      const reason = picked ? null : whyIllegal(cp, picks, i);
+      if (picked) b.classList.add('picked');
+      else if (reason === null) b.classList.add('legal');
+      else if (i < last) b.classList.add('past');
+      b.setAttribute('aria-pressed', picked ? 'true' : 'false');
+      b.innerHTML = '<div class="top"><span>Checkpoint ' + (i + 1) + (picked ? ' (pick ' + (picks.indexOf(i) + 1) + ')' : '') + '</span><span>+' + c.W + '</span></div>' +
+        '<div class="sub">tags A ' + c.A + ', B ' + c.B + ', C ' + c.C + ', D ' + c.D + '<br>needs A in ' + c.L + ' to ' + c.R + ', B at most ' + c.Q + ', C + D at most ' + c.Z + '</div>';
+      b.setAttribute('aria-label', 'Checkpoint ' + (i + 1) + ', ' + (c.S ? 'right' : 'left') + ' side, reward ' + c.W + (picked ? ', picked' : reason === null ? ', legal next pick' : ', not legal now'));
+      b.addEventListener('click', () => tap(i));
+      tl.appendChild(b);
+      if (i === focusIndex) focusTarget = b;
+    });
+    $('score').textContent = 'Your total: ' + planScore(cp, picks);
+    $('picksLabel').textContent = picks.length ? 'Picks: ' + picks.map(i => i + 1).join(', ') : 'No picks yet.';
+    if (revealed) showReveal();
+    if (focusTarget) focusTarget.focus();
+  }
+  function tap(i) {
+    if (picks.length && i === picks[picks.length - 1]) { picks.pop(); setStatus('Took back checkpoint ' + (i + 1) + '.', ''); render(i); return; }
+    if (picks.includes(i)) { setStatus('Only your last pick can be taken back.', 'bad'); return; }
+    const reason = whyIllegal(cp, picks, i);
+    if (reason) { setStatus('Checkpoint ' + (i + 1) + ' is not legal now. ' + reason, 'bad'); return; }
+    picks.push(i);
+    const anyLegal = cp.some((c, k) => !picks.includes(k) && whyIllegal(cp, picks, k) === null);
+    const total = planScore(cp, picks);
+    const atBest = total === opt.best;
+    if (atBest) setStatus('Picked checkpoint ' + (i + 1) + ' for +' + cp[i].W + '. Your total is ' + total + ', which is the best possible.', 'ok');
+    else if (!anyLegal) setStatus('No legal picks remain. Your total is ' + total + '. The best possible is higher.', '');
+    else setStatus('Picked checkpoint ' + (i + 1) + ' for +' + cp[i].W + '.', 'ok');
+    render(i);
+  }
+  function showReveal() {
+    revealed = true;
+    $('reveal').classList.remove('hidden'); $('loadBestBtn').classList.remove('hidden');
+    $('reveal').innerHTML = '<strong>Best possible total: ' + opt.best + '</strong><br>One plan that reaches it: checkpoints ' + opt.plan.map(i => i + 1).join(', ') + '. Found by trying every legal plan, organized by the last two picks.';
+  }
+  $('newBtn').addEventListener('click', () => load(seed + 1));
+  $('undoBtn').addEventListener('click', () => { if (picks.length) { picks.pop(); setStatus('Took back your last pick.', ''); render(); } });
+  $('resetBtn').addEventListener('click', () => { picks = []; revealed = false; $('reveal').classList.add('hidden'); $('loadBestBtn').classList.add('hidden'); setStatus('Green checkpoints are legal next picks.', ''); render(); });
+  $('revealBtn').addEventListener('click', showReveal);
+  $('loadBestBtn').addEventListener('click', () => { picks = opt.plan.slice(); setStatus('Loaded an optimal plan.', 'ok'); render(); });
+
+  // Shortlist illustration.
+  const cur = curatedInstance();
+  const curOpt = solveExact(cur);
+  const sideName = s => s ? 'right' : 'left';
+  let html = '<table><caption class="muted">The curated instance (requirements not shown are slack)</caption><tr><th>Checkpoint</th><th>Side</th><th>Tag A</th><th>Needs A two steps back in</th><th>Reward</th></tr>';
+  cur.forEach((c, i) => { html += '<tr><td>' + (i + 1) + '</td><td>' + sideName(c.S) + '</td><td>' + c.A + '</td><td>' + c.L + ' to ' + c.R + '</td><td>' + c.W + '</td></tr>'; });
+  $('curated').innerHTML = html + '</table>';
+  function runShortlist() {
+    const K = +$('kRange').value; $('kVal').textContent = K;
+    const r = solveShortlist(cur, K);
+    const same = r.best === curOpt.best;
+    $('shortlistOut').innerHTML = '<strong>Shortlist with K = ' + K + ': ' + r.best + '</strong> (plan ' + r.plan.map(i => i + 1).join(', ') + ')<br>' +
+      '<strong>Full search: ' + curOpt.best + '</strong> (plan ' + curOpt.plan.map(i => i + 1).join(', ') + ')<br>' +
+      (same ? 'With this K the shortlist keeps the history through checkpoint 1 and matches the full search.' : 'The shortlist discarded the history through checkpoint 1, the only one that can reach checkpoint 7, so it returns less than the best possible.');
+    // Always show the moment the text describes: the five histories that compete after checkpoint 6.
+    const step = r.trace[5];
+    let t = '<table><caption class="muted">Two-pick histories after checkpoint ' + (step.step + 1) + ' (' + step.histories.length + ' compete for ' + K + ' place' + (K === 1 ? '' : 's') + ')</caption><tr><th>History</th><th>Score so far</th><th>Kept?</th></tr>';
+    step.histories.forEach(h => { t += '<tr class="' + (h.kept ? 'kept' : 'dropped') + '"><td>' + h.plan.map(i => i + 1).join(', ') + '</td><td>' + h.score + '</td><td>' + (h.kept ? 'kept' : 'dropped') + '</td></tr>'; });
+    $('trace').innerHTML = t + '</table>';
+  }
+  $('kRange').addEventListener('input', runShortlist);
+  runShortlist();
+  load(seed);
+})();
+</script>
+</body>
+</html>

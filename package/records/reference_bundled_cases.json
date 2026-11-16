@@ -1,0 +1,50 @@
+{
+ "deferred-clearance": {
+  "match": 15,
+  "cases": 15,
+  "slowest_s": 0.11,
+  "bad": []
+ },
+ "octant-clockwork": {
+  "match": 15,
+  "cases": 15,
+  "slowest_s": 1.21,
+  "bad": []
+ },
+ "paired-belt-scoring": {
+  "match": 101,
+  "cases": 101,
+  "slowest_s": 0.01,
+  "bad": []
+ },
+ "resonant-core": {
+  "match": 15,
+  "cases": 15,
+  "slowest_s": 0.05,
+  "bad": []
+ },
+ "survey-line-reconstruction": {
+  "match": 15,
+  "cases": 15,
+  "slowest_s": 0.01,
+  "bad": []
+ },
+ "twin-archive-audit": {
+  "match": 15,
+  "cases": 15,
+  "slowest_s": 0.01,
+  "bad": []
+ },
+ "twin-echo-relay": {
+  "match": 15,
+  "cases": 15,
+  "slowest_s": 0.23,
+  "bad": []
+ },
+ "twin-maturity": {
+  "match": 15,
+  "cases": 15,
+  "slowest_s": 0.12,
+  "bad": []
+ }
+}

@@ -1,0 +1,11 @@
+--- a/program.py
++++ b/edited.py
+@@ -2,7 +2,7 @@
+ import bisect
+ 
+ def solve(N: int, checkpoints: list) -> int:
+-    K = 120
++    K = N
+     
+     C = checkpoints
+     h_list = [[] for _ in range(N)]

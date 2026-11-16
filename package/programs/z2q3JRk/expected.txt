@@ -1,0 +1,3 @@
+basis: exhaustive oracle
+recompute: oracle-cpp cases/oracles/swap.cpp
+witness.in 31383

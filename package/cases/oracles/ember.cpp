@@ -1,0 +1,5 @@
+#include <bits/stdc++.h>
+using namespace std;using ll=long long;
+struct M{ll h,d,g;};
+ll sim(vector<M> a,int mask){ll total=0;vector<int> ids;for(int i=0;i<(int)a.size();i++)if(mask>>i&1)ids.push_back(i);stable_sort(ids.begin(),ids.end(),[&](int x,int y){return a[x].g<a[y].g;});for(int i:ids){a[i].h+=a[i].d+total;a[i].d^=a[i].h;total++;}for(int cyc=1;cyc<10000;cyc++){stable_sort(a.begin(),a.end(),[](M x,M y){return x.g<y.g;});int ig=0;for(int i=0;i<(int)a.size();i++)if(a[i].h%(a[i].d+1)==i){a[i].h+=a[i].d+total;a[i].d^=a[i].h;total++;ig++;}bool change=true;while(change){change=false;for(int i=0;i+1<(int)a.size();)if(a[i].d==a[i+1].d){a[i]={a[i].h+a[i+1].h,a[i].d+cyc,(a[i].g+a[i+1].g)%7};a.erase(a.begin()+i+1);change=true;}else i++;}if(!ig){ll sum=0;for(auto v:a)sum+=v.h;return sum*a.size();}}cerr<<"nontermination";exit(2);}
+int main(){int n,s;cin>>n>>s;vector<M>a(n);for(auto&v:a)cin>>v.h;for(auto&v:a)cin>>v.d;for(auto&v:a)cin>>v.g;ll best=-1;int bm=-1;for(int mask=0;mask<(1<<n);mask++)if(__builtin_popcount((unsigned)mask)==s){ll v=sim(a,mask);if(v>best){best=v;bm=mask;}}cout<<best<<"\n";for(int i=0;i<n;i++)if(bm>>i&1)cout<<i<<" ";cout<<"\n";}

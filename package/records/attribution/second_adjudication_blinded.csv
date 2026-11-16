@@ -1,0 +1,24 @@
+case,route,task,pass1_state,pass1_mech,pass1_tier,pass2_state,pass2_call,pass2_mech,pass2_exec,pass2_conf,primary1
+C01,Opus,archive_task_194,True,collision,B,False,Unclear,Unclear,No,High,collision
+C02,Gemini,archive_task_209,False,,,False,Unclear,Unclear,Not checked,Medium,unresolved
+C03,Sol,archive_task_147,False,,,False,No,None,Not checked,Medium,spec_io_contract
+C04,Opus,distances_of_tree_again_8595685b,True,collision,A,True,Yes,Collision,Yes,High,collision
+C05,Opus,archive_task_063,False,,,False,No,None,Not checked,Medium,closure
+C06,Fable,distances_of_tree_again_8595685b,True,collision,A,True,Yes,Collision,Yes,High,collision
+C07,Sol,max_or_min_tree_35e808c2,True,transition,A,True,Yes,Transition,Yes,Medium,transition
+C08,Opus,archive_task_080,False,,,False,No,None,Not checked,Medium,closure
+C09,Fable,archive_task_174,False,,,False,No,None,Not checked,Medium,spec_io_contract
+C10,Sol,archive_task_165,False,,,False,No,None,Not checked,Medium,other_semantic
+C11,Gemini,archive_task_112,False,,,False,Unclear,Unclear,Not checked,Low,unresolved
+C12,Gemini,archive_task_135,True,collision,B,True,Yes,Collision,No,Medium,collision
+C13,Fable,archive_task_194,True,collision,B,False,Unclear,Unclear,No,High,collision
+C14,Fable,archive_task_087,False,,,False,No,None,Not checked,Medium,closure
+C15,Gemini,swap_values_on_tree_66612e68,True,pruning,B,True,Yes,Pruning,No,Medium,pruning
+C16,Opus,archive_task_052,False,,,False,Unclear,Unclear,Not checked,Low,unresolved
+C17,Fable,archive_task_173,False,,,False,No,None,Not checked,Medium,other_semantic
+C18,Sol,archive_task_153,False,,,False,Unclear,Unclear,Not checked,Low,spec_io_contract
+C19,Gemini,distances_of_tree_again_8595685b,True,collision,A,True,Yes,Collision,Yes,High,collision
+C20,Gemini,max_or_min_tree_35e808c2,True,transition,A,True,Yes,Transition,Yes,Medium,transition
+C21,Sol,archive_task_194,True,collision,B,False,Unclear,Unclear,No,High,collision
+C22,Gemini,archive_task_174,False,,,False,Unclear,Unclear,Not checked,Low,unresolved
+C23,Opus,max_or_min_tree_35e808c2,True,transition,A,True,Yes,Transition,Yes,Medium,transition

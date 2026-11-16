@@ -1,0 +1,302 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Twin Archive Audit</title>
+<style>
+  :root {
+    --bg: #f7f7f4; --card: #ffffff; --ink: #1d1d1b; --muted: #5a5a55; --line: #d8d8d2;
+    --accent: #1f5fa8; --accent-ink: #ffffff; --ok: #1d7a3d; --ok-bg: #e3f3e8;
+    --bad: #a8321f; --bad-bg: #f9e5e1; --now: #ffe9a8; --now-line: #b58900; --dim: #efefeb; --erased: #e2e2dc;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #161614; --card: #22221f; --ink: #ecece6; --muted: #b3b3aa; --line: #3b3b36;
+      --accent: #7fb2ee; --accent-ink: #0f1a28; --ok: #7ed29a; --ok-bg: #1d3324;
+      --bad: #f09a88; --bad-bg: #3d1f19; --now: #4a3d12; --now-line: #e3b63a; --dim: #1b1b19; --erased: #2c2c28;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 16px; }
+  h1 { font-size: 1.6rem; margin: 0.4rem 0; }
+  h2 { font-size: 1.2rem; margin: 1.6rem 0 0.4rem; }
+  p { margin: 0.5rem 0; }
+  .muted { color: var(--muted); }
+  details { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 8px 14px; margin: 10px 0; }
+  summary { cursor: pointer; font-weight: 600; }
+  button { font: inherit; border-radius: 8px; border: 1px solid var(--line); background: var(--card); color: var(--ink); padding: 8px 12px; min-height: 44px; cursor: pointer; }
+  button:hover { border-color: var(--accent); }
+  button:focus-visible, input:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+  button.primary { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
+  button:disabled { color: var(--muted); background: var(--dim); border-style: dashed; cursor: default; }
+  .row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 10px 0; }
+  .status { min-height: 1.5em; padding: 6px 10px; border-radius: 8px; background: var(--dim); }
+  .status.ok { background: var(--ok-bg); color: var(--ok); }
+  .status.bad { background: var(--bad-bg); color: var(--bad); }
+  .score { font-size: 1.15rem; font-weight: 600; }
+  /* Board: five slot cells (--slotw) separated by four visible gaps (--gapw). The swap button in each gap is
+     44 px wide and overlaps the neighbouring slot cells, which are not interactive. 5 x 42 + 4 x 28 = 322 px,
+     so the whole board fits a 360 px phone with the page's 16 px side padding. */
+  .board { --slotw: 42px; --gapw: 28px; display: grid; gap: 6px 0; align-items: center; justify-content: start; margin: 12px 0; }
+  @media (min-width: 480px) { .board { --slotw: 52px; --gapw: 44px; } }
+  .board .lab { grid-column: 1 / -1; font-size: 0.85rem; color: var(--muted); margin-top: 6px; }
+  .board .hdr { text-align: center; font-size: 0.75rem; color: var(--muted); }
+  .slot { width: var(--slotw); height: 48px; border: 2px solid var(--line); border-radius: 8px; background: var(--card); display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 1.1rem; }
+  .slot.erased { background: var(--erased); color: var(--muted); font-weight: 500; }
+  .slot.now { border-color: var(--now-line); background: var(--now); }
+  .slot.done { background: var(--dim); color: var(--muted); border-style: dashed; }
+  .gap { width: var(--gapw); display: flex; justify-content: center; }
+  .gap button { flex: none; width: 44px; min-height: 44px; padding: 0 2px; font-size: 0.8rem; line-height: 1.1; margin: 0 calc((var(--gapw) - 44px) / 2); position: relative; z-index: 1; }
+  .gap button.sel { border-color: var(--accent); background: var(--accent); color: var(--accent-ink); }
+  .reveal { border-left: 4px solid var(--accent); padding: 6px 12px; background: var(--card); border-radius: 0 8px 8px 0; }
+  ol, ul { margin: 0.3rem 0; padding-left: 1.4rem; }
+  .hidden { display: none; }
+  .log { font-size: 0.9rem; }
+  @media (prefers-reduced-motion: no-preference) { .slot { transition: background 0.15s, border-color 0.15s; } }
+</style>
+</head>
+<body>
+<main>
+  <h1>Twin Archive Audit</h1>
+  <p class="muted">A small two-row puzzle where lower is better. The paper <em>Diagnosing State Validity in Agent-Generated Code</em> used the same game on a six-slot input.</p>
+
+  <details open>
+    <summary>How to play</summary>
+    <p>Two shelves (rows) each hold five numbered blocks in slots 1 to 5. The number on a block is the penalty you pay if an inspector finds it. An inspector visits slot 1 in both rows, then slot 2, and so on; each round you pay the two numbers in the inspected slot. Your total penalty is the sum over all five rounds, and the goal is the lowest possible total.</p>
+    <p>Before each inspection you may make at most one move: pick a row and two neighboring slots, swap their blocks, then wipe one of the two blocks you just moved. A wiped block's penalty becomes the maximum, 9, and it stays that way. You may also make no move. Moves may touch slots that were already inspected, and may involve blocks that were already wiped.</p>
+    <p>Press a <em>swap</em> button between two slots, choose which of the two moved blocks to wipe, and the round plays out. Press <em>No move</em> to skip. The highlighted slot is the one about to be inspected.</p>
+  </details>
+
+  <h2>Play</h2>
+  <div class="row">
+    <button id="newBtn">New instance</button>
+    <button id="undoBtn">Undo last round</button>
+    <button id="resetBtn">Start over</button>
+    <span class="muted" id="seedLabel"></span>
+  </div>
+  <div class="row">
+    <span class="score" id="score">Total penalty so far: 0</span>
+    <span class="muted" id="roundLabel"></span>
+  </div>
+  <div class="status" id="status" role="status" aria-live="polite"></div>
+  <div class="board" id="board"></div>
+  <div class="row" id="choice" aria-live="polite"></div>
+  <ol class="log" id="log"></ol>
+  <div class="row">
+    <button class="primary" id="revealBtn">Show the best possible</button>
+  </div>
+  <div class="reveal hidden" id="reveal" aria-live="polite"></div>
+
+  <h2>What this shows about the paper</h2>
+  <p>In this game the best plan sometimes moves a block well ahead of the slot about to be inspected and leaves it parked there for later. A program that records only what sits in the next slot cannot tell a plan that parked a block further ahead from a plan that did nothing, even though the two plans have different best finishes.</p>
+  <p>Below, a curated instance of our own compares a full search with a <em>near-sighted</em> program we wrote for this page, which only considers moves that touch the slot about to be inspected. This is an illustration at small scale, not the paper's input and not the paper's program.</p>
+  <p>Restricting the moves this way has the same effect on this instance as a program that cannot tell the parked plan from the idle one: the best plan, whose first move parks a block far ahead of the inspector, is never scored, and the near-sighted program returns a higher total than the full search. The paper's program has the second kind of defect, a collision in its working state: it considered such moves but then kept the plan that had parked a block and the plan that had done nothing under one state. The near-sighted program stands in for that defect; it is not a copy of it.</p>
+  <div class="reveal" id="illus"></div>
+  <p class="muted">In the paper, one program for this task recorded nothing about slots beyond the one directly ahead. On a six-slot input the paper constructed, the best plan's first move acted far ahead of the inspector, on slots 5 and 6, and left a block parked there. After that round, the program could not distinguish the plan that had parked the block from the plan that had done nothing. It returned 17 on this task where lower is better; the best possible, found by trying every possibility, was 16. This page does not reproduce that result; it shows the same kind of situation at a size you can check by hand.</p>
+</main>
+
+<script id="logic">
+/* LOGIC-BEGIN */
+// State: rows = [[...], [...]] of penalties (0..D), D is the wiped penalty, n slots per row.
+// A move {b, j, e}: in row b swap slots j and j+1 (0-based), then wipe the block that ended in slot j (e = 0)
+// or the block that ended in slot j+1 (e = 1).
+function applyMove(rows, m, D) {
+  const r = rows.map(x => x.slice());
+  const a = r[m.b][m.j], c = r[m.b][m.j + 1];
+  if (m.e === 0) { r[m.b][m.j] = D; r[m.b][m.j + 1] = a; } else { r[m.b][m.j] = c; r[m.b][m.j + 1] = D; }
+  return r;
+}
+function moveOk(rows, m) {
+  const n = rows[0].length;
+  return (m.b === 0 || m.b === 1) && Number.isInteger(m.j) && m.j >= 0 && m.j + 1 < n && (m.e === 0 || m.e === 1);
+}
+function roundCost(rows, t) { return rows[0][t] + rows[1][t]; }
+// Replay a full plan (array of n entries, each a move or null) and return its total, or -1 if any move is illegal.
+function planCost(rows, D, plan) {
+  let r = rows, total = 0;
+  for (let t = 0; t < rows[0].length; t++) {
+    const m = plan[t];
+    if (m) { if (!moveOk(r, m)) return -1; r = applyMove(r, m, D); }
+    total += roundCost(r, t);
+  }
+  return total;
+}
+// Exact minimum by exhaustive search with memoization on (round, full board). `allowed(t, j)` optionally
+// restricts which slot pairs may be moved in round t (used only by the near-sighted illustration).
+function solveExact(rows, D, allowed) {
+  const n = rows[0].length, memo = new Map();
+  function go(t, r) {
+    if (t === n) return { cost: 0, plan: [] };
+    const key = t + '|' + r[0].join(',') + '|' + r[1].join(',');
+    if (memo.has(key)) return memo.get(key);
+    const skip = go(t + 1, r);
+    let best = { cost: skip.cost + roundCost(r, t), plan: [null].concat(skip.plan) };
+    for (let b = 0; b < 2; b++) for (let j = 0; j + 1 < n; j++) for (let e = 0; e < 2; e++) {
+      if (allowed && !allowed(t, j)) continue;
+      const m = { b, j, e }, nr = applyMove(r, m, D);
+      const sub = go(t + 1, nr), c = sub.cost + roundCost(nr, t);
+      if (c < best.cost) best = { cost: c, plan: [m].concat(sub.plan) };
+    }
+    memo.set(key, best);
+    return best;
+  }
+  return go(0, rows);
+}
+// Near-sighted illustration: in round t only the pairs (t-1, t) and (t, t+1) may be moved.
+function solveNearSighted(rows, D) { return solveExact(rows, D, (t, j) => j === t || j + 1 === t); }
+function rng(seed) {
+  let a = seed >>> 0;
+  return function () {
+    a = (a + 0x6D2B79F5) >>> 0;
+    let t = a;
+    t = Math.imul(t ^ (t >>> 15), t | 1);
+    t ^= t + Math.imul(t ^ (t >>> 7), t | 61);
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+}
+function randomInstance(seed, n, D) {
+  const r = rng(seed);
+  return [0, 1].map(() => Array.from({ length: n }, () => Math.floor(r() * (D + 1))));
+}
+// Curated instance: the best plan starts by moving blocks in slots 4 and 5 during round 1, far ahead of slot 1.
+function curatedInstance() { return { rows: [[0, 3, 4, 9, 1], [5, 5, 4, 5, 0]], D: 9 }; }
+/* LOGIC-END */
+</script>
+
+<script>
+(function () {
+  const $ = id => document.getElementById(id);
+  const n = 5, D = 9;
+  let seed = 3, start, rows, t, history, opt, pending = null;
+
+  function describeMove(m) {
+    if (!m) return 'no move';
+    return 'row ' + (m.b + 1) + ': swap slots ' + (m.j + 1) + ' and ' + (m.j + 2) + ', wipe the block now in slot ' + (m.j + 1 + m.e);
+  }
+  function pickInstance(s) {
+    // Prefer instances where the best plan beats doing nothing by at least 2, so moves matter.
+    for (let k = s; ; k++) {
+      const inst = randomInstance(k, n, D);
+      const o = solveExact(inst, D);
+      const idle = planCost(inst, D, new Array(n).fill(null));
+      if (idle - o.cost >= 2) return { seed: k, rows: inst, opt: o };
+    }
+  }
+  function load(s) {
+    const r = pickInstance(s);
+    seed = r.seed; start = r.rows; opt = r.opt;
+    $('seedLabel').textContent = 'Instance #' + seed;
+    reset();
+  }
+  function reset() {
+    rows = start.map(x => x.slice()); t = 0; history = []; pending = null;
+    $('reveal').classList.add('hidden');
+    setStatus('Round 1: slot 1 is about to be inspected. Make a move or press No move.', '');
+    render();
+  }
+  function setStatus(text, kind) { $('status').textContent = text; $('status').className = 'status ' + kind; }
+  function total() { return history.reduce((s, h) => s + h.cost, 0); }
+  // focus: where keyboard focus should land after the rebuild. 'wipe' is the first wipe button, 'next' the
+  // No-move button of the next round (or Show the best possible once all rounds are done), {b, j} a swap button.
+  function render(focus) {
+    const board = $('board');
+    let cols = ''; for (let j = 0; j < n; j++) cols += (j ? ' var(--gapw) ' : '') + 'var(--slotw)';
+    board.style.gridTemplateColumns = cols;
+    board.innerHTML = '';
+    let focusTarget = null;
+    const add = (el) => board.appendChild(el);
+    const mk = (cls, text) => { const d = document.createElement('div'); d.className = cls; d.textContent = text; return d; };
+    for (let j = 0; j < n; j++) { add(mk('hdr', 'slot ' + (j + 1))); if (j + 1 < n) add(mk('hdr', '')); }
+    for (let b = 0; b < 2; b++) {
+      add(mk('lab', 'Row ' + (b + 1)));
+      for (let j = 0; j < n; j++) {
+        const s = mk('slot', rows[b][j]);
+        if (rows[b][j] === D) s.classList.add('erased');
+        if (t < n && j === t) s.classList.add('now');
+        if (j < t) s.classList.add('done');
+        s.setAttribute('role', 'img');
+        s.setAttribute('aria-label', 'Row ' + (b + 1) + ' slot ' + (j + 1) + ', penalty ' + rows[b][j] + (rows[b][j] === D ? ' (wiped)' : '') + (j === t && t < n ? ', about to be inspected' : j < t ? ', already inspected' : ''));
+        add(s);
+        if (j + 1 < n) {
+          const g = document.createElement('div'); g.className = 'gap';
+          const btn = document.createElement('button');
+          btn.textContent = 'swap'; btn.disabled = t >= n;
+          btn.setAttribute('aria-label', 'Row ' + (b + 1) + ': swap slots ' + (j + 1) + ' and ' + (j + 2));
+          if (pending && pending.b === b && pending.j === j) { btn.classList.add('sel'); btn.setAttribute('aria-pressed', 'true'); } else btn.setAttribute('aria-pressed', 'false');
+          btn.addEventListener('click', () => { pending = { b, j }; render('wipe'); });
+          if (focus && focus.b === b && focus.j === j) focusTarget = btn;
+          g.appendChild(btn); add(g);
+        }
+      }
+    }
+    const ch = $('choice'); ch.innerHTML = '';
+    if (t < n) {
+      if (pending) {
+        const pb = pending.b, pj = pending.j;
+        const a = rows[pb][pj], c = rows[pb][pj + 1];
+        const info = document.createElement('span');
+        info.textContent = 'Row ' + (pb + 1) + ', swap slots ' + (pj + 1) + ' and ' + (pj + 2) + '. After the swap, which block do you wipe?';
+        ch.appendChild(info);
+        const b0 = document.createElement('button');
+        b0.textContent = 'Wipe the ' + c + ' (now in slot ' + (pj + 1) + ')';
+        b0.addEventListener('click', () => play({ b: pb, j: pj, e: 0 }));
+        const b1 = document.createElement('button');
+        b1.textContent = 'Wipe the ' + a + ' (now in slot ' + (pj + 2) + ')';
+        b1.addEventListener('click', () => play({ b: pb, j: pj, e: 1 }));
+        const cancel = document.createElement('button'); cancel.textContent = 'Cancel';
+        cancel.addEventListener('click', () => { pending = null; render({ b: pb, j: pj }); });
+        ch.append(b0, b1, cancel);
+        if (focus === 'wipe') focusTarget = b0;
+      } else {
+        const none = document.createElement('button'); none.textContent = 'No move, inspect slot ' + (t + 1);
+        none.addEventListener('click', () => play(null));
+        ch.appendChild(none);
+        if (focus === 'next') focusTarget = none;
+      }
+    } else if (focus === 'next') focusTarget = $('revealBtn');
+    $('score').textContent = (t >= n ? 'Final total penalty: ' : 'Total penalty so far: ') + total();
+    $('roundLabel').textContent = t < n ? 'Round ' + (t + 1) + ' of ' + n : 'All rounds done.';
+    const log = $('log'); log.innerHTML = '';
+    history.forEach((h, i) => { const li = document.createElement('li'); li.textContent = 'Round ' + (i + 1) + ': ' + describeMove(h.move) + '; inspected slot ' + (i + 1) + ' for ' + h.cost + '.'; log.appendChild(li); });
+    $('undoBtn').disabled = !history.length;
+    if (focusTarget) focusTarget.focus();
+  }
+  function play(m) {
+    if (t >= n) return;
+    if (m && !moveOk(rows, m)) { setStatus('That move is not allowed.', 'bad'); return; }
+    const before = rows;
+    if (m) rows = applyMove(rows, m, D);
+    const cost = roundCost(rows, t);
+    history.push({ move: m, cost, before });
+    t++; pending = null;
+    if (t < n) setStatus('Round ' + t + ': ' + describeMove(m) + '. Inspected slot ' + t + ' for ' + cost + '. Now round ' + (t + 1) + '.', 'ok');
+    else {
+      const tot = total();
+      setStatus('Done. Your total penalty is ' + tot + (tot === opt.cost ? ', which is the best possible.' : '. A lower total is possible.'), tot === opt.cost ? 'ok' : '');
+    }
+    render('next');
+  }
+  $('undoBtn').addEventListener('click', () => { const h = history.pop(); if (h) { rows = h.before; t--; pending = null; setStatus('Undid round ' + (t + 1) + '.', ''); render(history.length ? undefined : 'next'); } });
+  $('resetBtn').addEventListener('click', reset);
+  $('newBtn').addEventListener('click', () => load(seed + 1));
+  $('revealBtn').addEventListener('click', () => {
+    $('reveal').classList.remove('hidden');
+    $('reveal').innerHTML = '<strong>Best possible total penalty: ' + opt.cost + '</strong><br>One plan that reaches it:<ol>' +
+      opt.plan.map((m, i) => '<li>Round ' + (i + 1) + ': ' + describeMove(m) + '.</li>').join('') + '</ol>Found by trying every sequence of moves, with repeated board positions remembered.';
+  });
+
+  // Illustration.
+  const cur = curatedInstance();
+  const full = solveExact(cur.rows, cur.D), near = solveNearSighted(cur.rows, cur.D);
+  $('illus').innerHTML = '<strong>Curated instance:</strong> row 1 holds ' + cur.rows[0].join(', ') + '; row 2 holds ' + cur.rows[1].join(', ') + '.<br>' +
+    '<strong>Full search: ' + full.cost + '.</strong> Its first move is ' + describeMove(full.plan[0]) + ', far ahead of slot 1, and the block it moves is used only in a later round.<br>' +
+    '<strong>Near-sighted program: ' + near.cost + '.</strong> It never considers that first move, so the best plan it can see costs more.' +
+    ' <button id="loadCur">Play this instance</button>';
+  $('loadCur').addEventListener('click', () => { start = cur.rows; opt = full; $('seedLabel').textContent = 'Curated instance'; reset(); window.scrollTo({ top: $('score').offsetTop - 80 }); });
+  load(seed);
+})();
+</script>
+</body>
+</html>

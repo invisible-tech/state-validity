@@ -1,0 +1,5 @@
+route,recorded_identifier,note
+Opus,anthropic/claude-opus-5,configuration identifier claude-opus-5
+Gemini,openai/gemini-3.1-pro-preview,configuration identifier gemini-3.1-pro-preview
+Sol,openai/gpt-5.6-sol,"configuration identifier gpt-5.6-sol (high reasoning effort, per the paper's routes appendix)"
+Fable,anthropic/claude-fable-5,configuration identifier claude-fable-5

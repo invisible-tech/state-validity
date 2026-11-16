@@ -1,0 +1,146 @@
+{
+ "R": 150,
+ "seeds": 5,
+ "runs": {
+  "QbzoN8J": [
+   {
+    "seed": 1001,
+    "disagree": 0,
+    "first_catch_at": null
+   },
+   {
+    "seed": 1002,
+    "disagree": 2,
+    "first_catch_at": 46
+   },
+   {
+    "seed": 1003,
+    "disagree": 3,
+    "first_catch_at": 7
+   },
+   {
+    "seed": 1004,
+    "disagree": 3,
+    "first_catch_at": 74
+   },
+   {
+    "seed": 1005,
+    "disagree": 5,
+    "first_catch_at": 31
+   }
+  ],
+  "anngWGr": [
+   {
+    "seed": 1001,
+    "disagree": 0,
+    "first_catch_at": null
+   },
+   {
+    "seed": 1002,
+    "disagree": 0,
+    "first_catch_at": null
+   },
+   {
+    "seed": 1003,
+    "disagree": 0,
+    "first_catch_at": null
+   },
+   {
+    "seed": 1004,
+    "disagree": 0,
+    "first_catch_at": null
+   },
+   {
+    "seed": 1005,
+    "disagree": 0,
+    "first_catch_at": null
+   }
+  ],
+  "6DNda5T": [
+   {
+    "seed": 1001,
+    "disagree": 20,
+    "first_catch_at": 6
+   },
+   {
+    "seed": 1002,
+    "disagree": 19,
+    "first_catch_at": 6
+   },
+   {
+    "seed": 1003,
+    "disagree": 18,
+    "first_catch_at": 8
+   },
+   {
+    "seed": 1004,
+    "disagree": 16,
+    "first_catch_at": 16
+   },
+   {
+    "seed": 1005,
+    "disagree": 17,
+    "first_catch_at": 8
+   }
+  ],
+  "ZuFaWR3": [
+   {
+    "seed": 1001,
+    "disagree": 6,
+    "first_catch_at": 24
+   },
+   {
+    "seed": 1002,
+    "disagree": 5,
+    "first_catch_at": 33
+   },
+   {
+    "seed": 1003,
+    "disagree": 3,
+    "first_catch_at": 33
+   },
+   {
+    "seed": 1004,
+    "disagree": 1,
+    "first_catch_at": 57
+   },
+   {
+    "seed": 1005,
+    "disagree": 4,
+    "first_catch_at": 88
+   }
+  ]
+ },
+ "expected_detection_at_R": {
+  "gb5QFNc": {
+   "rate": 0.0016666666666666668,
+   "p_detect": 0.22136163065783998
+  },
+  "8QPVLV2": {
+   "rate": 0.0016666666666666668,
+   "p_detect": 0.22136163065783998
+  },
+  "QbzoN8J": {
+   "rate": 0.018,
+   "p_detect": 0.9344272846536259
+  },
+  "anngWGr": {
+   "rate": 0.00125,
+   "p_detect": 0.17106810900346514
+  },
+  "6DNda5T": {
+   "rate": 0.11875,
+   "p_detect": 0.9999999941807167
+  },
+  "ZuFaWR3": {
+   "rate": 0.025333333333333333,
+   "p_detect": 0.9786981640913469
+  }
+ },
+ "multiseed_rate": {
+  "QbzoN8J": 0.017333333333333333,
+  "anngWGr": 0.0,
+  "6DNda5T": 0.12,
+  "ZuFaWR3": 0.025333333333333333
+ }
+}

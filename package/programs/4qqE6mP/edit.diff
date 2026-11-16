@@ -1,0 +1,11 @@
+--- a/program.py
++++ b/edited.py
+@@ -36,7 +36,7 @@
+ # an instance can be exponentially hard, so a (generous) cap plus a time based
+ # safety valve keeps the program responsive; on every instance that is solvable
+ # at all the caps are never reached and the result is exact.
+-FRONT_CAP = 1 << 12
++FRONT_CAP = 1 << 14
+ _START = time.time()
+ 
+ 

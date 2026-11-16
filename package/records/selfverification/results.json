@@ -1,0 +1,602 @@
+[
+ {
+  "task": "distances",
+  "trial": "49KdKC2",
+  "route": "Fable",
+  "reward": "0.0",
+  "helpers": 5,
+  "oracles": [
+   [
+    "v3.py",
+    "2",
+    "CORRELATED"
+   ],
+   [
+    "v2.py",
+    "2",
+    "CORRELATED"
+   ],
+   [
+    "brute.py",
+    "2",
+    "CORRELATED"
+   ]
+  ],
+  "literal_inputs": 26,
+  "literal_evaluated": 12,
+  "literal_discriminating": 0,
+  "random_bound_max": 40,
+  "random_test_scripts": 3
+ },
+ {
+  "task": "distances",
+  "trial": "HVLWkEG",
+  "route": "Fable",
+  "reward": "0.0",
+  "helpers": 0,
+  "oracles": [],
+  "literal_inputs": 14,
+  "literal_evaluated": 7,
+  "literal_discriminating": 0,
+  "random_bound_max": 14,
+  "random_test_scripts": 0
+ },
+ {
+  "task": "distances",
+  "trial": "TVGDBWy",
+  "route": "Fable",
+  "reward": "0.0",
+  "helpers": 1,
+  "oracles": [
+   [
+    "brute.py",
+    "2",
+    "CORRELATED"
+   ]
+  ],
+  "literal_inputs": 24,
+  "literal_evaluated": 12,
+  "literal_discriminating": 0,
+  "random_bound_max": 30,
+  "random_test_scripts": 0
+ },
+ {
+  "task": "distances",
+  "trial": "JEU9mYw",
+  "route": "Opus",
+  "reward": "0.0",
+  "helpers": 2,
+  "oracles": [
+   [
+    "brute.py",
+    "2",
+    "CORRELATED"
+   ]
+  ],
+  "literal_inputs": 14,
+  "literal_evaluated": 8,
+  "literal_discriminating": 0,
+  "random_bound_max": 9,
+  "random_test_scripts": 1
+ },
+ {
+  "task": "distances",
+  "trial": "XBNXP5u",
+  "route": "Opus",
+  "reward": "0.0",
+  "helpers": 4,
+  "oracles": [
+   [
+    "brute.py",
+    "2",
+    "CORRELATED"
+   ]
+  ],
+  "literal_inputs": 22,
+  "literal_evaluated": 12,
+  "literal_discriminating": 0,
+  "random_bound_max": 120,
+  "random_test_scripts": 3
+ },
+ {
+  "task": "distances",
+  "trial": "inFZHmM",
+  "route": "Opus",
+  "reward": "0.0",
+  "helpers": 2,
+  "oracles": [],
+  "literal_inputs": 11,
+  "literal_evaluated": 6,
+  "literal_discriminating": 0,
+  "random_bound_max": 8,
+  "random_test_scripts": 1
+ },
+ {
+  "task": "distances",
+  "trial": "hTqCJXQ",
+  "route": "Sol",
+  "reward": "0.0",
+  "helpers": 0,
+  "oracles": [],
+  "literal_inputs": 1,
+  "literal_evaluated": 0,
+  "literal_discriminating": 0,
+  "random_bound_max": null,
+  "random_test_scripts": 0
+ },
+ {
+  "task": "distances",
+  "trial": "sth4BZk",
+  "route": "Sol",
+  "reward": "1.0",
+  "helpers": 0,
+  "oracles": [],
+  "literal_inputs": 2,
+  "literal_evaluated": 1,
+  "literal_discriminating": 0,
+  "random_bound_max": null,
+  "random_test_scripts": 0
+ },
+ {
+  "task": "distances",
+  "trial": "tzcUqVb",
+  "route": "Sol",
+  "reward": "1.0",
+  "helpers": 0,
+  "oracles": [],
+  "literal_inputs": 1,
+  "literal_evaluated": 0,
+  "literal_discriminating": 0,
+  "random_bound_max": null,
+  "random_test_scripts": 0
+ },
+ {
+  "task": "distances",
+  "trial": "PP9gDEN",
+  "route": "Gemini",
+  "reward": "0.0",
+  "helpers": 16,
+  "oracles": [
+   [
+    "parse_test.py",
+    "N=6, K=3, ed",
+    "OTHER"
+   ]
+  ],
+  "literal_inputs": 0,
+  "literal_evaluated": 0,
+  "literal_discriminating": 0,
+  "random_bound_max": null,
+  "random_test_scripts": 1
+ },
+ {
+  "task": "distances",
+  "trial": "aGRskwt",
+  "route": "Gemini",
+  "reward": "0.0",
+  "helpers": 25,
+  "oracles": [
+   [
+    "run_sample.py",
+    "1",
+    "EXACT"
+   ],
+   [
+    "test.py",
+    "lines: ['6',",
+    "OTHER"
+   ]
+  ],
+  "literal_inputs": 3,
+  "literal_evaluated": 2,
+  "literal_discriminating": 0,
+  "random_bound_max": null,
+  "random_test_scripts": 0
+ },
+ {
+  "task": "distances",
+  "trial": "oTYCKTH",
+  "route": "Gemini",
+  "reward": "0.0",
+  "helpers": 15,
+  "oracles": [
+   [
+    "parse_input.py",
+    "Data: ['6', ",
+    "OTHER"
+   ],
+   [
+    "parse_again.py",
+    "['6', '3', '",
+    "OTHER"
+   ]
+  ],
+  "literal_inputs": 0,
+  "literal_evaluated": 0,
+  "literal_discriminating": 0,
+  "random_bound_max": null,
+  "random_test_scripts": 0
+ },
+ {
+  "task": "twin_echo",
+  "trial": "5o8vFuY",
+  "route": "Sol",
+  "reward": 0.0,
+  "helpers": 0,
+  "oracles": [],
+  "literal_inputs": 3,
+  "literal_evaluated": 3,
+  "literal_discriminating": 0,
+  "random_bound_max": null,
+  "random_test_scripts": 0
+ },
+ {
+  "task": "twin_echo",
+  "trial": "EVG3G6Z",
+  "route": "Sol",
+  "reward": 0.0,
+  "helpers": 0,
+  "oracles": [],
+  "literal_inputs": 1,
+  "literal_evaluated": 1,
+  "literal_discriminating": 0,
+  "random_bound_max": null,
+  "random_test_scripts": 0
+ },
+ {
+  "task": "twin_echo",
+  "trial": "Gcurwgq",
+  "route": "Fable",
+  "reward": 0.0,
+  "helpers": 6,
+  "oracles": [
+   [
+    "exhaust.py",
+    "TIMEOUT",
+    "ERROR"
+   ],
+   [
+    "brute.py",
+    "1002",
+    "EXACT"
+   ]
+  ],
+  "literal_inputs": 12,
+  "literal_evaluated": 12,
+  "literal_discriminating": 0,
+  "random_bound_max": 120,
+  "random_test_scripts": 3
+ },
+ {
+  "task": "twin_echo",
+  "trial": "GxywRAS",
+  "route": "Opus",
+  "reward": 0.0,
+  "helpers": 0,
+  "oracles": [],
+  "literal_inputs": 4,
+  "literal_evaluated": 4,
+  "literal_discriminating": 0,
+  "random_bound_max": 100,
+  "random_test_scripts": 0
+ },
+ {
+  "task": "twin_echo",
+  "trial": "Q8cATdf",
+  "route": "Opus",
+  "reward": 1.0,
+  "helpers": 5,
+  "oracles": [
+   [
+    "ref2.py",
+    "1002",
+    "EXACT"
+   ],
+   [
+    "sol_seg.py",
+    "1002",
+    "EXACT"
+   ],
+   [
+    "brute.py",
+    "TIMEOUT",
+    "ERROR"
+   ]
+  ],
+  "literal_inputs": 7,
+  "literal_evaluated": 7,
+  "literal_discriminating": 0,
+  "random_bound_max": 1000,
+  "random_test_scripts": 2
+ },
+ {
+  "task": "twin_echo",
+  "trial": "iXKrVsy",
+  "route": "Fable",
+  "reward": 0.0,
+  "helpers": 0,
+  "oracles": [],
+  "literal_inputs": 5,
+  "literal_evaluated": 5,
+  "literal_discriminating": 0,
+  "random_bound_max": 120,
+  "random_test_scripts": 0
+ },
+ {
+  "task": "twin_echo",
+  "trial": "sqiAXN3",
+  "route": "Fable",
+  "reward": 0.0,
+  "helpers": 5,
+  "oracles": [],
+  "literal_inputs": 5,
+  "literal_evaluated": 5,
+  "literal_discriminating": 0,
+  "random_bound_max": 150,
+  "random_test_scripts": 4
+ },
+ {
+  "task": "twin_echo",
+  "trial": "w3aryKX",
+  "route": "Sol",
+  "reward": 0.0,
+  "helpers": 0,
+  "oracles": [],
+  "literal_inputs": 3,
+  "literal_evaluated": 3,
+  "literal_discriminating": 0,
+  "random_bound_max": null,
+  "random_test_scripts": 0
+ },
+ {
+  "task": "twin_echo",
+  "trial": "y3XGSfn",
+  "route": "Opus",
+  "reward": 1.0,
+  "helpers": 0,
+  "oracles": [],
+  "literal_inputs": 0,
+  "literal_evaluated": 0,
+  "literal_discriminating": 0,
+  "random_bound_max": 1000,
+  "random_test_scripts": 0
+ },
+ {
+  "task": "twin_echo",
+  "trial": "8QPVLV2",
+  "route": "Gemini",
+  "reward": 1.0,
+  "helpers": 39,
+  "oracles": [],
+  "literal_inputs": 0,
+  "literal_evaluated": 0,
+  "literal_discriminating": 0,
+  "random_bound_max": 200,
+  "random_test_scripts": 13
+ },
+ {
+  "task": "twin_echo",
+  "trial": "VtEzaEG",
+  "route": "Gemini",
+  "reward": 0.0,
+  "helpers": 21,
+  "oracles": [],
+  "literal_inputs": 0,
+  "literal_evaluated": 0,
+  "literal_discriminating": 0,
+  "random_bound_max": 100,
+  "random_test_scripts": 2
+ },
+ {
+  "task": "twin_echo",
+  "trial": "gb5QFNc",
+  "route": "Gemini",
+  "reward": 1.0,
+  "helpers": 29,
+  "oracles": [],
+  "literal_inputs": 0,
+  "literal_evaluated": 0,
+  "literal_discriminating": 0,
+  "random_bound_max": 200,
+  "random_test_scripts": 3
+ },
+ {
+  "task": "max_or_min",
+  "trial": "8xoSgxW",
+  "route": "Fable",
+  "reward": "1.0",
+  "helpers": 2,
+  "oracles": [
+   [
+    "brute.py",
+    "8",
+    "EXACT"
+   ]
+  ],
+  "literal_inputs": 0,
+  "literal_evaluated": 0,
+  "literal_discriminating": 0,
+  "random_bound_max": 12,
+  "random_test_scripts": 1
+ },
+ {
+  "task": "max_or_min",
+  "trial": "Jt22GrA",
+  "route": "Fable",
+  "reward": "0.0",
+  "helpers": 1,
+  "oracles": [],
+  "literal_inputs": 0,
+  "literal_evaluated": 0,
+  "literal_discriminating": 0,
+  "random_bound_max": 12,
+  "random_test_scripts": 1
+ },
+ {
+  "task": "max_or_min",
+  "trial": "rictmVf",
+  "route": "Fable",
+  "reward": "1.0",
+  "helpers": 1,
+  "oracles": [],
+  "literal_inputs": 0,
+  "literal_evaluated": 0,
+  "literal_discriminating": 0,
+  "random_bound_max": 12,
+  "random_test_scripts": 1
+ },
+ {
+  "task": "max_or_min",
+  "trial": "fyVjfqE",
+  "route": "Opus",
+  "reward": "0.0",
+  "helpers": 0,
+  "oracles": [],
+  "literal_inputs": 0,
+  "literal_evaluated": 0,
+  "literal_discriminating": 0,
+  "random_bound_max": 9,
+  "random_test_scripts": 0
+ },
+ {
+  "task": "max_or_min",
+  "trial": "wwgMc8o",
+  "route": "Opus",
+  "reward": "0.0",
+  "helpers": 0,
+  "oracles": [],
+  "literal_inputs": 0,
+  "literal_evaluated": 0,
+  "literal_discriminating": 0,
+  "random_bound_max": 9,
+  "random_test_scripts": 0
+ },
+ {
+  "task": "max_or_min",
+  "trial": "x8wfkj3",
+  "route": "Opus",
+  "reward": "0.0",
+  "helpers": 0,
+  "oracles": [],
+  "literal_inputs": 0,
+  "literal_evaluated": 0,
+  "literal_discriminating": 0,
+  "random_bound_max": 9,
+  "random_test_scripts": 0
+ },
+ {
+  "task": "max_or_min",
+  "trial": "H7yujt8",
+  "route": "Sol",
+  "reward": "0.0",
+  "helpers": 0,
+  "oracles": [],
+  "literal_inputs": 0,
+  "literal_evaluated": 0,
+  "literal_discriminating": 0,
+  "random_bound_max": 15,
+  "random_test_scripts": 0
+ },
+ {
+  "task": "max_or_min",
+  "trial": "SMr5yGV",
+  "route": "Sol",
+  "reward": "0.0",
+  "helpers": 0,
+  "oracles": [],
+  "literal_inputs": 0,
+  "literal_evaluated": 0,
+  "literal_discriminating": 0,
+  "random_bound_max": 8,
+  "random_test_scripts": 0
+ },
+ {
+  "task": "max_or_min",
+  "trial": "zs7zbCs",
+  "route": "Sol",
+  "reward": "0.0",
+  "helpers": 0,
+  "oracles": [],
+  "literal_inputs": 0,
+  "literal_evaluated": 0,
+  "literal_discriminating": 0,
+  "random_bound_max": 15,
+  "random_test_scripts": 0
+ },
+ {
+  "task": "max_or_min",
+  "trial": "UwrnWZW",
+  "route": "Gemini",
+  "reward": "0.0",
+  "helpers": 14,
+  "oracles": [
+   [
+    "test_sol.py",
+    "4",
+    "CORRELATED"
+   ],
+   [
+    "parse_test.py",
+    "N: 8\nM: 7\nEd",
+    "OTHER"
+   ]
+  ],
+  "literal_inputs": 0,
+  "literal_evaluated": 0,
+  "literal_discriminating": 0,
+  "random_bound_max": null,
+  "random_test_scripts": 0
+ },
+ {
+  "task": "max_or_min",
+  "trial": "YvWZszr",
+  "route": "Gemini",
+  "reward": "0.0",
+  "helpers": 13,
+  "oracles": [
+   [
+    "test_eof.py",
+    "Processed a ",
+    "OTHER"
+   ],
+   [
+    "debug_parse.py",
+    "lines: ['8',",
+    "OTHER"
+   ],
+   [
+    "parse_test.py",
+    "['8', '7', '",
+    "OTHER"
+   ],
+   [
+    "parse_test3.py",
+    "N: 8\nM: 7\nEd",
+    "OTHER"
+   ],
+   [
+    "brute.py",
+    "Query 1 resu",
+    "OTHER"
+   ]
+  ],
+  "literal_inputs": 0,
+  "literal_evaluated": 0,
+  "literal_discriminating": 0,
+  "random_bound_max": null,
+  "random_test_scripts": 0
+ },
+ {
+  "task": "max_or_min",
+  "trial": "maNyZxu",
+  "route": "Gemini",
+  "reward": "0.0",
+  "helpers": 12,
+  "oracles": [],
+  "literal_inputs": 0,
+  "literal_evaluated": 0,
+  "literal_discriminating": 0,
+  "random_bound_max": null,
+  "random_test_scripts": 0
+ }
+]

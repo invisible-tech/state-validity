@@ -1,0 +1,6 @@
+{
+ "decoys": 200,
+ "function": "family",
+ "generator": "audits/twin_echo/a1_twin_echo.py",
+ "kind": "twin_echo_family"
+}

@@ -1,0 +1,74 @@
+[
+ {
+  "k": 23,
+  "meta": {
+   "n": 20,
+   "step_max": 100
+  },
+  "reference": "<redacted>",
+  "program": 3084,
+  "plan_score": 3107,
+  "forward_verified": true,
+  "verdict": "program_proved_wrong"
+ },
+ {
+  "k": 49,
+  "meta": {
+   "n": 20,
+   "step_max": 10
+  },
+  "reference": "<redacted>",
+  "program": 295,
+  "plan_score": 296,
+  "forward_verified": true,
+  "verdict": "program_proved_wrong"
+ },
+ {
+  "k": 71,
+  "meta": {
+   "n": 10,
+   "step_max": 100
+  },
+  "reference": "<redacted>",
+  "program": 1545,
+  "plan_score": 1553,
+  "forward_verified": true,
+  "verdict": "program_proved_wrong"
+ },
+ {
+  "k": 78,
+  "meta": {
+   "n": 18,
+   "step_max": 1000000
+  },
+  "reference": "<redacted>",
+  "program": 24486624,
+  "plan_score": 24513909,
+  "forward_verified": true,
+  "verdict": "program_proved_wrong"
+ },
+ {
+  "k": 103,
+  "meta": {
+   "n": 18,
+   "step_max": 1
+  },
+  "reference": "<redacted>",
+  "program": 34,
+  "plan_score": 35,
+  "forward_verified": true,
+  "verdict": "program_proved_wrong"
+ },
+ {
+  "k": 112,
+  "meta": {
+   "n": 20,
+   "step_max": 1000000
+  },
+  "reference": "<redacted>",
+  "program": 27237835,
+  "plan_score": 27322179,
+  "forward_verified": true,
+  "verdict": "program_proved_wrong"
+ }
+]

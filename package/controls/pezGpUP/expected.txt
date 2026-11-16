@@ -1,0 +1,4 @@
+basis: exact oracle (agrees with the program on every instance)
+recompute: oracle-py audits/fable/survey_line/exact_oracle_stdin.py
+recompute: script audits/fable/survey_line/replay.py expect="RESULT: REPRODUCED"
+witness.in 10

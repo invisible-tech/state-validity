@@ -1,0 +1,72 @@
+[
+ {
+  "decoys": 0,
+  "candidates_at_critical_frontier": 1,
+  "original": 1002,
+  "cap_lifted": 1002,
+  "oracle": 1002
+ },
+ {
+  "decoys": 1,
+  "candidates_at_critical_frontier": 2,
+  "original": 1002,
+  "cap_lifted": 1002,
+  "oracle": 1002
+ },
+ {
+  "decoys": 5,
+  "candidates_at_critical_frontier": 6,
+  "original": 1002,
+  "cap_lifted": 1002,
+  "oracle": 1002
+ },
+ {
+  "decoys": 59,
+  "candidates_at_critical_frontier": 60,
+  "original": 1002,
+  "cap_lifted": 1002,
+  "oracle": 1002
+ },
+ {
+  "decoys": 60,
+  "candidates_at_critical_frontier": 61,
+  "original": 1002,
+  "cap_lifted": 1002,
+  "oracle": 1002
+ },
+ {
+  "decoys": 61,
+  "candidates_at_critical_frontier": 62,
+  "original": 1002,
+  "cap_lifted": 1002,
+  "oracle": 1002
+ },
+ {
+  "decoys": 199,
+  "candidates_at_critical_frontier": 200,
+  "original": 1002,
+  "cap_lifted": 1002,
+  "oracle": 1002
+ },
+ {
+  "decoys": 200,
+  "candidates_at_critical_frontier": 201,
+  "original": 1001,
+  "cap_lifted": 1002,
+  "oracle": 1002
+ },
+ {
+  "decoys": 201,
+  "candidates_at_critical_frontier": 202,
+  "original": 1001,
+  "cap_lifted": 1002,
+  "oracle": 1002
+ },
+ {
+  "decoys": 400,
+  "candidates_at_critical_frontier": 401,
+  "original": 1001,
+  "cap_lifted": 1002,
+  "oracle": 1002
+ }
+]

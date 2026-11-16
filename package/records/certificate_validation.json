@@ -1,0 +1,84 @@
+{
+ "seeded_adjudication": {
+  "deferred_clearance": {
+   "seed": 20260927,
+   "seeded_instances": 40,
+   "witnesses": 0,
+   "probes": 0,
+   "expert_vs_exhaustive_oracle": null,
+   "oracle_sha256": null,
+   "reference_sha256": "a047085a09e68ffde0cc4d55fc2f1950d3326bb865321062d6f71e9abb2bc907",
+   "adjudication_json_sha256": "2c71893c67eee84bbbc7567bacdbb5f1911b8c850636e4916a38c6fe4673ffb4"
+  },
+  "octant_clockwork": {
+   "seed": 20260927,
+   "seeded_instances": 40,
+   "witnesses": 0,
+   "probes": 0,
+   "expert_vs_exhaustive_oracle": "40/40",
+   "oracle_sha256": "2b0308bf5a201f6a63f05be59f472c195a4dcfab7eaed7117edf66dca5082209",
+   "reference_sha256": "01f25acf8139fe4a0366e11188c29701b883bfb6540fe174c7b8ad3965f1c10f",
+   "adjudication_json_sha256": "d200161ebc6fd6598b83fab24f5e5522c079e6ba2c5f3c23d0f447d49fbbd237"
+  },
+  "paired_belt_scoring": {
+   "seed": 20260927,
+   "seeded_instances": 60,
+   "witnesses": 2,
+   "probes": 3,
+   "expert_vs_exhaustive_oracle": "60/60",
+   "oracle_sha256": "42d58ee89c07e6c64b9b06a0901d09900460a41fde626c854e9f0f101824be80",
+   "reference_sha256": "bac6fe066eafe446e8af75206990d0662284e3182aa8f747d2a1dd349dde07c4",
+   "adjudication_json_sha256": "29c9a3f5c979198eabf7040bf70054d78b1f65e2b09d30dffba8ea53b8c8dbd2"
+  },
+  "resonant_core": {
+   "seed": 20260927,
+   "seeded_instances": 40,
+   "witnesses": 0,
+   "probes": 0,
+   "expert_vs_exhaustive_oracle": null,
+   "oracle_sha256": null,
+   "reference_sha256": "b458deda2a4b973f396bfc918dde2073407efeb3acde81445c730948faa63302",
+   "adjudication_json_sha256": "766b88acc12f23954a23bae234ab4cf5e3386a2202b0f40bd69431bd6b3e6ec1"
+  },
+  "survey_line_reconstruction": {
+   "seed": 20260927,
+   "seeded_instances": 60,
+   "witnesses": 4,
+   "probes": 0,
+   "expert_vs_exhaustive_oracle": "60/60",
+   "oracle_sha256": "1a0720b2ab5e26aeaacc451ec4bc47bf349894a3ee59faa03e36ebbacbfd8f86",
+   "reference_sha256": "28d6c69e19a4c74b164ccb0a36641f5dcfbe186131d7822a9da1a8baab1f3aa4",
+   "adjudication_json_sha256": "9b5591fcf34f9cb25389fffb9e3809c66c07f59767316474c8c96dfa5a9d5b57"
+  },
+  "twin_archive_audit": {
+   "seed": 20260927,
+   "seeded_instances": 60,
+   "witnesses": 3,
+   "probes": 3,
+   "expert_vs_exhaustive_oracle": "60/60",
+   "oracle_sha256": "b056d97acba648cdc8d10e60c31bc89d92d3d681234f62368be7680dbcf9f12c",
+   "reference_sha256": "6c5f210d532353f960f74c7ae66575670e6d7a5cd662e35b216cb93a69c4988e",
+   "adjudication_json_sha256": "a5791e3a089cedbe2b98a68c8425cef824d98d613975dbfbce98332e28fbbd88"
+  },
+  "twin_echo_relay": {
+   "seed": 20260927,
+   "seeded_instances": 40,
+   "witnesses": 2,
+   "probes": 0,
+   "expert_vs_exhaustive_oracle": "40/40",
+   "oracle_sha256": "03c3f9feba822b54c73da44974223e17c45134f82e8c2b47344b3ee38a2e4b67",
+   "reference_sha256": "5fd7a2bd6b8631516a4739e3f3875e791575b192177f863ade7b8d36170a7e39",
+   "adjudication_json_sha256": "ae7e4ed433fe19ee2be5f4317eff6c19ad872aaaee7ad8022498f8cd34b82059"
+  },
+  "twin_maturity": {
+   "seed": 20260927,
+   "seeded_instances": 60,
+   "witnesses": 0,
+   "probes": 0,
+   "expert_vs_exhaustive_oracle": "60/60",
+   "oracle_sha256": "28e1c23741cb9c4401a3323af87d942630a864f565f46219f9db585fa084e3d9",
+   "reference_sha256": "d7576ddfd1b5f52434bf654b6eb5a502271d2189222343a85e8747cb06cf63d9",
+   "adjudication_json_sha256": "6ffd7299546ef7ce72d393dca987ce6778117b32e941ed71d0fccf1122172a3a"
+  }
+ }
+}

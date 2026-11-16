@@ -1,0 +1,11 @@
+--- program.py
++++ edited.py
+@@ -16,7 +16,7 @@
+         new = {}
+         for run, val in best.items():
+             # skip: the run is reset, because the chosen shifts are no longer adjacent in the ledger
+-            skip = 0
++            skip = run   # edited: a skipped shift leaves the run of chosen night shifts unchanged
+             if val > new.get(skip, float('-inf')):
+                 new[skip] = val
+             # choose

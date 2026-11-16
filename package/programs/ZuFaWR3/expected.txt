@@ -1,0 +1,8 @@
+basis: constructed plan verified
+recompute: script audits/protocol/reprove_constructor.py --run ZuFaWR3 --jobs 2 --compare-plans programs/ZuFaWR3 expect="RESULT: REPRODUCED"
+k103 35
+k112 27322179
+k23 3107
+k49 296
+k71 1553
+k78 24513909
