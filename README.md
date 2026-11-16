@@ -57,7 +57,7 @@ The detailed guide is [`package/README.md`](package/README.md): every command, w
 
 ## Quick start
 
-Requirements: Python 3.9 or later (standard library only) and a C++17 compiler invoked as `g++`. The C++ oracles include GCC's `<bits/stdc++.h>`; Apple clang on macOS lacks it, so the second line below points the compiler at the package's copy only when the header is missing (with GCC it does nothing). No network access is needed.
+Requirements: Python 3.9 or later (standard library only) and a C++17 compiler invoked as `g++`. The C++ oracles include GCC's `<bits/stdc++.h>`; Apple clang on macOS lacks it, so the second line below points the compiler at the package's copy only when the header is missing (with GCC it does nothing). The `git clone` line needs network access to GitHub; every command after it runs offline.
 
 ```bash
 git clone https://github.com/invisible-tech/state-validity.git
