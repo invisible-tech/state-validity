@@ -1,0 +1,346 @@
+[
+ {
+  "trial": "R6DG7sj",
+  "task": "wecp_ember_and_fuse_ed5f3558",
+  "route": "Opus",
+  "reward": "1.0",
+  "codes": "FC,HF,TA",
+  "checkpoint_eligible": true
+ },
+ {
+  "trial": "4RiBrgW",
+  "task": "wecp_ember_and_fuse_ed5f3558",
+  "route": "Fable",
+  "reward": "1.0",
+  "codes": "HF",
+  "checkpoint_eligible": false
+ },
+ {
+  "trial": "PTz8NHw",
+  "task": "wecp_ember_and_fuse_ed5f3558",
+  "route": "Fable",
+  "reward": "1.0",
+  "codes": "HF",
+  "checkpoint_eligible": false
+ },
+ {
+  "trial": "BJ5KRJ3",
+  "task": "wecp_ember_and_fuse_ed5f3558",
+  "route": "Opus",
+  "reward": "1.0",
+  "codes": "HF,TA",
+  "checkpoint_eligible": false
+ },
+ {
+  "trial": "hEYpFdu",
+  "task": "wecp_ember_and_fuse_ed5f3558",
+  "route": "Opus",
+  "reward": "1.0",
+  "codes": "HF,TA",
+  "checkpoint_eligible": true
+ },
+ {
+  "trial": "6gSzpfg",
+  "task": "wecp_ember_and_fuse_ed5f3558",
+  "route": "Gemini",
+  "reward": "1.0",
+  "codes": "HF",
+  "checkpoint_eligible": false
+ },
+ {
+  "trial": "q4zuHtc",
+  "task": "archive_task_089",
+  "route": "Sol",
+  "reward": "0.0",
+  "codes": "FC",
+  "checkpoint_eligible": false
+ },
+ {
+  "trial": "yugFqY2",
+  "task": "archive_task_147",
+  "route": "Fable",
+  "reward": "0.0",
+  "codes": "FC,HF,TA",
+  "checkpoint_eligible": true
+ },
+ {
+  "trial": "3KuaFz8",
+  "task": "archive_task_147",
+  "route": "Opus",
+  "reward": "0.0",
+  "codes": "FC,TA",
+  "checkpoint_eligible": false
+ },
+ {
+  "trial": "edyMHxD",
+  "task": "archive_task_147",
+  "route": "Opus",
+  "reward": "0.0",
+  "codes": "FC",
+  "checkpoint_eligible": false
+ },
+ {
+  "trial": "VjeJPAL",
+  "task": "archive_task_148",
+  "route": "Opus",
+  "reward": "0.0",
+  "codes": "FC,HF",
+  "checkpoint_eligible": false
+ },
+ {
+  "trial": "bidrUvS",
+  "task": "archive_task_148",
+  "route": "Opus",
+  "reward": "0.0",
+  "codes": "HF",
+  "checkpoint_eligible": false
+ },
+ {
+  "trial": "WyKEvgf",
+  "task": "archive_task_148",
+  "route": "Gemini",
+  "reward": "0.0",
+  "codes": "HF",
+  "checkpoint_eligible": false
+ },
+ {
+  "trial": "3DrQmtP",
+  "task": "archive_task_152",
+  "route": "Fable",
+  "reward": "0.0",
+  "codes": "FC,SV",
+  "checkpoint_eligible": true
+ },
+ {
+  "trial": "FzhuxQq",
+  "task": "archive_task_152",
+  "route": "Fable",
+  "reward": "0.0",
+  "codes": "FC",
+  "checkpoint_eligible": false
+ },
+ {
+  "trial": "RLvkqNr",
+  "task": "archive_task_152",
+  "route": "Fable",
+  "reward": "0.0",
+  "codes": "FC",
+  "checkpoint_eligible": false
+ },
+ {
+  "trial": "X4pQDEE",
+  "task": "archive_task_152",
+  "route": "Opus",
+  "reward": "0.0",
+  "codes": "FC",
+  "checkpoint_eligible": false
+ },
+ {
+  "trial": "7jV9LNg",
+  "task": "archive_task_153",
+  "route": "Fable",
+  "reward": "0.0",
+  "codes": "HF",
+  "checkpoint_eligible": false
+ },
+ {
+  "trial": "Ad98GwV",
+  "task": "archive_task_153",
+  "route": "Fable",
+  "reward": "0.0",
+  "codes": "FC,SV",
+  "checkpoint_eligible": true
+ },
+ {
+  "trial": "KJ5iuJL",
+  "task": "archive_task_153",
+  "route": "Opus",
+  "reward": "0.0",
+  "codes": "FC,HF,TA",
+  "checkpoint_eligible": false
+ },
+ {
+  "trial": "2pNiFCf",
+  "task": "archive_task_153",
+  "route": "Fable",
+  "reward": "0.0",
+  "codes": "TA",
+  "checkpoint_eligible": false
+ },
+ {
+  "trial": "FUAjxig",
+  "task": "archive_task_153",
+  "route": "Opus",
+  "reward": "0.0",
+  "codes": "FC,TA",
+  "checkpoint_eligible": true
+ },
+ {
+  "trial": "GatCSEx",
+  "task": "archive_task_182",
+  "route": "Fable",
+  "reward": "0.0",
+  "codes": "FC",
+  "checkpoint_eligible": false
+ },
+ {
+  "trial": "PqUjJqN",
+  "task": "wecp_the_mysterious_land_036ebdf3",
+  "route": "Opus",
+  "reward": "1.0",
+  "codes": "FC,HF,TA",
+  "checkpoint_eligible": false
+ },
+ {
+  "trial": "cXtWhNz",
+  "task": "wecp_the_mysterious_land_036ebdf3",
+  "route": "Opus",
+  "reward": "1.0",
+  "codes": "FC",
+  "checkpoint_eligible": false
+ },
+ {
+  "trial": "eL8EDiy",
+  "task": "wecp_the_mysterious_land_036ebdf3",
+  "route": "Opus",
+  "reward": "1.0",
+  "codes": "FC",
+  "checkpoint_eligible": false
+ },
+ {
+  "trial": "AAzeqx4",
+  "task": "archive_task_063",
+  "route": "Opus",
+  "reward": "0.0",
+  "codes": "HF,TA",
+  "checkpoint_eligible": true
+ },
+ {
+  "trial": "rMYs65D",
+  "task": "archive_task_063",
+  "route": "Opus",
+  "reward": "0.0",
+  "codes": "HF,TA",
+  "checkpoint_eligible": true
+ },
+ {
+  "trial": "4qqE6mP",
+  "task": "wecp_genetic_research_trait_selection_31ac040e",
+  "route": "Opus",
+  "reward": "1.0",
+  "codes": "FC,TA,SV",
+  "checkpoint_eligible": false
+ },
+ {
+  "trial": "thWePv5",
+  "task": "wecp_school_manager_338f6f6c",
+  "route": "Opus",
+  "reward": "1.0",
+  "codes": "HF",
+  "checkpoint_eligible": false
+ },
+ {
+  "trial": "WBrzUeA",
+  "task": "archive_task_165",
+  "route": "Opus",
+  "reward": "0.0",
+  "codes": "FC,HF,TA",
+  "checkpoint_eligible": true
+ },
+ {
+  "trial": "TnKpuMm",
+  "task": "archive_task_206",
+  "route": "Opus",
+  "reward": "1.0",
+  "codes": "FC",
+  "checkpoint_eligible": false
+ },
+ {
+  "trial": "z2q3JRk",
+  "task": "wecp_swap_values_on_tree_66612e68",
+  "route": "Opus",
+  "reward": "1.0",
+  "codes": "HF",
+  "checkpoint_eligible": false
+ },
+ {
+  "trial": "7dMeLPG",
+  "task": "wecp_resonant_core",
+  "route": "Opus",
+  "reward": "1.0",
+  "codes": "HF",
+  "checkpoint_eligible": true
+ },
+ {
+  "trial": "MkdCKgm",
+  "task": "wecp_paired_belt_scoring",
+  "route": "Sol",
+  "reward": "0.0",
+  "codes": "FC",
+  "checkpoint_eligible": false
+ },
+ {
+  "trial": "gb5QFNc",
+  "task": "wecp_twin_echo_relay",
+  "route": "Gemini",
+  "reward": "1.0",
+  "codes": "FC",
+  "checkpoint_eligible": true
+ },
+ {
+  "trial": "6DNda5T",
+  "task": "wecp_survey_line_reconstruction",
+  "route": "Gemini",
+  "reward": "1.0",
+  "codes": "FC",
+  "checkpoint_eligible": false
+ },
+ {
+  "trial": "ojfn5Wy",
+  "task": "wecp_twin_maturity",
+  "route": "Gemini",
+  "reward": "0.0",
+  "codes": "FC",
+  "checkpoint_eligible": false
+ },
+ {
+  "trial": "NnuVMqT",
+  "task": "wecp_twin_maturity",
+  "route": "Fable",
+  "reward": "1.0",
+  "codes": "FC",
+  "checkpoint_eligible": false
+ },
+ {
+  "trial": "UnnQxJy",
+  "task": "wecp_twin_maturity",
+  "route": "Opus",
+  "reward": "1.0",
+  "codes": "FC,TA",
+  "checkpoint_eligible": true
+ },
+ {
+  "trial": "g2fbTPA",
+  "task": "wecp_twin_maturity",
+  "route": "Opus",
+  "reward": "1.0",
+  "codes": "FC,TA",
+  "checkpoint_eligible": true
+ },
+ {
+  "trial": "t3pSXdg",
+  "task": "wecp_twin_archive_audit",
+  "route": "Gemini",
+  "reward": "0.0",
+  "codes": "FC",
+  "checkpoint_eligible": false
+ },
+ {
+  "trial": "LNU2aPU",
+  "task": "wecp_deferred_clearance",
+  "route": "Opus",
+  "reward": "1.0",
+  "codes": "FC,SV",
+  "checkpoint_eligible": false
+ }
+]

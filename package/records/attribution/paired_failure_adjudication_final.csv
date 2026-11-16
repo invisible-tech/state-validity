@@ -1,0 +1,87 @@
+route,task,accepted_peer_routes,category,state_mechanism,evidence_tier,second_pass
+Fable,archive_task_034,"{""Opus"": 2}",spec_io_contract,,,
+Fable,archive_task_047,"{""Gemini"": 2, ""Opus"": 3, ""Sol"": 3}",no_solution,,,
+Fable,archive_task_049,"{""Opus"": 1}",other_semantic,,,
+Fable,archive_task_052,"{""Gemini"": 1}",unresolved,,,
+Fable,wecp_distances_of_tree_again_8595685b,"{""Sol"": 2}",collision,collision,A,confirmed
+Fable,archive_task_063,"{""Gemini"": 3}",closure,,,
+Fable,wecp_genetic_research_trait_selection_31ac040e,"{""Gemini"": 3, ""Opus"": 3, ""Sol"": 3}",no_solution,,,
+Fable,archive_task_080,"{""Gemini"": 1}",closure,,,
+Fable,archive_task_087,"{""Gemini"": 3, ""Opus"": 2, ""Sol"": 3}",closure,,,control
+Fable,archive_task_089,"{""Gemini"": 1}",spec_io_contract,,,
+Fable,archive_task_093,"{""Gemini"": 1, ""Opus"": 3, ""Sol"": 3}",other_semantic,,,
+Fable,archive_task_107,"{""Opus"": 2, ""Sol"": 1}",other_semantic,,,
+Fable,archive_task_112,"{""Opus"": 2}",spec_io_contract,,,
+Fable,archive_task_123,"{""Gemini"": 1}",closure,,,
+Fable,archive_task_129,"{""Gemini"": 3, ""Opus"": 2, ""Sol"": 2}",spec_io_contract,,,
+Fable,archive_task_152,"{""Gemini"": 2, ""Opus"": 2}",spec_io_contract,,,
+Fable,archive_task_153,"{""Gemini"": 1}",spec_io_contract,,,
+Fable,archive_task_154,"{""Gemini"": 1, ""Opus"": 3, ""Sol"": 1}",other_semantic,,,
+Fable,archive_task_157,"{""Opus"": 2}",spec_io_contract,,,
+Fable,archive_task_165,"{""Gemini"": 1, ""Opus"": 1}",other_semantic,,,
+Fable,archive_task_173,"{""Opus"": 1, ""Sol"": 1}",other_semantic,,,control
+Fable,archive_task_174,"{""Opus"": 2}",spec_io_contract,,,
+Fable,archive_task_177,"{""Opus"": 1, ""Sol"": 2}",spec_io_contract,,,
+Fable,archive_task_182,"{""Gemini"": 2, ""Opus"": 2, ""Sol"": 2}",other_semantic,,,
+Fable,archive_task_194,"{""Gemini"": 1}",unresolved,,,unclear
+Fable,archive_task_196,"{""Gemini"": 1, ""Opus"": 2, ""Sol"": 1}",unresolved,,,
+Fable,archive_task_199,"{""Gemini"": 2, ""Opus"": 3, ""Sol"": 2}",no_solution,,,
+Fable,archive_task_204,"{""Gemini"": 2}",other_semantic,,,
+Fable,archive_task_205,"{""Gemini"": 1, ""Opus"": 2, ""Sol"": 1}",closure,,,
+Fable,archive_task_209,"{""Opus"": 3, ""Sol"": 1}",unresolved,,,
+Gemini,archive_task_005,"{""Fable"": 1, ""Opus"": 1, ""Sol"": 1}",other_semantic,,,
+Gemini,archive_task_034,"{""Opus"": 2}",spec_io_contract,,,
+Gemini,archive_task_046,"{""Fable"": 1, ""Opus"": 2, ""Sol"": 1}",spec_io_contract,,,
+Gemini,archive_task_049,"{""Opus"": 1}",spec_io_contract,,,
+Gemini,wecp_distances_of_tree_again_8595685b,"{""Sol"": 2}",collision,collision,A,confirmed
+Gemini,archive_task_076,"{""Fable"": 1, ""Opus"": 3, ""Sol"": 3}",other_semantic,,,
+Gemini,archive_task_095,"{""Fable"": 2, ""Opus"": 1, ""Sol"": 1}",other_semantic,,,
+Gemini,wecp_max_or_min_tree_35e808c2,"{""Fable"": 2}",transition,transition,A,confirmed
+Gemini,archive_task_107,"{""Opus"": 2, ""Sol"": 1}",other_semantic,,,
+Gemini,archive_task_112,"{""Opus"": 2}",unresolved,,,control
+Gemini,archive_task_135,"{""Fable"": 3, ""Opus"": 3, ""Sol"": 1}",collision,collision,B,confirmed
+Gemini,archive_task_147,"{""Fable"": 1, ""Opus"": 1}",other_semantic,,,
+Gemini,archive_task_157,"{""Opus"": 2}",spec_io_contract,,,
+Gemini,archive_task_173,"{""Opus"": 1, ""Sol"": 1}",other_semantic,,,
+Gemini,archive_task_174,"{""Opus"": 2}",unresolved,,,control
+Gemini,archive_task_177,"{""Opus"": 1, ""Sol"": 2}",spec_io_contract,,,
+Gemini,wecp_swap_values_on_tree_66612e68,"{""Fable"": 3, ""Opus"": 3, ""Sol"": 1}",pruning,pruning,B,confirmed
+Gemini,archive_task_183,"{""Fable"": 3, ""Opus"": 3, ""Sol"": 1}",spec_io_contract,,,
+Gemini,archive_task_186,"{""Fable"": 1, ""Opus"": 1}",spec_io_contract,,,
+Gemini,archive_task_206,"{""Fable"": 3, ""Opus"": 3, ""Sol"": 1}",other_semantic,,,
+Gemini,archive_task_209,"{""Opus"": 3, ""Sol"": 1}",unresolved,,,control
+Opus,archive_task_029,"{""Fable"": 3, ""Gemini"": 3}",unresolved,,,
+Opus,archive_task_052,"{""Gemini"": 1}",unresolved,,,control
+Opus,wecp_distances_of_tree_again_8595685b,"{""Sol"": 2}",collision,collision,A,confirmed
+Opus,archive_task_063,"{""Gemini"": 3}",closure,,,control
+Opus,archive_task_080,"{""Gemini"": 1}",closure,,,control
+Opus,archive_task_089,"{""Gemini"": 1}",unresolved,,,
+Opus,wecp_max_or_min_tree_35e808c2,"{""Fable"": 2}",transition,transition,A,confirmed
+Opus,archive_task_123,"{""Gemini"": 1}",closure,,,
+Opus,archive_task_148,"{""Fable"": 3, ""Gemini"": 1, ""Sol"": 3}",other_semantic,,,
+Opus,archive_task_153,"{""Gemini"": 1}",spec_io_contract,,,
+Opus,archive_task_194,"{""Gemini"": 1}",unresolved,,,unclear
+Opus,archive_task_204,"{""Gemini"": 2}",other_semantic,,,
+Sol,archive_task_003,"{""Fable"": 3, ""Gemini"": 1, ""Opus"": 3}",unresolved,,,
+Sol,archive_task_029,"{""Fable"": 3, ""Gemini"": 3}",unresolved,,,
+Sol,archive_task_034,"{""Opus"": 2}",spec_io_contract,,,
+Sol,archive_task_049,"{""Opus"": 1}",spec_io_contract,,,
+Sol,archive_task_052,"{""Gemini"": 1}",unresolved,,,
+Sol,archive_task_063,"{""Gemini"": 3}",closure,,,
+Sol,archive_task_080,"{""Gemini"": 1}",closure,,,
+Sol,archive_task_089,"{""Gemini"": 1}",spec_io_contract,,,
+Sol,wecp_max_or_min_tree_35e808c2,"{""Fable"": 2}",transition,transition,A,confirmed
+Sol,archive_task_112,"{""Opus"": 2}",unresolved,,,
+Sol,archive_task_123,"{""Gemini"": 1}",closure,,,
+Sol,archive_task_146,"{""Fable"": 3, ""Gemini"": 3, ""Opus"": 3}",closure,,,
+Sol,archive_task_147,"{""Fable"": 1, ""Opus"": 1}",spec_io_contract,,,control
+Sol,archive_task_152,"{""Gemini"": 2, ""Opus"": 2}",spec_io_contract,,,
+Sol,archive_task_153,"{""Gemini"": 1}",spec_io_contract,,,control
+Sol,archive_task_157,"{""Opus"": 2}",spec_io_contract,,,
+Sol,archive_task_165,"{""Gemini"": 1, ""Opus"": 1}",other_semantic,,,control
+Sol,archive_task_170,"{""Fable"": 3, ""Gemini"": 3, ""Opus"": 1}",other_semantic,,,
+Sol,archive_task_174,"{""Opus"": 2}",unresolved,,,
+Sol,archive_task_184,"{""Fable"": 3, ""Gemini"": 2, ""Opus"": 3}",closure,,,
+Sol,archive_task_186,"{""Fable"": 1, ""Opus"": 1}",spec_io_contract,,,
+Sol,archive_task_194,"{""Gemini"": 1}",unresolved,,,unclear
+Sol,archive_task_204,"{""Gemini"": 2}",other_semantic,,,

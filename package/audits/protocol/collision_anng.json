@@ -1,0 +1,51 @@
+{
+ "optimum": 10,
+ "program": 9,
+ "n_optimal_plans": 1,
+ "unrepresentable_reasons": [
+  "observes an erased (zero) gap"
+ ],
+ "h1": {
+  "move": [
+   1,
+   1,
+   "move right, erase left"
+  ],
+  "observes": [
+   [
+    0,
+    "E"
+   ],
+   [
+    2,
+    1
+   ]
+  ],
+  "residual": 8
+ },
+ "h2": {
+  "move": [
+   1,
+   1,
+   "move left, erase right"
+  ],
+  "observes": [
+   [
+    0,
+    2
+   ],
+   [
+    2,
+    1
+   ]
+  ],
+  "reading": [
+   2,
+   1,
+   0
+  ],
+  "residual": 6
+ },
+ "histories_enumerated": 28561,
+ "best_representable_total": 9
+}

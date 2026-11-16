@@ -1,0 +1,14 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: state-validity
+  title: state-validity
+  description: "Evidence package for the paper Diagnosing State Validity in Agent-Generated Code: program-level evidence of state-validity failures in agent-written programs."
+  annotations:
+    backstage.io/source-location: url:https://github.com/invisible-tech/state-validity
+    github.com/project-slug: invisible-tech/state-validity
+    security/data-classification: public
+spec:
+  type: documentation
+  lifecycle: experimental
+  owner: group:default/applied-research

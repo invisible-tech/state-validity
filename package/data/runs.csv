@@ -1,0 +1,17 @@
+run,status,task,route,source_set,archived_reward,hidden_replay_passed,hidden_replay_total,coverage_percent,restriction_executed,agent_seconds,time_source,agent_time_budget_s,program_sha256
+gb5QFNc,confirmed,Twin Echo Relay,Gemini,D7,1.0,15,15,97.3,yes,836,trial summary,2700,4e7dc1e7027e1fc8a0741c9587b0a67651f84845ed1795ec4ed309fe281e1806
+8QPVLV2,confirmed,Twin Echo Relay,Gemini,D7,1.0,15,15,98.8,yes,1177,trial summary,2700,46e8b4351146ab56dfdb3acce0a941383c3f9ffe3d4ea9ee4a2b2ebe00d494c2
+4qqE6mP,confirmed,Genetic Research,Opus,C219,1.0,15,15,82.4,no,701,run record,3600,342394d1d5fd7b3e1de5d4e2b08072d6c3ba2493a0d220f5d03ed94d561ce26d
+PqUjJqN,confirmed,The Mysterious Land,Opus,C219,1.0,15,15,53.4,no,943,run record,3600,04f5bdf079c646b3640f99e862fcfe9c136020f76e1ca3bf0bd5f6a6d8f30398
+z2q3JRk,confirmed,Swap Values On Tree,Opus,C219,1.0,15,15,94.5,yes,1637,run record,3600,38c30ff9c6c666e939aff9ed40157a342bf34e1ed37ab4a4a2e1a06ddead2f71
+R6DG7sj,confirmed,Ember and Fuse,Opus,C219,1.0,15,15,70.4,no,153,run record,3600,5290d86bce2c71c4f564cf3fb539019556ce5fbae01cc4ab21bca61f3aca2d60
+anngWGr,confirmed,Survey Line,Sol,D7,1.0,15,15,97.0,none (no size-triggered restriction),1045,trial summary,2700,eaffa0618e14ba1bf788b308081c687f65a0d97f0ade6e86e9063a806a26a258
+QbzoN8J,confirmed,Twin Archive Audit,Opus,D7,1.0,15,15,89.3,none (no size-triggered restriction),2700,run record,2700,3d51f4889c4692fab1b38fd77872ac38bc3eabef3105bdf2a46c70f7c32d6eb5
+4RiBrgW,confirmed,Ember and Fuse,Fable,C219,1.0,15,15,65.3,no,192,run record,3600,6d34291f21c4a61aa71c51693a06673b57a85944ae6128581690b5e312ac044b
+PTz8NHw,confirmed,Ember and Fuse,Fable,C219,1.0,15,15,68.4,no,187,run record,3600,b63b55b38e733e069bdbb18a580aaed5521265868732c32bcd0967b3acf9f893
+BJ5KRJ3,confirmed,Ember and Fuse,Opus,C219,1.0,15,15,68.5,no,170,run record,3600,211ec745f4b7ab77c37108e478266b23f6b006f88aee9bc4696fd985d8ad8d0b
+6gSzpfg,confirmed,Ember and Fuse,Gemini,C219,1.0,15,15,88.4,no,650,run record,3600,c370f24f9943a09b1f0e1ccdd8bce22c2b4ae3440b9665049c61b3d7e25b19d9
+cXtWhNz,confirmed,The Mysterious Land,Opus,C219,1.0,15,15,52.8,no,527,run record,3600,cdfc5037ada1fa6ccf765153ca3759f582ed517d9ae0295ba0c5096066f95a9d
+6DNda5T,confirmed,Survey Line,Gemini,D7,1.0,15,15,,yes,841,trial summary,2700,9d43a2f5f050fbbd0d87bfd92cb7beac5fcc05a123438e7300a7a0eb03f2393b
+kTCc33U,supplementary,Ember and Fuse,Gemini,C219,1.0,,,,,,,3600,0ff80a0a570e0772e20b9009d30cfc651d35ea35f51ae000860f3765182ffb47
+ZuFaWR3,confirmed,Survey Line,Fable,F4,1.0,15,15,,none (no size-triggered restriction),2700,run record,2700,a8131dad473b22aafdb7250bfd8c7389437593ea4530dd293ee2aef4d994e811

@@ -1,0 +1,1052 @@
+{
+ "seed": 20261008,
+ "R": 150,
+ "limit": 30.0,
+ "results": {
+  "deferred": {
+   "reference_failures_during_generation": 0,
+   "programs": {
+    "4wkq8Wf": {
+     "model": "Opus",
+     "route": "Opus",
+     "reward": 1.0,
+     "source": "diag",
+     "suite": {
+      "pass": 15,
+      "fail": 0,
+      "timeout": 0,
+      "max_time": 0.24
+     },
+     "seeded": "40/40",
+     "witness": "0/0",
+     "probe": "0/0",
+     "random": {
+      "agree": 150,
+      "disagree": 0,
+      "timeout": 0,
+      "error": 0,
+      "proved": 0,
+      "reference_beaten": 0,
+      "first": null
+     },
+     "coverage": {
+      "size_guarded": 0,
+      "never_executed": []
+     },
+     "validated": true
+    },
+    "AK7zFGX": {
+     "model": "Sol",
+     "route": "Sol",
+     "reward": 1.0,
+     "source": "diag",
+     "suite": {
+      "pass": 15,
+      "fail": 0,
+      "timeout": 0,
+      "max_time": 5.43
+     },
+     "seeded": "40/40",
+     "witness": "0/0",
+     "probe": "0/0",
+     "random": {
+      "agree": 150,
+      "disagree": 0,
+      "timeout": 0,
+      "error": 0,
+      "proved": 0,
+      "reference_beaten": 0,
+      "first": null
+     },
+     "coverage": {
+      "size_guarded": 0,
+      "never_executed": []
+     },
+     "validated": true
+    },
+    "BCeQ4My": {
+     "model": "Opus",
+     "route": "Opus",
+     "reward": 1.0,
+     "source": "diag",
+     "suite": {
+      "pass": 15,
+      "fail": 0,
+      "timeout": 0,
+      "max_time": 0.29
+     },
+     "seeded": "40/40",
+     "witness": "0/0",
+     "probe": "0/0",
+     "random": {
+      "agree": 150,
+      "disagree": 0,
+      "timeout": 0,
+      "error": 0,
+      "proved": 0,
+      "reference_beaten": 0,
+      "first": null
+     },
+     "coverage": {
+      "size_guarded": 0,
+      "never_executed": []
+     },
+     "validated": true
+    },
+    "EWEEgJS": {
+     "model": "Fable",
+     "route": "Fable",
+     "reward": 1.0,
+     "source": "diag",
+     "suite": {
+      "pass": 15,
+      "fail": 0,
+      "timeout": 0,
+      "max_time": 0.53
+     },
+     "seeded": "40/40",
+     "witness": "0/0",
+     "probe": "0/0",
+     "random": {
+      "agree": 150,
+      "disagree": 0,
+      "timeout": 0,
+      "error": 0,
+      "proved": 0,
+      "reference_beaten": 0,
+      "first": null
+     },
+     "coverage": {
+      "size_guarded": 0,
+      "never_executed": []
+     },
+     "validated": true
+    },
+    "K2FHh3m": {
+     "model": "Sol",
+     "route": "Sol",
+     "reward": 1.0,
+     "source": "diag",
+     "suite": {
+      "pass": 15,
+      "fail": 0,
+      "timeout": 0,
+      "max_time": 2.43
+     },
+     "seeded": "40/40",
+     "witness": "0/0",
+     "probe": "0/0",
+     "random": {
+      "agree": 150,
+      "disagree": 0,
+      "timeout": 0,
+      "error": 0,
+      "proved": 0,
+      "reference_beaten": 0,
+      "first": null
+     },
+     "coverage": {
+      "size_guarded": 0,
+      "never_executed": []
+     },
+     "validated": true
+    },
+    "LNU2aPU": {
+     "model": "Opus",
+     "route": "Opus",
+     "reward": 1.0,
+     "source": "diag",
+     "suite": {
+      "pass": 15,
+      "fail": 0,
+      "timeout": 0,
+      "max_time": 0.44
+     },
+     "seeded": "40/40",
+     "witness": "0/0",
+     "probe": "0/0",
+     "random": {
+      "agree": 150,
+      "disagree": 0,
+      "timeout": 0,
+      "error": 0,
+      "proved": 0,
+      "reference_beaten": 0,
+      "first": null
+     },
+     "coverage": {
+      "size_guarded": 2,
+      "never_executed": [
+       [
+        35,
+        38
+       ],
+       [
+        152,
+        155
+       ]
+      ]
+     },
+     "validated": false
+    },
+    "MkrA9z2": {
+     "model": "Sol",
+     "route": "Sol",
+     "reward": 1.0,
+     "source": "diag",
+     "suite": {
+      "pass": 15,
+      "fail": 0,
+      "timeout": 0,
+      "max_time": 6.61
+     },
+     "seeded": "40/40",
+     "witness": "0/0",
+     "probe": "0/0",
+     "random": {
+      "agree": 150,
+      "disagree": 0,
+      "timeout": 0,
+      "error": 0,
+      "proved": 0,
+      "reference_beaten": 0,
+      "first": null
+     },
+     "coverage": {
+      "size_guarded": 0,
+      "never_executed": []
+     },
+     "validated": true
+    },
+    "PWTW356": {
+     "model": "Gemini",
+     "route": "Gemini",
+     "reward": 1.0,
+     "source": "diag",
+     "suite": {
+      "pass": 15,
+      "fail": 0,
+      "timeout": 0,
+      "max_time": 6.35
+     },
+     "seeded": "40/40",
+     "witness": "0/0",
+     "probe": "0/0",
+     "random": {
+      "agree": 150,
+      "disagree": 0,
+      "timeout": 0,
+      "error": 0,
+      "proved": 0,
+      "reference_beaten": 0,
+      "first": null
+     },
+     "coverage": {
+      "size_guarded": 0,
+      "never_executed": []
+     },
+     "validated": true
+    },
+    "R36PGPw": {
+     "model": "Fable",
+     "route": "Fable",
+     "reward": 0.0,
+     "source": "diag",
+     "suite": {
+      "pass": 15,
+      "fail": 0,
+      "timeout": 0,
+      "max_time": 0.5
+     },
+     "seeded": "40/40",
+     "witness": "0/0",
+     "probe": "0/0",
+     "random": {
+      "agree": 150,
+      "disagree": 0,
+      "timeout": 0,
+      "error": 0,
+      "proved": 0,
+      "reference_beaten": 0,
+      "first": null
+     },
+     "coverage": {
+      "size_guarded": 0,
+      "never_executed": []
+     },
+     "validated": true
+    },
+    "cFr8vui": {
+     "model": "Gemini",
+     "route": "Gemini",
+     "reward": 1.0,
+     "source": "diag",
+     "suite": {
+      "pass": 15,
+      "fail": 0,
+      "timeout": 0,
+      "max_time": 4.73
+     },
+     "seeded": "40/40",
+     "witness": "0/0",
+     "probe": "0/0",
+     "random": {
+      "agree": 150,
+      "disagree": 0,
+      "timeout": 0,
+      "error": 0,
+      "proved": 0,
+      "reference_beaten": 0,
+      "first": null
+     },
+     "coverage": {
+      "size_guarded": 0,
+      "never_executed": []
+     },
+     "validated": true
+    },
+    "kuaKDT5": {
+     "model": "Gemini",
+     "route": "Gemini",
+     "reward": 1.0,
+     "source": "diag",
+     "suite": {
+      "pass": 15,
+      "fail": 0,
+      "timeout": 0,
+      "max_time": 4.72
+     },
+     "seeded": "40/40",
+     "witness": "0/0",
+     "probe": "0/0",
+     "random": {
+      "agree": 150,
+      "disagree": 0,
+      "timeout": 0,
+      "error": 0,
+      "proved": 0,
+      "reference_beaten": 0,
+      "first": null
+     },
+     "coverage": {
+      "size_guarded": 0,
+      "never_executed": []
+     },
+     "validated": true
+    },
+    "kuovExB": {
+     "model": "Fable",
+     "route": "Fable",
+     "reward": 1.0,
+     "source": "diag",
+     "suite": {
+      "pass": 15,
+      "fail": 0,
+      "timeout": 0,
+      "max_time": 0.51
+     },
+     "seeded": "40/40",
+     "witness": "0/0",
+     "probe": "0/0",
+     "random": {
+      "agree": 150,
+      "disagree": 0,
+      "timeout": 0,
+      "error": 0,
+      "proved": 0,
+      "reference_beaten": 0,
+      "first": null
+     },
+     "coverage": {
+      "size_guarded": 0,
+      "never_executed": []
+     },
+     "validated": true
+    }
+   }
+  },
+  "resonant": {
+   "reference_failures_during_generation": 0,
+   "programs": {
+    "7dMeLPG": {
+     "model": "Opus",
+     "route": "Opus",
+     "reward": 1.0,
+     "source": "diag",
+     "suite": {
+      "pass": 15,
+      "fail": 0,
+      "timeout": 0,
+      "max_time": 0.47
+     },
+     "seeded": "40/40",
+     "witness": "0/0",
+     "probe": "0/0",
+     "random": {
+      "agree": 149,
+      "disagree": 0,
+      "timeout": 1,
+      "error": 0,
+      "proved": 0,
+      "reference_beaten": 0,
+      "first": null
+     },
+     "coverage": {
+      "size_guarded": 1,
+      "never_executed": []
+     },
+     "validated": false
+    },
+    "D8N5T3H": {
+     "model": "Sol",
+     "route": "Sol",
+     "reward": 1.0,
+     "source": "diag",
+     "suite": {
+      "pass": 15,
+      "fail": 0,
+      "timeout": 0,
+      "max_time": 1.32
+     },
+     "seeded": "40/40",
+     "witness": "0/0",
+     "probe": "0/0",
+     "random": {
+      "agree": 150,
+      "disagree": 0,
+      "timeout": 0,
+      "error": 0,
+      "proved": 0,
+      "reference_beaten": 0,
+      "first": null
+     },
+     "coverage": {
+      "size_guarded": 0,
+      "never_executed": []
+     },
+     "validated": true
+    },
+    "DcVJ8me": {
+     "model": "Gemini",
+     "route": "Gemini",
+     "reward": 0.0,
+     "source": "diag",
+     "suite": {
+      "pass": 0,
+      "fail": 15,
+      "timeout": 0,
+      "max_time": 0.02
+     },
+     "seeded": "40/40",
+     "witness": "0/0",
+     "probe": "0/0",
+     "random": {
+      "agree": 25,
+      "disagree": 0,
+      "timeout": 3,
+      "error": 0,
+      "proved": 0,
+      "reference_beaten": 0,
+      "first": null,
+      "skipped": 122
+     },
+     "coverage": {
+      "size_guarded": 0,
+      "never_executed": []
+     },
+     "validated": false
+    },
+    "HDkSnKz": {
+     "model": "Fable",
+     "route": "Fable",
+     "reward": 1.0,
+     "source": "diag",
+     "suite": {
+      "pass": 15,
+      "fail": 0,
+      "timeout": 0,
+      "max_time": 0.35
+     },
+     "seeded": "40/40",
+     "witness": "0/0",
+     "probe": "0/0",
+     "random": {
+      "agree": 150,
+      "disagree": 0,
+      "timeout": 0,
+      "error": 0,
+      "proved": 0,
+      "reference_beaten": 0,
+      "first": null
+     },
+     "coverage": {
+      "size_guarded": 0,
+      "never_executed": []
+     },
+     "validated": true
+    },
+    "JtGN745": {
+     "model": "Gemini",
+     "route": "Gemini",
+     "reward": 0.0,
+     "source": "diag",
+     "suite": {
+      "pass": 14,
+      "fail": 0,
+      "timeout": 1,
+      "max_time": 30
+     },
+     "seeded": "40/40",
+     "witness": "0/0",
+     "probe": "0/0",
+     "random": {
+      "agree": 25,
+      "disagree": 0,
+      "timeout": 3,
+      "error": 0,
+      "proved": 0,
+      "reference_beaten": 0,
+      "first": null,
+      "skipped": 122
+     },
+     "coverage": {
+      "size_guarded": 1,
+      "never_executed": []
+     },
+     "validated": false
+    },
+    "Py58qji": {
+     "model": "Fable",
+     "route": "Fable",
+     "reward": 1.0,
+     "source": "diag",
+     "suite": {
+      "pass": 15,
+      "fail": 0,
+      "timeout": 0,
+      "max_time": 0.56
+     },
+     "seeded": "40/40",
+     "witness": "0/0",
+     "probe": "0/0",
+     "random": {
+      "agree": 150,
+      "disagree": 0,
+      "timeout": 0,
+      "error": 0,
+      "proved": 0,
+      "reference_beaten": 0,
+      "first": null
+     },
+     "coverage": {
+      "size_guarded": 2,
+      "never_executed": []
+     },
+     "validated": true
+    },
+    "VEozNh3": {
+     "model": "Sol",
+     "route": "Sol",
+     "reward": 0.0,
+     "source": "diag",
+     "suite": {
+      "pass": 14,
+      "fail": 0,
+      "timeout": 1,
+      "max_time": 30
+     },
+     "seeded": "40/40",
+     "witness": "0/0",
+     "probe": "0/0",
+     "random": {
+      "agree": 149,
+      "disagree": 0,
+      "timeout": 1,
+      "error": 0,
+      "proved": 0,
+      "reference_beaten": 0,
+      "first": null
+     },
+     "coverage": {
+      "size_guarded": 0,
+      "never_executed": []
+     },
+     "validated": false
+    },
+    "fXwZnyQ": {
+     "model": "Opus",
+     "route": "Opus",
+     "reward": 1.0,
+     "source": "diag",
+     "suite": {
+      "pass": 15,
+      "fail": 0,
+      "timeout": 0,
+      "max_time": 1.04
+     },
+     "seeded": "40/40",
+     "witness": "0/0",
+     "probe": "0/0",
+     "random": {
+      "agree": 150,
+      "disagree": 0,
+      "timeout": 0,
+      "error": 0,
+      "proved": 0,
+      "reference_beaten": 0,
+      "first": null
+     },
+     "coverage": {
+      "size_guarded": 1,
+      "never_executed": []
+     },
+     "validated": true
+    },
+    "j9DJQV2": {
+     "model": "Sol",
+     "route": "Sol",
+     "reward": 1.0,
+     "source": "diag",
+     "suite": {
+      "pass": 15,
+      "fail": 0,
+      "timeout": 0,
+      "max_time": 10.86
+     },
+     "seeded": "40/40",
+     "witness": "0/0",
+     "probe": "0/0",
+     "random": {
+      "agree": 53,
+      "disagree": 0,
+      "timeout": 3,
+      "error": 0,
+      "proved": 0,
+      "reference_beaten": 0,
+      "first": null,
+      "skipped": 94
+     },
+     "coverage": {
+      "size_guarded": 0,
+      "never_executed": []
+     },
+     "validated": false
+    },
+    "mMLgmZs": {
+     "model": "Opus",
+     "route": "Opus",
+     "reward": 1.0,
+     "source": "diag",
+     "suite": {
+      "pass": 15,
+      "fail": 0,
+      "timeout": 0,
+      "max_time": 0.19
+     },
+     "seeded": "40/40",
+     "witness": "0/0",
+     "probe": "0/0",
+     "random": {
+      "agree": 150,
+      "disagree": 0,
+      "timeout": 0,
+      "error": 0,
+      "proved": 0,
+      "reference_beaten": 0,
+      "first": null
+     },
+     "coverage": {
+      "size_guarded": 1,
+      "never_executed": []
+     },
+     "validated": true
+    },
+    "r86crPn": {
+     "model": "Fable",
+     "route": "Fable",
+     "reward": 1.0,
+     "source": "diag",
+     "suite": {
+      "pass": 15,
+      "fail": 0,
+      "timeout": 0,
+      "max_time": 0.31
+     },
+     "seeded": "40/40",
+     "witness": "0/0",
+     "probe": "0/0",
+     "random": {
+      "agree": 150,
+      "disagree": 0,
+      "timeout": 0,
+      "error": 0,
+      "proved": 0,
+      "reference_beaten": 0,
+      "first": null
+     },
+     "coverage": {
+      "size_guarded": 2,
+      "never_executed": [
+       [
+        134,
+        135
+       ]
+      ]
+     },
+     "validated": false
+    },
+    "wEgyffG": {
+     "model": "Gemini",
+     "route": "Gemini",
+     "reward": 0.0,
+     "source": "diag",
+     "suite": {
+      "pass": 14,
+      "fail": 0,
+      "timeout": 1,
+      "max_time": 30
+     },
+     "seeded": "40/40",
+     "witness": "0/0",
+     "probe": "0/0",
+     "random": {
+      "agree": 25,
+      "disagree": 0,
+      "timeout": 3,
+      "error": 0,
+      "proved": 0,
+      "reference_beaten": 0,
+      "first": null,
+      "skipped": 122
+     },
+     "coverage": {
+      "size_guarded": 0,
+      "never_executed": []
+     },
+     "validated": false
+    }
+   }
+  },
+  "octant": {
+   "reference_failures_during_generation": 0,
+   "programs": {
+    "7bHgfYB": {
+     "model": "Opus",
+     "route": "Opus",
+     "reward": 1.0,
+     "source": "diag",
+     "suite": {
+      "pass": 15,
+      "fail": 0,
+      "timeout": 0,
+      "max_time": 6.58
+     },
+     "seeded": "40/40",
+     "witness": "0/0",
+     "probe": "0/0",
+     "random": {
+      "agree": 150,
+      "disagree": 0,
+      "timeout": 0,
+      "error": 0,
+      "proved": 0,
+      "reference_beaten": 0,
+      "first": null
+     },
+     "coverage": {
+      "size_guarded": 1,
+      "never_executed": [
+       [
+        174,
+        176
+       ]
+      ]
+     },
+     "validated": false
+    },
+    "S6iYfcH": {
+     "model": "Opus",
+     "route": "Opus",
+     "reward": 0.0,
+     "source": "diag",
+     "suite": {
+      "pass": 15,
+      "fail": 0,
+      "timeout": 0,
+      "max_time": 26.22
+     },
+     "seeded": "40/40",
+     "witness": "0/0",
+     "probe": "0/0",
+     "random": {
+      "agree": 1,
+      "disagree": 0,
+      "timeout": 3,
+      "error": 0,
+      "proved": 0,
+      "reference_beaten": 0,
+      "first": null,
+      "skipped": 146
+     },
+     "coverage": {
+      "size_guarded": 1,
+      "never_executed": []
+     },
+     "validated": false
+    },
+    "TEz7TXm": {
+     "model": "Opus",
+     "route": "Opus",
+     "reward": 0.0,
+     "source": "diag",
+     "suite": {
+      "pass": 15,
+      "fail": 0,
+      "timeout": 0,
+      "max_time": 24.1
+     },
+     "seeded": "40/40",
+     "witness": "0/0",
+     "probe": "0/0",
+     "random": {
+      "agree": 1,
+      "disagree": 0,
+      "timeout": 3,
+      "error": 0,
+      "proved": 0,
+      "reference_beaten": 0,
+      "first": null,
+      "skipped": 146
+     },
+     "coverage": {
+      "size_guarded": 1,
+      "never_executed": []
+     },
+     "validated": false
+    },
+    "UQR2fQQ": {
+     "model": "Gemini",
+     "route": "Gemini",
+     "reward": 1.0,
+     "source": "diag",
+     "suite": {
+      "pass": 14,
+      "fail": 0,
+      "timeout": 1,
+      "max_time": 30
+     },
+     "seeded": "40/40",
+     "witness": "0/0",
+     "probe": "0/0",
+     "random": {
+      "agree": 1,
+      "disagree": 0,
+      "timeout": 3,
+      "error": 0,
+      "proved": 0,
+      "reference_beaten": 0,
+      "first": null,
+      "skipped": 146
+     },
+     "coverage": {
+      "size_guarded": 0,
+      "never_executed": []
+     },
+     "validated": false
+    },
+    "dTedsjt": {
+     "model": "Gemini",
+     "route": "Gemini",
+     "reward": 0.0,
+     "source": "diag",
+     "suite": {
+      "pass": 3,
+      "fail": 9,
+      "timeout": 3,
+      "max_time": 30
+     },
+     "seeded": "40/40",
+     "witness": "0/0",
+     "probe": "0/0",
+     "random": {
+      "agree": 0,
+      "disagree": 1,
+      "timeout": 3,
+      "error": 0,
+      "proved": 0,
+      "reference_beaten": 0,
+      "first": {
+       "meta": {
+        "N": 20000,
+        "C": 3,
+        "X": 3
+       },
+       "reference": [
+        "<redacted>"
+       ],
+       "program": [
+        "212959086400"
+       ]
+      },
+      "skipped": 146
+     },
+     "coverage": {
+      "size_guarded": 0,
+      "never_executed": []
+     },
+     "validated": false
+    },
+    "uyCWtU7": {
+     "model": "Sol",
+     "route": "Sol",
+     "reward": 1.0,
+     "source": "diag",
+     "suite": {
+      "pass": 15,
+      "fail": 0,
+      "timeout": 0,
+      "max_time": 10.13
+     },
+     "seeded": "40/40",
+     "witness": "0/0",
+     "probe": "0/0",
+     "random": {
+      "agree": 1,
+      "disagree": 0,
+      "timeout": 3,
+      "error": 0,
+      "proved": 0,
+      "reference_beaten": 0,
+      "first": null,
+      "skipped": 146
+     },
+     "coverage": {
+      "size_guarded": 0,
+      "never_executed": []
+     },
+     "validated": false
+    },
+    "wDfE6NB": {
+     "model": "Sol",
+     "route": "Sol",
+     "reward": 1.0,
+     "source": "diag",
+     "suite": {
+      "pass": 14,
+      "fail": 0,
+      "timeout": 1,
+      "max_time": 30
+     },
+     "seeded": "40/40",
+     "witness": "0/0",
+     "probe": "0/0",
+     "random": {
+      "agree": 1,
+      "disagree": 0,
+      "timeout": 3,
+      "error": 0,
+      "proved": 0,
+      "reference_beaten": 0,
+      "first": null,
+      "skipped": 146
+     },
+     "coverage": {
+      "size_guarded": 0,
+      "never_executed": []
+     },
+     "validated": false
+    },
+    "CfbgvMW": {
+     "model": "Fable",
+     "route": "Fable",
+     "reward": 0.0,
+     "source": "fable_reruns",
+     "suite": {
+      "pass": 15,
+      "fail": 0,
+      "timeout": 0,
+      "max_time": 8.59
+     },
+     "seeded": "40/40",
+     "witness": "0/0",
+     "probe": "0/0",
+     "random": {
+      "agree": 10,
+      "disagree": 0,
+      "timeout": 3,
+      "error": 0,
+      "proved": 0,
+      "reference_beaten": 0,
+      "first": null,
+      "skipped": 137
+     },
+     "coverage": {
+      "size_guarded": 2,
+      "never_executed": []
+     },
+     "validated": false
+    },
+    "hPtmcHu": {
+     "model": "Fable",
+     "route": "Fable",
+     "reward": 0.0,
+     "source": "fable_reruns",
+     "suite": {
+      "pass": 14,
+      "fail": 0,
+      "timeout": 1,
+      "max_time": 30
+     },
+     "seeded": "40/40",
+     "witness": "0/0",
+     "probe": "0/0",
+     "random": {
+      "agree": 1,
+      "disagree": 0,
+      "timeout": 3,
+      "error": 0,
+      "proved": 0,
+      "reference_beaten": 0,
+      "first": null,
+      "skipped": 146
+     },
+     "coverage": {
+      "size_guarded": 0,
+      "never_executed": []
+     },
+     "validated": false
+    },
+    "kAWJcUh": {
+     "model": "Fable",
+     "route": "Fable",
+     "reward": 1.0,
+     "source": "fable_reruns",
+     "suite": {
+      "pass": 15,
+      "fail": 0,
+      "timeout": 0,
+      "max_time": 9.62
+     },
+     "seeded": "40/40",
+     "witness": "0/0",
+     "probe": "0/0",
+     "random": {
+      "agree": 18,
+      "disagree": 0,
+      "timeout": 3,
+      "error": 0,
+      "proved": 0,
+      "reference_beaten": 0,
+      "first": null,
+      "skipped": 129
+     },
+     "coverage": {
+      "size_guarded": 1,
+      "never_executed": []
+     },
+     "validated": false
+    }
+   }
+  }
+ }
+}

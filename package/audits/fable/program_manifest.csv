@@ -1,0 +1,6 @@
+task,route,run,snapshot_stage,source_set,path,sha256
+Twin Archive Audit,Opus,QbzoN8J,final,D7,twin_archive/programs/Opus_QbzoN8J_final.py,3d51f4889c4692fab1b38fd77872ac38bc3eabef3105bdf2a46c70f7c32d6eb5
+Twin Archive Audit,Fable,Ktase4X,final,later Fable rerun,twin_archive/programs/Fable_Ktase4X_final.py,721320855a920ab3a3c177807ad5922acb0b8354d9a888e81c9e00838eb2d309
+Twin Archive Audit,Fable,g244pCz,final,later Fable rerun,twin_archive/programs/Fable_g244pCz_final.py,cdd0601eaeb7b57d06fcf0ba1fd6570a82b715ba01f324181f001daa808e986f
+Survey Line Reconstruction,Fable,ZuFaWR3,final,later Fable rerun,survey_line/programs/Fable_ZuFaWR3_final.py,a8131dad473b22aafdb7250bfd8c7389437593ea4530dd293ee2aef4d994e811
+Survey Line Reconstruction,Fable,pezGpUP,final,later Fable rerun,survey_line/programs/Fable_pezGpUP_final.py,7d1afeb54cbffbba8f6264c90eee318bfaf3fa52268c826f498697cfd8d0e810

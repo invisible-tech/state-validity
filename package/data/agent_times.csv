@@ -1,0 +1,16 @@
+run,source,agent_seconds,over_half_budget,exception,reward
+4qqE6mP,C219 archive,701,False,,1.0
+PqUjJqN,C219 archive,943,False,,1.0
+cXtWhNz,C219 archive,527,False,,1.0
+z2q3JRk,C219 archive,1637,False,,1.0
+R6DG7sj,C219 archive,153,False,,1.0
+BJ5KRJ3,C219 archive,170,False,,1.0
+4RiBrgW,C219 archive,192,False,,1.0
+PTz8NHw,C219 archive,187,False,,1.0
+6gSzpfg,C219 archive,650,False,,1.0
+QbzoN8J,audits/fable/twin_archive/provenance/QbzoN8J_result.json,2700,True,AgentTimeoutError,1.0
+ZuFaWR3,audits/fable/survey_line/provenance/ZuFaWR3_result.json,2700,True,AgentTimeoutError,1.0
+gb5QFNc,trial summary,836,False,,1.0
+8QPVLV2,trial summary,1177,False,,1.0
+anngWGr,trial summary,1045,False,,1.0
+6DNda5T,trial summary,841,False,,1.0

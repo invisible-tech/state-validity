@@ -1,0 +1,696 @@
+{
+ "hidden": [
+  {
+   "case": "input00.txt",
+   "n": 5,
+   "m": 2,
+   "expected": [
+    "<redacted>"
+   ],
+   "original": {
+    "out": [
+     "<redacted>"
+    ],
+    "seconds": 0.02,
+    "ok": true
+   },
+   "repaired": {
+    "out": [
+     "<redacted>"
+    ],
+    "seconds": 0.02,
+    "ok": true
+   },
+   "reference": {
+    "out": [
+     "<redacted>"
+    ],
+    "seconds": 0.01
+   }
+  },
+  {
+   "case": "input01.txt",
+   "n": 7,
+   "m": 3,
+   "expected": [
+    "<redacted>"
+   ],
+   "original": {
+    "out": [
+     "<redacted>"
+    ],
+    "seconds": 0.02,
+    "ok": true
+   },
+   "repaired": {
+    "out": [
+     "<redacted>"
+    ],
+    "seconds": 0.02,
+    "ok": true
+   },
+   "reference": {
+    "out": [
+     "<redacted>"
+    ],
+    "seconds": 0.01
+   }
+  },
+  {
+   "case": "input02.txt",
+   "n": 10,
+   "m": 4,
+   "expected": [
+    "<redacted>"
+   ],
+   "original": {
+    "out": [
+     "<redacted>"
+    ],
+    "seconds": 0.02,
+    "ok": true
+   },
+   "repaired": {
+    "out": [
+     "<redacted>"
+    ],
+    "seconds": 0.02,
+    "ok": true
+   },
+   "reference": {
+    "out": [
+     "<redacted>"
+    ],
+    "seconds": 0.01
+   }
+  },
+  {
+   "case": "input03.txt",
+   "n": 9102,
+   "m": 15,
+   "expected": [
+    "<redacted>"
+   ],
+   "original": {
+    "out": [
+     "<redacted>"
+    ],
+    "seconds": 0.11,
+    "ok": true
+   },
+   "repaired": {
+    "out": [
+     "<redacted>"
+    ],
+    "seconds": 0.11,
+    "ok": true
+   },
+   "reference": {
+    "out": [
+     "<redacted>"
+    ],
+    "seconds": 0.14
+   }
+  },
+  {
+   "case": "input04.txt",
+   "n": 17956,
+   "m": 12,
+   "expected": [
+    "<redacted>"
+   ],
+   "original": {
+    "out": [
+     "<redacted>"
+    ],
+    "seconds": 0.4,
+    "ok": true
+   },
+   "repaired": {
+    "out": [
+     "<redacted>"
+    ],
+    "seconds": 0.38,
+    "ok": true
+   },
+   "reference": {
+    "out": [
+     "<redacted>"
+    ],
+    "seconds": 0.06
+   }
+  },
+  {
+   "case": "input05.txt",
+   "n": 31833,
+   "m": 15,
+   "expected": [
+    "<redacted>"
+   ],
+   "original": {
+    "out": [
+     "<redacted>"
+    ],
+    "seconds": 0.75,
+    "ok": true
+   },
+   "repaired": {
+    "out": [
+     "<redacted>"
+    ],
+    "seconds": 0.75,
+    "ok": true
+   },
+   "reference": {
+    "out": [
+     "<redacted>"
+    ],
+    "seconds": 0.25
+   }
+  },
+  {
+   "case": "input06.txt",
+   "n": 64115,
+   "m": 14,
+   "expected": [
+    "<redacted>"
+   ],
+   "original": {
+    "out": [
+     "<redacted>"
+    ],
+    "seconds": 1.64,
+    "ok": true
+   },
+   "repaired": {
+    "out": [
+     "<redacted>"
+    ],
+    "seconds": 1.57,
+    "ok": true
+   },
+   "reference": {
+    "out": [
+     "<redacted>"
+    ],
+    "seconds": 0.18
+   }
+  },
+  {
+   "case": "input07.txt",
+   "n": 100000,
+   "m": 9,
+   "expected": [
+    "<redacted>"
+   ],
+   "original": {
+    "out": [
+     "<redacted>"
+    ],
+    "seconds": 2.31,
+    "ok": true
+   },
+   "repaired": {
+    "out": [
+     "<redacted>"
+    ],
+    "seconds": 2.31,
+    "ok": true
+   },
+   "reference": {
+    "out": [
+     "<redacted>"
+    ],
+    "seconds": 0.1
+   }
+  },
+  {
+   "case": "input08.txt",
+   "n": 69894,
+   "m": 2,
+   "expected": [
+    "<redacted>"
+   ],
+   "original": {
+    "out": [
+     "<redacted>"
+    ],
+    "seconds": 0.33,
+    "ok": true
+   },
+   "repaired": {
+    "out": [
+     "<redacted>"
+    ],
+    "seconds": 0.32,
+    "ok": true
+   },
+   "reference": {
+    "out": [
+     "<redacted>"
+    ],
+    "seconds": 0.09
+   }
+  },
+  {
+   "case": "input09.txt",
+   "n": 100000,
+   "m": 9,
+   "expected": [
+    "<redacted>"
+   ],
+   "original": {
+    "out": [
+     "<redacted>"
+    ],
+    "seconds": 1.84,
+    "ok": true
+   },
+   "repaired": {
+    "out": [
+     "<redacted>"
+    ],
+    "seconds": 1.87,
+    "ok": true
+   },
+   "reference": {
+    "out": [
+     "<redacted>"
+    ],
+    "seconds": 0.09
+   }
+  },
+  {
+   "case": "input10.txt",
+   "n": 100000,
+   "m": 12,
+   "expected": [
+    "<redacted>"
+   ],
+   "original": {
+    "out": [
+     "<redacted>"
+    ],
+    "seconds": 3.14,
+    "ok": true
+   },
+   "repaired": {
+    "out": [
+     "<redacted>"
+    ],
+    "seconds": 2.76,
+    "ok": true
+   },
+   "reference": {
+    "out": [
+     "<redacted>"
+    ],
+    "seconds": 0.18
+   }
+  },
+  {
+   "case": "input11.txt",
+   "n": 100000,
+   "m": 7,
+   "expected": [
+    "<redacted>"
+   ],
+   "original": {
+    "out": [
+     "<redacted>"
+    ],
+    "seconds": 1.77,
+    "ok": true
+   },
+   "repaired": {
+    "out": [
+     "<redacted>"
+    ],
+    "seconds": 1.77,
+    "ok": true
+   },
+   "reference": {
+    "out": [
+     "<redacted>"
+    ],
+    "seconds": 0.13
+   }
+  },
+  {
+   "case": "input12.txt",
+   "n": 100000,
+   "m": 2,
+   "expected": [
+    "<redacted>"
+   ],
+   "original": {
+    "out": [
+     "<redacted>"
+    ],
+    "seconds": 0.45,
+    "ok": true
+   },
+   "repaired": {
+    "out": [
+     "<redacted>"
+    ],
+    "seconds": 0.46,
+    "ok": true
+   },
+   "reference": {
+    "out": [
+     "<redacted>"
+    ],
+    "seconds": 0.13
+   }
+  },
+  {
+   "case": "input13.txt",
+   "n": 100000,
+   "m": 7,
+   "expected": [
+    "<redacted>"
+   ],
+   "original": {
+    "out": [
+     "<redacted>"
+    ],
+    "seconds": 2.07,
+    "ok": true
+   },
+   "repaired": {
+    "out": [
+     "<redacted>"
+    ],
+    "seconds": 2.05,
+    "ok": true
+   },
+   "reference": {
+    "out": [
+     "<redacted>"
+    ],
+    "seconds": 0.13
+   }
+  },
+  {
+   "case": "input14.txt",
+   "n": 100000,
+   "m": 14,
+   "expected": [
+    "<redacted>"
+   ],
+   "original": {
+    "out": [
+     "<redacted>"
+    ],
+    "seconds": 3.78,
+    "ok": true
+   },
+   "repaired": {
+    "out": [
+     "<redacted>"
+    ],
+    "seconds": 3.8,
+    "ok": true
+   },
+   "reference": {
+    "out": [
+     "<redacted>"
+    ],
+    "seconds": 0.38
+   }
+  }
+ ],
+ "random": [
+  {
+   "meta": {
+    "n": 359,
+    "m": 22,
+    "vmax": 20
+   },
+   "reference": {
+    "out": [
+     "<redacted>"
+    ],
+    "seconds": 36.69
+   },
+   "original": {
+    "out": [
+     "347"
+    ],
+    "seconds": 0.58,
+    "agree": false
+   },
+   "repaired": {
+    "out": [
+     "350"
+    ],
+    "seconds": 10.28,
+    "agree": true
+   }
+  },
+  {
+   "meta": {
+    "n": 348,
+    "m": 22,
+    "vmax": 20
+   },
+   "reference": {
+    "out": [
+     "<redacted>"
+    ],
+    "seconds": 35.83
+   },
+   "original": {
+    "out": [
+     "365"
+    ],
+    "seconds": 0.56,
+    "agree": false
+   },
+   "repaired": {
+    "out": [
+     "370"
+    ],
+    "seconds": 10.21,
+    "agree": true
+   }
+  },
+  {
+   "meta": {
+    "n": 346,
+    "m": 22,
+    "vmax": 5
+   },
+   "reference": {
+    "out": [
+     "<redacted>"
+    ],
+    "seconds": 36.31
+   },
+   "original": {
+    "out": [
+     "66"
+    ],
+    "seconds": 0.53,
+    "agree": false
+   },
+   "repaired": {
+    "out": [
+     "67"
+    ],
+    "seconds": 9.9,
+    "agree": true
+   }
+  },
+  {
+   "meta": {
+    "n": 334,
+    "m": 22,
+    "vmax": 100
+   },
+   "reference": {
+    "out": [
+     "<redacted>"
+    ],
+    "seconds": 31.91
+   },
+   "original": {
+    "out": [
+     "2059"
+    ],
+    "seconds": 0.64,
+    "agree": false
+   },
+   "repaired": {
+    "out": [
+     "2077"
+    ],
+    "seconds": 13.54,
+    "agree": true
+   }
+  },
+  {
+   "meta": {
+    "n": 360,
+    "m": 22,
+    "vmax": 100
+   },
+   "reference": {
+    "out": [
+     "<redacted>"
+    ],
+    "seconds": 33.88
+   },
+   "original": {
+    "out": [
+     "2080"
+    ],
+    "seconds": 0.64,
+    "agree": false
+   },
+   "repaired": {
+    "out": [
+     "2095"
+    ],
+    "seconds": 12.9,
+    "agree": true
+   }
+  },
+  {
+   "meta": {
+    "n": 365,
+    "m": 23,
+    "vmax": 20
+   },
+   "reference": {
+    "out": [
+     "<redacted>"
+    ],
+    "seconds": 73.02
+   },
+   "original": {
+    "out": [
+     "369"
+    ],
+    "seconds": 0.64,
+    "agree": false
+   },
+   "repaired": {
+    "out": [
+     "369"
+    ],
+    "seconds": 0.63,
+    "agree": false
+   }
+  },
+  {
+   "meta": {
+    "n": 387,
+    "m": 23,
+    "vmax": 5
+   },
+   "reference": {
+    "out": [
+     "<redacted>"
+    ],
+    "seconds": 81.52
+   },
+   "original": {
+    "out": [
+     "61"
+    ],
+    "seconds": 0.87,
+    "agree": false
+   },
+   "repaired": {
+    "out": [
+     "61"
+    ],
+    "seconds": 0.85,
+    "agree": false
+   }
+  },
+  {
+   "meta": {
+    "n": 347,
+    "m": 23,
+    "vmax": 5
+   },
+   "reference": {
+    "out": [
+     "<redacted>"
+    ],
+    "seconds": 125.09
+   },
+   "original": {
+    "out": [
+     "72"
+    ],
+    "seconds": 0.79,
+    "agree": false
+   },
+   "repaired": {
+    "out": [
+     "72"
+    ],
+    "seconds": 1.06,
+    "agree": false
+   }
+  },
+  {
+   "meta": {
+    "n": 366,
+    "m": 23,
+    "vmax": 20
+   },
+   "reference": {
+    "out": [
+     "<redacted>"
+    ],
+    "seconds": 114.42
+   },
+   "original": {
+    "out": [
+     "374"
+    ],
+    "seconds": 1.07,
+    "agree": false
+   },
+   "repaired": {
+    "out": [
+     "374"
+    ],
+    "seconds": 1.03,
+    "agree": false
+   }
+  },
+  {
+   "meta": {
+    "n": 336,
+    "m": 23,
+    "vmax": 5
+   },
+   "reference": {
+    "out": [
+     "<redacted>"
+    ],
+    "seconds": 124.25
+   },
+   "original": {
+    "out": [
+     "73"
+    ],
+    "seconds": 1.0,
+    "agree": false
+   },
+   "repaired": {
+    "out": [
+     "73"
+    ],
+    "seconds": 0.97,
+    "agree": false
+   }
+  }
+ ]
+}

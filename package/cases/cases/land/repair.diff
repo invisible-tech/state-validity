@@ -1,0 +1,11 @@
+--- accepted.py
++++ intervention.py
+@@ -271,7 +271,7 @@
+         if S > 10 ** 12:
+             break
+ 
+-    exact_ok = S <= 4000000 and S * D <= 60000000
++    exact_ok = S <= 5000000 and S * D <= 100000000
+     # pre-computing every window is only worth it when it can actually be used
+     if n * D > (4000000 if exact_ok else 1500000):
+         return _cheap(a, b)

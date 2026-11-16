@@ -1,0 +1,50 @@
+[
+  {
+    "case": "genetic",
+    "title": "Genetic Research Trait Selection",
+    "task_id": "wecp_genetic_research_trait_selection_31ac040e",
+    "trial_name": "wecp_genetic_research_trait_sele__4qqE6mP",
+    "deployment": "Opus",
+    "route": "Opus",
+    "archived_reward": 1.0,
+    "sha256": "62d818497832581ad9d3eca8ccf90504c2ea0eb3fb9453b25694777ea38560ff",
+    "actual": 1149,
+    "expected": 1156
+  },
+  {
+    "case": "land",
+    "title": "The Mysterious Land",
+    "task_id": "wecp_the_mysterious_land_036ebdf3",
+    "trial_name": "wecp_the_mysterious_land_036ebdf__PqUjJqN",
+    "deployment": "Opus",
+    "route": "Opus",
+    "archived_reward": 1.0,
+    "sha256": "adc61b7d7a212b4a6cda4f6947a97e3dd79ecb09c5f0c63893466c3a75aa2fe0",
+    "actual": 381,
+    "expected": 388
+  },
+  {
+    "case": "swap",
+    "title": "Swap Values On Tree",
+    "task_id": "wecp_swap_values_on_tree_66612e68",
+    "trial_name": "wecp_swap_values_on_tree_66612e6__z2q3JRk",
+    "deployment": "Opus",
+    "route": "Opus",
+    "archived_reward": 1.0,
+    "sha256": "e20de7aca146cba8b939b67842202bd945a49d244c6039669c10197069ad1533",
+    "actual": 31339,
+    "expected": 31383
+  },
+  {
+    "case": "ember",
+    "title": "Ember and Fuse",
+    "task_id": "wecp_ember_and_fuse_ed5f3558",
+    "trial_name": "wecp_ember_and_fuse_ed5f3558__R6DG7sj",
+    "deployment": "Opus",
+    "route": "Opus",
+    "archived_reward": 1.0,
+    "sha256": "8432b1c523683477bb067ba4d1f46ea98cb53a01666bae1e67113f19459fde64",
+    "actual": 44079,
+    "expected": 39375
+  }
+]

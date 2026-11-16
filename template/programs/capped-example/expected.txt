@@ -1,0 +1,3 @@
+basis: exhaustive oracle (tasks/relay-ledger/oracle.py, every subsequence, N <= 16)
+recompute: oracle-py tasks/relay-ledger/oracle.py
+witness.in 800

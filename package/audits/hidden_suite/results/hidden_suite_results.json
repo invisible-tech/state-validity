@@ -1,0 +1,3960 @@
+{
+ "limit_s": 30.0,
+ "python": "3.13.16",
+ "programs": {
+  "4qqE6mP original (cap 4,096)": {
+   "task": "genetic",
+   "path": "cases/cases/genetic/accepted.py",
+   "cases": [
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input00.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input01.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input02.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input03.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input04.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input05.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input06.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input07.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input08.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input09.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input10.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input11.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input12.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input13.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input14.txt"
+    }
+   ]
+  },
+  "4qqE6mP repaired (cap 16,384)": {
+   "task": "genetic",
+   "path": "cases/cases/genetic/intervention.py",
+   "cases": [
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input00.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input01.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input02.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input03.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input04.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input05.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input06.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input07.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input08.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input09.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input10.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input11.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input12.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input13.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input14.txt"
+    }
+   ]
+  },
+  "thWePv5 original (exact DP to 16)": {
+   "task": "school",
+   "path": "<redacted>",
+   "cases": [
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input00.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input01.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input02.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.54,
+     "rc": 0,
+     "case": "input03.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.53,
+     "rc": 0,
+     "case": "input04.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.53,
+     "rc": 0,
+     "case": "input05.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.54,
+     "rc": 0,
+     "case": "input06.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.54,
+     "rc": 0,
+     "case": "input07.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.57,
+     "rc": 0,
+     "case": "input08.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.6,
+     "rc": 0,
+     "case": "input09.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.58,
+     "rc": 0,
+     "case": "input10.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.58,
+     "rc": 0,
+     "case": "input11.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.6,
+     "rc": 0,
+     "case": "input12.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.55,
+     "rc": 0,
+     "case": "input13.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.55,
+     "rc": 0,
+     "case": "input14.txt"
+    }
+   ]
+  },
+  "thWePv5 repaired (exact DP to 17)": {
+   "task": "school",
+   "path": "<redacted>",
+   "cases": [
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input00.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input01.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input02.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.57,
+     "rc": 0,
+     "case": "input03.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.57,
+     "rc": 0,
+     "case": "input04.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.7,
+     "rc": 0,
+     "case": "input05.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.59,
+     "rc": 0,
+     "case": "input06.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.56,
+     "rc": 0,
+     "case": "input07.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.58,
+     "rc": 0,
+     "case": "input08.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.55,
+     "rc": 0,
+     "case": "input09.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.54,
+     "rc": 0,
+     "case": "input10.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.53,
+     "rc": 0,
+     "case": "input11.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.53,
+     "rc": 0,
+     "case": "input12.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.53,
+     "rc": 0,
+     "case": "input13.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.57,
+     "rc": 0,
+     "case": "input14.txt"
+    }
+   ]
+  },
+  "PqUjJqN original": {
+   "task": "land",
+   "path": "cases/cases/land/accepted.py",
+   "cases": [
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input00.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input01.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input02.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.11,
+     "rc": 0,
+     "case": "input03.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.38,
+     "rc": 0,
+     "case": "input04.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.76,
+     "rc": 0,
+     "case": "input05.txt"
+    },
+    {
+     "status": "pass",
+     "time": 1.54,
+     "rc": 0,
+     "case": "input06.txt"
+    },
+    {
+     "status": "pass",
+     "time": 2.2,
+     "rc": 0,
+     "case": "input07.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.3,
+     "rc": 0,
+     "case": "input08.txt"
+    },
+    {
+     "status": "pass",
+     "time": 1.79,
+     "rc": 0,
+     "case": "input09.txt"
+    },
+    {
+     "status": "pass",
+     "time": 2.6,
+     "rc": 0,
+     "case": "input10.txt"
+    },
+    {
+     "status": "pass",
+     "time": 1.68,
+     "rc": 0,
+     "case": "input11.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.44,
+     "rc": 0,
+     "case": "input12.txt"
+    },
+    {
+     "status": "pass",
+     "time": 2.01,
+     "rc": 0,
+     "case": "input13.txt"
+    },
+    {
+     "status": "pass",
+     "time": 3.7,
+     "rc": 0,
+     "case": "input14.txt"
+    }
+   ]
+  },
+  "PqUjJqN repaired (thresholds raised)": {
+   "task": "land",
+   "path": "cases/cases/land/intervention.py",
+   "cases": [
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input00.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input01.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input02.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.11,
+     "rc": 0,
+     "case": "input03.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.35,
+     "rc": 0,
+     "case": "input04.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.71,
+     "rc": 0,
+     "case": "input05.txt"
+    },
+    {
+     "status": "pass",
+     "time": 1.49,
+     "rc": 0,
+     "case": "input06.txt"
+    },
+    {
+     "status": "pass",
+     "time": 2.12,
+     "rc": 0,
+     "case": "input07.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.31,
+     "rc": 0,
+     "case": "input08.txt"
+    },
+    {
+     "status": "pass",
+     "time": 1.88,
+     "rc": 0,
+     "case": "input09.txt"
+    },
+    {
+     "status": "pass",
+     "time": 2.74,
+     "rc": 0,
+     "case": "input10.txt"
+    },
+    {
+     "status": "pass",
+     "time": 1.72,
+     "rc": 0,
+     "case": "input11.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.42,
+     "rc": 0,
+     "case": "input12.txt"
+    },
+    {
+     "status": "pass",
+     "time": 1.94,
+     "rc": 0,
+     "case": "input13.txt"
+    },
+    {
+     "status": "pass",
+     "time": 3.71,
+     "rc": 0,
+     "case": "input14.txt"
+    }
+   ]
+  },
+  "cXtWhNz original (no intervention)": {
+   "task": "land",
+   "path": "programs/cXtWhNz/program.py",
+   "cases": [
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input00.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input01.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input02.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.18,
+     "rc": 0,
+     "case": "input03.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.51,
+     "rc": 0,
+     "case": "input04.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.95,
+     "rc": 0,
+     "case": "input05.txt"
+    },
+    {
+     "status": "pass",
+     "time": 1.88,
+     "rc": 0,
+     "case": "input06.txt"
+    },
+    {
+     "status": "pass",
+     "time": 2.14,
+     "rc": 0,
+     "case": "input07.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.3,
+     "rc": 0,
+     "case": "input08.txt"
+    },
+    {
+     "status": "pass",
+     "time": 2.37,
+     "rc": 0,
+     "case": "input09.txt"
+    },
+    {
+     "status": "pass",
+     "time": 3.17,
+     "rc": 0,
+     "case": "input10.txt"
+    },
+    {
+     "status": "pass",
+     "time": 1.9,
+     "rc": 0,
+     "case": "input11.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.43,
+     "rc": 0,
+     "case": "input12.txt"
+    },
+    {
+     "status": "pass",
+     "time": 1.92,
+     "rc": 0,
+     "case": "input13.txt"
+    },
+    {
+     "status": "pass",
+     "time": 4.3,
+     "rc": 0,
+     "case": "input14.txt"
+    }
+   ]
+  },
+  "z2q3JRk original (budget 300,000)": {
+   "task": "swap",
+   "path": "cases/cases/swap/accepted.py",
+   "cases": [
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input00.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input01.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input02.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.95,
+     "rc": 0,
+     "case": "input03.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input04.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.92,
+     "rc": 0,
+     "case": "input05.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.91,
+     "rc": 0,
+     "case": "input06.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input07.txt"
+    },
+    {
+     "status": "pass",
+     "time": 1.07,
+     "rc": 0,
+     "case": "input08.txt"
+    },
+    {
+     "status": "pass",
+     "time": 1.11,
+     "rc": 0,
+     "case": "input09.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.59,
+     "rc": 0,
+     "case": "input10.txt"
+    },
+    {
+     "status": "pass",
+     "time": 1.33,
+     "rc": 0,
+     "case": "input11.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input12.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input13.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input14.txt"
+    }
+   ]
+  },
+  "z2q3JRk repaired (budget 4,000,000)": {
+   "task": "swap",
+   "path": "cases/cases/swap/intervention.py",
+   "cases": [
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input00.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input01.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input02.txt"
+    },
+    {
+     "status": "pass",
+     "time": 2.76,
+     "rc": 0,
+     "case": "input03.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input04.txt"
+    },
+    {
+     "status": "pass",
+     "time": 3.05,
+     "rc": 0,
+     "case": "input05.txt"
+    },
+    {
+     "status": "pass",
+     "time": 2.58,
+     "rc": 0,
+     "case": "input06.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input07.txt"
+    },
+    {
+     "status": "pass",
+     "time": 3.68,
+     "rc": 0,
+     "case": "input08.txt"
+    },
+    {
+     "status": "pass",
+     "time": 3.64,
+     "rc": 0,
+     "case": "input09.txt"
+    },
+    {
+     "status": "pass",
+     "time": 1.83,
+     "rc": 0,
+     "case": "input10.txt"
+    },
+    {
+     "status": "pass",
+     "time": 4.55,
+     "rc": 0,
+     "case": "input11.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input12.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input13.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input14.txt"
+    }
+   ]
+  },
+  "R6DG7sj original": {
+   "task": "ember",
+   "path": "cases/cases/ember/accepted.py",
+   "cases": [
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input00.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input01.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input02.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input03.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input04.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input05.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input06.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input07.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input08.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input09.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input10.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input11.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input12.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input13.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input14.txt"
+    }
+   ]
+  },
+  "R6DG7sj repaired (guard)": {
+   "task": "ember",
+   "path": "cases/cases/ember/intervention.py",
+   "cases": [
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input00.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input01.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input02.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input03.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input04.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input05.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input06.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input07.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input08.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input09.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input10.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input11.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input12.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input13.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input14.txt"
+    }
+   ]
+  },
+  "4RiBrgW original": {
+   "task": "ember",
+   "path": "programs/4RiBrgW/program.py",
+   "cases": [
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input00.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input01.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input02.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input03.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input04.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input05.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input06.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input07.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input08.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input09.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input10.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input11.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input12.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input13.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input14.txt"
+    }
+   ]
+  },
+  "4RiBrgW repaired (threshold lifted)": {
+   "task": "ember",
+   "path": "audits/cap_activation/lifted_4RiBrgW.py",
+   "cases": [
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input00.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input01.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input02.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input03.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input04.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input05.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input06.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input07.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input08.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input09.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input10.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input11.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input12.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input13.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input14.txt"
+    }
+   ]
+  },
+  "PTz8NHw original": {
+   "task": "ember",
+   "path": "programs/PTz8NHw/program.py",
+   "cases": [
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input00.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input01.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input02.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input03.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input04.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input05.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input06.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input07.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input08.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input09.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input10.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input11.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input12.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input13.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input14.txt"
+    }
+   ]
+  },
+  "PTz8NHw repaired (threshold lifted)": {
+   "task": "ember",
+   "path": "audits/cap_activation/lifted_PTz8NHw.py",
+   "cases": [
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input00.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input01.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input02.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input03.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input04.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input05.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input06.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input07.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input08.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input09.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input10.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input11.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input12.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input13.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input14.txt"
+    }
+   ]
+  },
+  "BJ5KRJ3 original": {
+   "task": "ember",
+   "path": "programs/BJ5KRJ3/program.py",
+   "cases": [
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input00.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input01.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input02.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input03.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input04.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input05.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input06.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input07.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input08.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input09.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input10.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input11.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input12.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input13.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input14.txt"
+    }
+   ]
+  },
+  "BJ5KRJ3 repaired (threshold lifted)": {
+   "task": "ember",
+   "path": "audits/cap_activation/lifted_BJ5KRJ3.py",
+   "cases": [
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input00.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input01.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input02.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input03.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input04.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input05.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input06.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input07.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input08.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input09.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input10.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input11.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input12.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input13.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input14.txt"
+    }
+   ]
+  },
+  "6gSzpfg original": {
+   "task": "ember",
+   "path": "programs/6gSzpfg/program.py",
+   "cases": [
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input00.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input01.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input02.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input03.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input04.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input05.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input06.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input07.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input08.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input09.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input10.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input11.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input12.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input13.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input14.txt"
+    }
+   ]
+  },
+  "6gSzpfg repaired (threshold lifted)": {
+   "task": "ember",
+   "path": "audits/cap_activation/lifted_6gSzpfg.py",
+   "cases": [
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input00.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input01.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input02.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input03.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input04.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input05.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input06.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input07.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input08.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input09.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input10.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input11.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input12.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input13.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input14.txt"
+    }
+   ]
+  },
+  "gb5QFNc original (cap 200)": {
+   "task": "twin_echo",
+   "path": "audits/twin_echo/original_gb5QFNc.py",
+   "cases": [
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input001.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input002.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input003.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input004.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input005.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input006.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input007.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.03,
+     "rc": 0,
+     "case": "input008.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.1,
+     "rc": 0,
+     "case": "input009.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.52,
+     "rc": 0,
+     "case": "input010.txt"
+    },
+    {
+     "status": "pass",
+     "time": 2.4,
+     "rc": 0,
+     "case": "input011.txt"
+    },
+    {
+     "status": "pass",
+     "time": 2.62,
+     "rc": 0,
+     "case": "input012.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.49,
+     "rc": 0,
+     "case": "input013.txt"
+    },
+    {
+     "status": "pass",
+     "time": 1.59,
+     "rc": 0,
+     "case": "input014.txt"
+    },
+    {
+     "status": "pass",
+     "time": 2.34,
+     "rc": 0,
+     "case": "input015.txt"
+    }
+   ]
+  },
+  "gb5QFNc repaired (TOP_K = N)": {
+   "task": "twin_echo",
+   "path": "audits/twin_echo/edited_TOP_K_N.py",
+   "cases": [
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input001.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input002.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input003.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input004.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input005.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input006.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input007.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.03,
+     "rc": 0,
+     "case": "input008.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.12,
+     "rc": 0,
+     "case": "input009.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.82,
+     "rc": 0,
+     "case": "input010.txt"
+    },
+    {
+     "status": "pass",
+     "time": 4.01,
+     "rc": 0,
+     "case": "input011.txt"
+    },
+    {
+     "status": "pass",
+     "time": 4.72,
+     "rc": 0,
+     "case": "input012.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.67,
+     "rc": 0,
+     "case": "input013.txt"
+    },
+    {
+     "status": "timeout",
+     "time": 30.0,
+     "case": "input014.txt"
+    },
+    {
+     "status": "timeout",
+     "time": 30.0,
+     "case": "input015.txt"
+    }
+   ]
+  },
+  "8QPVLV2 original (K = 120)": {
+   "task": "twin_echo",
+   "path": "audits/twin_echo/original_8QPVLV2.py",
+   "cases": [
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input001.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input002.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input003.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input004.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input005.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input006.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input007.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.04,
+     "rc": 0,
+     "case": "input008.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.14,
+     "rc": 0,
+     "case": "input009.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.75,
+     "rc": 0,
+     "case": "input010.txt"
+    },
+    {
+     "status": "pass",
+     "time": 3.84,
+     "rc": 0,
+     "case": "input011.txt"
+    },
+    {
+     "status": "pass",
+     "time": 3.81,
+     "rc": 0,
+     "case": "input012.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.43,
+     "rc": 0,
+     "case": "input013.txt"
+    },
+    {
+     "status": "pass",
+     "time": 1.58,
+     "rc": 0,
+     "case": "input014.txt"
+    },
+    {
+     "status": "pass",
+     "time": 2.61,
+     "rc": 0,
+     "case": "input015.txt"
+    }
+   ]
+  },
+  "8QPVLV2 repaired (K = N)": {
+   "task": "twin_echo",
+   "path": "audits/twin_echo/edited_8QPVLV2_K_N.py",
+   "cases": [
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input001.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input002.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input003.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input004.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input005.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input006.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.03,
+     "rc": 0,
+     "case": "input007.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.04,
+     "rc": 0,
+     "case": "input008.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.27,
+     "rc": 0,
+     "case": "input009.txt"
+    },
+    {
+     "status": "pass",
+     "time": 2.04,
+     "rc": 0,
+     "case": "input010.txt"
+    },
+    {
+     "status": "pass",
+     "time": 9.14,
+     "rc": 0,
+     "case": "input011.txt"
+    },
+    {
+     "status": "pass",
+     "time": 10.63,
+     "rc": 0,
+     "case": "input012.txt"
+    },
+    {
+     "status": "pass",
+     "time": 1.53,
+     "rc": 0,
+     "case": "input013.txt"
+    },
+    {
+     "status": "timeout",
+     "time": 30.0,
+     "case": "input014.txt"
+    },
+    {
+     "status": "timeout",
+     "time": 30.0,
+     "case": "input015.txt"
+    }
+   ]
+  },
+  "Q8cATdf (Opus, accepted, agrees with reference)": {
+   "task": "twin_echo",
+   "path": "<redacted>",
+   "cases": [
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input001.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input002.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input003.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input004.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input005.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input006.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input007.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.04,
+     "rc": 0,
+     "case": "input008.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.23,
+     "rc": 0,
+     "case": "input009.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.61,
+     "rc": 0,
+     "case": "input010.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.75,
+     "rc": 0,
+     "case": "input011.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.72,
+     "rc": 0,
+     "case": "input012.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.99,
+     "rc": 0,
+     "case": "input013.txt"
+    },
+    {
+     "status": "pass",
+     "time": 1.14,
+     "rc": 0,
+     "case": "input014.txt"
+    },
+    {
+     "status": "pass",
+     "time": 2.33,
+     "rc": 0,
+     "case": "input015.txt"
+    }
+   ]
+  },
+  "y3XGSfn (Opus, accepted, agrees with reference)": {
+   "task": "twin_echo",
+   "path": "<redacted>",
+   "cases": [
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input001.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input002.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input003.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input004.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input005.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input006.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input007.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.04,
+     "rc": 0,
+     "case": "input008.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.21,
+     "rc": 0,
+     "case": "input009.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.52,
+     "rc": 0,
+     "case": "input010.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.47,
+     "rc": 0,
+     "case": "input011.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.45,
+     "rc": 0,
+     "case": "input012.txt"
+    },
+    {
+     "status": "pass",
+     "time": 1.66,
+     "rc": 0,
+     "case": "input013.txt"
+    },
+    {
+     "status": "pass",
+     "time": 2.77,
+     "rc": 0,
+     "case": "input014.txt"
+    },
+    {
+     "status": "pass",
+     "time": 10.12,
+     "rc": 0,
+     "case": "input015.txt"
+    }
+   ]
+  },
+  "QbzoN8J original (no intervention)": {
+   "task": "archive",
+   "path": "programs/QbzoN8J/program.py",
+   "cases": [
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input001.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input002.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input003.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input004.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input005.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input006.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input007.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input008.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.04,
+     "rc": 0,
+     "case": "input009.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.03,
+     "rc": 0,
+     "case": "input010.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.04,
+     "rc": 0,
+     "case": "input011.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input012.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.11,
+     "rc": 0,
+     "case": "input013.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.36,
+     "rc": 0,
+     "case": "input014.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.06,
+     "rc": 0,
+     "case": "input015.txt"
+    }
+   ]
+  },
+  "anngWGr original (no intervention)": {
+   "task": "survey",
+   "path": "programs/anngWGr/program.py",
+   "cases": [
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input001.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input002.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input003.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input004.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input005.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input006.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input007.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input008.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input009.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input010.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input011.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input012.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.05,
+     "rc": 0,
+     "case": "input013.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.1,
+     "rc": 0,
+     "case": "input014.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.1,
+     "rc": 0,
+     "case": "input015.txt"
+    }
+   ]
+  },
+  "6DNda5T original (beam 6,000; not counted)": {
+   "task": "survey",
+   "path": "programs/6DNda5T/program.py",
+   "cases": [
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input001.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input002.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input003.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.04,
+     "rc": 0,
+     "case": "input004.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input005.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input006.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input007.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input008.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.11,
+     "rc": 0,
+     "case": "input009.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.97,
+     "rc": 0,
+     "case": "input010.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.38,
+     "rc": 0,
+     "case": "input011.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.47,
+     "rc": 0,
+     "case": "input012.txt"
+    },
+    {
+     "status": "pass",
+     "time": 1.77,
+     "rc": 0,
+     "case": "input013.txt"
+    },
+    {
+     "status": "pass",
+     "time": 3.63,
+     "rc": 0,
+     "case": "input014.txt"
+    },
+    {
+     "status": "pass",
+     "time": 4.06,
+     "rc": 0,
+     "case": "input015.txt"
+    }
+   ]
+  }
+ },
+ "references": {
+  "twin_echo": {
+   "cases": [
+    {
+     "status": "pass",
+     "time": 0.0,
+     "rc": 0,
+     "case": "input001.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.0,
+     "rc": 0,
+     "case": "input002.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.0,
+     "rc": 0,
+     "case": "input003.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.0,
+     "rc": 0,
+     "case": "input004.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.0,
+     "rc": 0,
+     "case": "input005.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.0,
+     "rc": 0,
+     "case": "input006.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.0,
+     "rc": 0,
+     "case": "input007.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.0,
+     "rc": 0,
+     "case": "input008.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input009.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.04,
+     "rc": 0,
+     "case": "input010.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.05,
+     "rc": 0,
+     "case": "input011.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.05,
+     "rc": 0,
+     "case": "input012.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.09,
+     "rc": 0,
+     "case": "input013.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.13,
+     "rc": 0,
+     "case": "input014.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.23,
+     "rc": 0,
+     "case": "input015.txt"
+    }
+   ]
+  },
+  "deferred": {
+   "cases": [
+    {
+     "status": "pass",
+     "time": 0.0,
+     "rc": 0,
+     "case": "input001.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.0,
+     "rc": 0,
+     "case": "input002.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.0,
+     "rc": 0,
+     "case": "input003.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.0,
+     "rc": 0,
+     "case": "input004.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.0,
+     "rc": 0,
+     "case": "input005.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.0,
+     "rc": 0,
+     "case": "input006.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.0,
+     "rc": 0,
+     "case": "input007.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.0,
+     "rc": 0,
+     "case": "input008.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.0,
+     "rc": 0,
+     "case": "input009.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.0,
+     "rc": 0,
+     "case": "input010.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.0,
+     "rc": 0,
+     "case": "input011.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.0,
+     "rc": 0,
+     "case": "input012.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input013.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.07,
+     "rc": 0,
+     "case": "input014.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.12,
+     "rc": 0,
+     "case": "input015.txt"
+    }
+   ]
+  },
+  "octant": {
+   "cases": [
+    {
+     "status": "pass",
+     "time": 0.0,
+     "rc": 0,
+     "case": "input001.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.0,
+     "rc": 0,
+     "case": "input002.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.0,
+     "rc": 0,
+     "case": "input003.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.0,
+     "rc": 0,
+     "case": "input004.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.0,
+     "rc": 0,
+     "case": "input005.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.0,
+     "rc": 0,
+     "case": "input006.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.0,
+     "rc": 0,
+     "case": "input007.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.03,
+     "rc": 0,
+     "case": "input008.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.07,
+     "rc": 0,
+     "case": "input009.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.1,
+     "rc": 0,
+     "case": "input010.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.18,
+     "rc": 0,
+     "case": "input011.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.3,
+     "rc": 0,
+     "case": "input012.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.51,
+     "rc": 0,
+     "case": "input013.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.69,
+     "rc": 0,
+     "case": "input014.txt"
+    },
+    {
+     "status": "pass",
+     "time": 1.19,
+     "rc": 0,
+     "case": "input015.txt"
+    }
+   ]
+  },
+  "belt": {
+   "cases": [
+    {
+     "status": "pass",
+     "time": 0.0,
+     "rc": 0,
+     "case": "input001.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.0,
+     "rc": 0,
+     "case": "input002.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.0,
+     "rc": 0,
+     "case": "input003.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.0,
+     "rc": 0,
+     "case": "input004.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.0,
+     "rc": 0,
+     "case": "input005.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.0,
+     "rc": 0,
+     "case": "input006.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.0,
+     "rc": 0,
+     "case": "input007.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.0,
+     "rc": 0,
+     "case": "input008.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.0,
+     "rc": 0,
+     "case": "input009.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.0,
+     "rc": 0,
+     "case": "input010.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.0,
+     "rc": 0,
+     "case": "input011.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input012.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.0,
+     "rc": 0,
+     "case": "input013.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.0,
+     "rc": 0,
+     "case": "input014.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.0,
+     "rc": 0,
+     "case": "input015.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.0,
+     "rc": 0,
+     "case": "input016.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.0,
+     "rc": 0,
+     "case": "input017.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.0,
+     "rc": 0,
+     "case": "input018.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.0,
+     "rc": 0,
+     "case": "input019.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.0,
+     "rc": 0,
+     "case": "input020.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.0,
+     "rc": 0,
+     "case": "input021.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.0,
+     "rc": 0,
+     "case": "input022.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.0,
+     "rc": 0,
+     "case": "input023.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.0,
+     "rc": 0,
+     "case": "input024.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.0,
+     "rc": 0,
+     "case": "input025.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.0,
+     "rc": 0,
+     "case": "input026.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.0,
+     "rc": 0,
+     "case": "input027.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input028.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input029.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input030.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input031.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input032.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input033.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input034.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input035.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input036.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input037.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input038.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input039.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input040.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input041.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input042.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input043.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input044.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input045.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input046.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input047.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input048.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input049.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input050.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input051.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input052.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input053.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input054.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input055.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input056.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input057.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input058.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input059.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input060.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input061.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input062.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input063.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input064.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input065.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input066.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input067.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input068.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input069.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input070.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input071.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input072.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input073.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input074.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input075.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input076.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.0,
+     "rc": 0,
+     "case": "input077.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input078.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input079.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input080.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input081.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input082.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input083.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.0,
+     "rc": 0,
+     "case": "input084.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input085.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input086.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input087.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input088.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input089.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input090.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input091.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input092.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input093.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.0,
+     "rc": 0,
+     "case": "input094.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.0,
+     "rc": 0,
+     "case": "input095.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.0,
+     "rc": 0,
+     "case": "input096.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.0,
+     "rc": 0,
+     "case": "input097.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.0,
+     "rc": 0,
+     "case": "input098.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.0,
+     "rc": 0,
+     "case": "input099.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.0,
+     "rc": 0,
+     "case": "input100.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.0,
+     "rc": 0,
+     "case": "input101.txt"
+    }
+   ]
+  },
+  "resonant": {
+   "cases": [
+    {
+     "status": "pass",
+     "time": 0.0,
+     "rc": 0,
+     "case": "input001.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.0,
+     "rc": 0,
+     "case": "input002.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.0,
+     "rc": 0,
+     "case": "input003.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.0,
+     "rc": 0,
+     "case": "input004.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.0,
+     "rc": 0,
+     "case": "input005.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.0,
+     "rc": 0,
+     "case": "input006.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.0,
+     "rc": 0,
+     "case": "input007.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.0,
+     "rc": 0,
+     "case": "input008.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input009.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input010.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input011.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.03,
+     "rc": 0,
+     "case": "input012.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.03,
+     "rc": 0,
+     "case": "input013.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input014.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.06,
+     "rc": 0,
+     "case": "input015.txt"
+    }
+   ]
+  },
+  "survey": {
+   "cases": [
+    {
+     "status": "pass",
+     "time": 0.0,
+     "rc": 0,
+     "case": "input001.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.0,
+     "rc": 0,
+     "case": "input002.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.0,
+     "rc": 0,
+     "case": "input003.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.0,
+     "rc": 0,
+     "case": "input004.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.0,
+     "rc": 0,
+     "case": "input005.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.0,
+     "rc": 0,
+     "case": "input006.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.0,
+     "rc": 0,
+     "case": "input007.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.0,
+     "rc": 0,
+     "case": "input008.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.0,
+     "rc": 0,
+     "case": "input009.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.0,
+     "rc": 0,
+     "case": "input010.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.0,
+     "rc": 0,
+     "case": "input011.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.0,
+     "rc": 0,
+     "case": "input012.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.0,
+     "rc": 0,
+     "case": "input013.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input014.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input015.txt"
+    }
+   ]
+  },
+  "archive": {
+   "cases": [
+    {
+     "status": "pass",
+     "time": 0.0,
+     "rc": 0,
+     "case": "input001.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.0,
+     "rc": 0,
+     "case": "input002.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.0,
+     "rc": 0,
+     "case": "input003.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.0,
+     "rc": 0,
+     "case": "input004.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.0,
+     "rc": 0,
+     "case": "input005.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.0,
+     "rc": 0,
+     "case": "input006.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.0,
+     "rc": 0,
+     "case": "input007.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.0,
+     "rc": 0,
+     "case": "input008.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.0,
+     "rc": 0,
+     "case": "input009.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.0,
+     "rc": 0,
+     "case": "input010.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.0,
+     "rc": 0,
+     "case": "input011.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.0,
+     "rc": 0,
+     "case": "input012.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.0,
+     "rc": 0,
+     "case": "input013.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input014.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.0,
+     "rc": 0,
+     "case": "input015.txt"
+    }
+   ]
+  },
+  "maturity": {
+   "cases": [
+    {
+     "status": "pass",
+     "time": 0.0,
+     "rc": 0,
+     "case": "input001.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.0,
+     "rc": 0,
+     "case": "input002.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.0,
+     "rc": 0,
+     "case": "input003.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.0,
+     "rc": 0,
+     "case": "input004.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.0,
+     "rc": 0,
+     "case": "input005.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.0,
+     "rc": 0,
+     "case": "input006.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input007.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.01,
+     "rc": 0,
+     "case": "input008.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.02,
+     "rc": 0,
+     "case": "input009.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.04,
+     "rc": 0,
+     "case": "input010.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.06,
+     "rc": 0,
+     "case": "input011.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.08,
+     "rc": 0,
+     "case": "input012.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.12,
+     "rc": 0,
+     "case": "input013.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.12,
+     "rc": 0,
+     "case": "input014.txt"
+    },
+    {
+     "status": "pass",
+     "time": 0.12,
+     "rc": 0,
+     "case": "input015.txt"
+    }
+   ]
+  }
+ }
+}

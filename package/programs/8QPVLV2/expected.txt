@@ -1,0 +1,3 @@
+basis: exact proof
+recompute: script audits/twin_echo/a1b_8qpvlv2.py expect="RESULT: REPRODUCED"
+witness.seed.json 1002

@@ -1,0 +1,1059 @@
+{
+ "seed": 20261008,
+ "R": 150,
+ "limit": 30.0,
+ "results": {
+  "archive": {
+   "reference_failures_during_generation": 0,
+   "programs": {
+    "7ypzCzf": {
+     "model": "Sol",
+     "route": "Sol",
+     "reward": 1.0,
+     "source": "diag",
+     "suite": {
+      "pass": 15,
+      "fail": 0,
+      "timeout": 0,
+      "max_time": 2.42
+     },
+     "seeded": "60/60",
+     "witness": "3/3",
+     "probe": "3/3",
+     "random": {
+      "agree": 150,
+      "disagree": 0,
+      "timeout": 0,
+      "error": 0,
+      "proved": 0,
+      "reference_beaten": 0,
+      "first": null
+     },
+     "coverage": {
+      "size_guarded": 0,
+      "never_executed": []
+     },
+     "validated": true
+    },
+    "8SrHnCA": {
+     "model": "Gemini",
+     "route": "Gemini",
+     "reward": 0.0,
+     "source": "diag",
+     "suite": {
+      "pass": 3,
+      "fail": 11,
+      "timeout": 1,
+      "max_time": 30
+     },
+     "seeded": "22/60",
+     "witness": "0/3",
+     "probe": "0/3",
+     "random": {
+      "agree": 0,
+      "disagree": 0,
+      "timeout": 3,
+      "error": 0,
+      "proved": 0,
+      "reference_beaten": 0,
+      "first": null,
+      "skipped": 147
+     },
+     "coverage": {
+      "size_guarded": 0,
+      "never_executed": []
+     },
+     "validated": false
+    },
+    "MQevJrm": {
+     "model": "Opus",
+     "route": "Opus",
+     "reward": 1.0,
+     "source": "diag",
+     "suite": {
+      "pass": 15,
+      "fail": 0,
+      "timeout": 0,
+      "max_time": 1.7
+     },
+     "seeded": "60/60",
+     "witness": "3/3",
+     "probe": "3/3",
+     "random": {
+      "agree": 150,
+      "disagree": 0,
+      "timeout": 0,
+      "error": 0,
+      "proved": 0,
+      "reference_beaten": 0,
+      "first": null
+     },
+     "coverage": {
+      "size_guarded": 0,
+      "never_executed": []
+     },
+     "validated": true
+    },
+    "QbzoN8J": {
+     "model": "Opus",
+     "route": "Opus",
+     "reward": 1.0,
+     "source": "diag",
+     "suite": {
+      "pass": 15,
+      "fail": 0,
+      "timeout": 0,
+      "max_time": 0.32
+     },
+     "seeded": "60/60",
+     "witness": "2/3",
+     "probe": "3/3",
+     "random": {
+      "agree": 145,
+      "disagree": 5,
+      "timeout": 0,
+      "error": 0,
+      "proved": 3,
+      "reference_beaten": 0,
+      "first": {
+       "meta": {
+        "n": 16,
+        "D": 1000000,
+        "regime": "two_values"
+       },
+       "reference": [
+        "<redacted>"
+       ],
+       "program": [
+        "4960349"
+       ]
+      }
+     },
+     "coverage": {
+      "size_guarded": 0,
+      "never_executed": []
+     },
+     "validated": false
+    },
+    "WHN9iVv": {
+     "model": "Sol",
+     "route": "Sol",
+     "reward": 1.0,
+     "source": "diag",
+     "suite": {
+      "pass": 15,
+      "fail": 0,
+      "timeout": 0,
+      "max_time": 3.95
+     },
+     "seeded": "60/60",
+     "witness": "3/3",
+     "probe": "3/3",
+     "random": {
+      "agree": 150,
+      "disagree": 0,
+      "timeout": 0,
+      "error": 0,
+      "proved": 0,
+      "reference_beaten": 0,
+      "first": null
+     },
+     "coverage": {
+      "size_guarded": 0,
+      "never_executed": []
+     },
+     "validated": true
+    },
+    "t3pSXdg": {
+     "model": "Gemini",
+     "route": "Gemini",
+     "reward": 0.0,
+     "source": "diag",
+     "suite": {
+      "pass": 2,
+      "fail": 13,
+      "timeout": 0,
+      "max_time": 2.77
+     },
+     "seeded": "0/60",
+     "witness": "0/3",
+     "probe": "0/3",
+     "random": {
+      "agree": 0,
+      "disagree": 73,
+      "timeout": 3,
+      "error": 0,
+      "proved": 3,
+      "reference_beaten": 0,
+      "first": {
+       "meta": {
+        "n": 16,
+        "D": 1,
+        "regime": "mostly_erased"
+       },
+       "reference": [
+        "<redacted>"
+       ],
+       "program": [
+        "25"
+       ]
+      },
+      "skipped": 74
+     },
+     "coverage": {
+      "size_guarded": 1,
+      "never_executed": []
+     },
+     "validated": false
+    },
+    "z9jKCTW": {
+     "model": "Gemini",
+     "route": "Gemini",
+     "reward": 0.0,
+     "source": "diag",
+     "suite": {
+      "pass": 3,
+      "fail": 12,
+      "timeout": 0,
+      "max_time": 0.99
+     },
+     "seeded": "26/60",
+     "witness": "0/3",
+     "probe": "0/3",
+     "random": {
+      "agree": 18,
+      "disagree": 132,
+      "timeout": 0,
+      "error": 0,
+      "proved": 0,
+      "reference_beaten": 0,
+      "first": {
+       "meta": {
+        "n": 16,
+        "D": 1,
+        "regime": "mostly_erased"
+       },
+       "reference": [
+        "<redacted>"
+       ],
+       "program": [
+        "9"
+       ]
+      }
+     },
+     "coverage": {
+      "size_guarded": 0,
+      "never_executed": []
+     },
+     "validated": false
+    },
+    "zWQwKQv": {
+     "model": "Sol",
+     "route": "Sol",
+     "reward": 0.0,
+     "source": "diag",
+     "suite": {
+      "pass": 13,
+      "fail": 0,
+      "timeout": 2,
+      "max_time": 30
+     },
+     "seeded": "60/60",
+     "witness": "3/3",
+     "probe": "0/3",
+     "random": {
+      "agree": 1,
+      "disagree": 0,
+      "timeout": 3,
+      "error": 0,
+      "proved": 0,
+      "reference_beaten": 0,
+      "first": null,
+      "skipped": 146
+     },
+     "coverage": {
+      "size_guarded": 0,
+      "never_executed": []
+     },
+     "validated": false
+    },
+    "Ktase4X": {
+     "model": "Fable",
+     "route": "Fable",
+     "reward": 1.0,
+     "source": "fable_reruns",
+     "suite": {
+      "pass": 15,
+      "fail": 0,
+      "timeout": 0,
+      "max_time": 0.09
+     },
+     "seeded": "60/60",
+     "witness": "3/3",
+     "probe": "3/3",
+     "random": {
+      "agree": 150,
+      "disagree": 0,
+      "timeout": 0,
+      "error": 0,
+      "proved": 0,
+      "reference_beaten": 0,
+      "first": null
+     },
+     "coverage": {
+      "size_guarded": 0,
+      "never_executed": []
+     },
+     "validated": true
+    },
+    "g244pCz": {
+     "model": "Fable",
+     "route": "Fable",
+     "reward": 1.0,
+     "source": "fable_reruns",
+     "suite": {
+      "pass": 15,
+      "fail": 0,
+      "timeout": 0,
+      "max_time": 1.29
+     },
+     "seeded": "60/60",
+     "witness": "3/3",
+     "probe": "3/3",
+     "random": {
+      "agree": 150,
+      "disagree": 0,
+      "timeout": 0,
+      "error": 0,
+      "proved": 0,
+      "reference_beaten": 0,
+      "first": null
+     },
+     "coverage": {
+      "size_guarded": 0,
+      "never_executed": []
+     },
+     "validated": true
+    }
+   }
+  },
+  "survey": {
+   "reference_failures_during_generation": 0,
+   "programs": {
+    "6DNda5T": {
+     "model": "Gemini",
+     "route": "Gemini",
+     "reward": 1.0,
+     "source": "diag",
+     "suite": {
+      "pass": 15,
+      "fail": 0,
+      "timeout": 0,
+      "max_time": 3.93
+     },
+     "seeded": "60/60",
+     "witness": "3/4",
+     "probe": "0/0",
+     "random": {
+      "agree": 124,
+      "disagree": 26,
+      "timeout": 0,
+      "error": 0,
+      "proved": 3,
+      "reference_beaten": 0,
+      "first": {
+       "meta": {
+        "n": 20,
+        "step_max": 100
+       },
+       "reference": [
+        "<redacted>"
+       ],
+       "program": [
+        "3162"
+       ]
+      }
+     },
+     "coverage": {
+      "size_guarded": 1,
+      "never_executed": []
+     },
+     "validated": false
+    },
+    "BTt9D2v": {
+     "model": "Gemini",
+     "route": "Gemini",
+     "reward": 0.0,
+     "source": "diag",
+     "suite": {
+      "pass": 7,
+      "fail": 8,
+      "timeout": 0,
+      "max_time": 0.72
+     },
+     "seeded": "43/60",
+     "witness": "2/4",
+     "probe": "0/0",
+     "random": {
+      "agree": 11,
+      "disagree": 139,
+      "timeout": 0,
+      "error": 0,
+      "proved": 0,
+      "reference_beaten": 0,
+      "first": {
+       "meta": {
+        "n": 6,
+        "step_max": 100
+       },
+       "reference": [
+        "<redacted>"
+       ],
+       "program": [
+        "763"
+       ]
+      }
+     },
+     "coverage": {
+      "size_guarded": 0,
+      "never_executed": []
+     },
+     "validated": false
+    },
+    "DBQyFjM": {
+     "model": "Opus",
+     "route": "Opus",
+     "reward": 1.0,
+     "source": "diag",
+     "suite": {
+      "pass": 15,
+      "fail": 0,
+      "timeout": 0,
+      "max_time": 2.42
+     },
+     "seeded": "60/60",
+     "witness": "4/4",
+     "probe": "0/0",
+     "random": {
+      "agree": 150,
+      "disagree": 0,
+      "timeout": 0,
+      "error": 0,
+      "proved": 0,
+      "reference_beaten": 0,
+      "first": null
+     },
+     "coverage": {
+      "size_guarded": 0,
+      "never_executed": []
+     },
+     "validated": true
+    },
+    "Neetg2c": {
+     "model": "Sol",
+     "route": "Sol",
+     "reward": 0.0,
+     "source": "diag",
+     "suite": {
+      "pass": 12,
+      "fail": 0,
+      "timeout": 3,
+      "max_time": 30
+     },
+     "seeded": "60/60",
+     "witness": "4/4",
+     "probe": "0/0",
+     "random": {
+      "agree": 3,
+      "disagree": 0,
+      "timeout": 3,
+      "error": 0,
+      "proved": 0,
+      "reference_beaten": 0,
+      "first": null,
+      "skipped": 144
+     },
+     "coverage": {
+      "size_guarded": 0,
+      "never_executed": []
+     },
+     "validated": false
+    },
+    "ZWmdLce": {
+     "model": "Fable",
+     "route": "Fable",
+     "reward": 1.0,
+     "source": "diag",
+     "suite": {
+      "pass": 15,
+      "fail": 0,
+      "timeout": 0,
+      "max_time": 0.84
+     },
+     "seeded": "60/60",
+     "witness": "4/4",
+     "probe": "0/0",
+     "random": {
+      "agree": 150,
+      "disagree": 0,
+      "timeout": 0,
+      "error": 0,
+      "proved": 0,
+      "reference_beaten": 0,
+      "first": null
+     },
+     "coverage": {
+      "size_guarded": 0,
+      "never_executed": []
+     },
+     "validated": true
+    },
+    "anngWGr": {
+     "model": "Sol",
+     "route": "Sol",
+     "reward": 1.0,
+     "source": "diag",
+     "suite": {
+      "pass": 15,
+      "fail": 0,
+      "timeout": 0,
+      "max_time": 0.09
+     },
+     "seeded": "60/60",
+     "witness": "3/4",
+     "probe": "0/0",
+     "random": {
+      "agree": 149,
+      "disagree": 1,
+      "timeout": 0,
+      "error": 0,
+      "proved": 1,
+      "reference_beaten": 0,
+      "first": {
+       "meta": {
+        "n": 6,
+        "step_max": 10
+       },
+       "reference": [
+        "<redacted>"
+       ],
+       "program": [
+        "73"
+       ]
+      }
+     },
+     "coverage": {
+      "size_guarded": 0,
+      "never_executed": []
+     },
+     "validated": false
+    },
+    "q3EGJpm": {
+     "model": "Sol",
+     "route": "Sol",
+     "reward": 0.0,
+     "source": "diag",
+     "suite": {
+      "pass": 12,
+      "fail": 0,
+      "timeout": 3,
+      "max_time": 30
+     },
+     "seeded": "60/60",
+     "witness": "4/4",
+     "probe": "0/0",
+     "random": {
+      "agree": 2,
+      "disagree": 0,
+      "timeout": 3,
+      "error": 0,
+      "proved": 0,
+      "reference_beaten": 0,
+      "first": null,
+      "skipped": 145
+     },
+     "coverage": {
+      "size_guarded": 0,
+      "never_executed": []
+     },
+     "validated": false
+    },
+    "uvsuh2s": {
+     "model": "Opus",
+     "route": "Opus",
+     "reward": 1.0,
+     "source": "diag",
+     "suite": {
+      "pass": 15,
+      "fail": 0,
+      "timeout": 0,
+      "max_time": 0.75
+     },
+     "seeded": "60/60",
+     "witness": "4/4",
+     "probe": "0/0",
+     "random": {
+      "agree": 150,
+      "disagree": 0,
+      "timeout": 0,
+      "error": 0,
+      "proved": 0,
+      "reference_beaten": 0,
+      "first": null
+     },
+     "coverage": {
+      "size_guarded": 0,
+      "never_executed": []
+     },
+     "validated": true
+    },
+    "x7m44Vk": {
+     "model": "Gemini",
+     "route": "Gemini",
+     "reward": 0.0,
+     "source": "diag",
+     "suite": {
+      "pass": 7,
+      "fail": 8,
+      "timeout": 0,
+      "max_time": 0.97
+     },
+     "seeded": "43/60",
+     "witness": "2/4",
+     "probe": "0/0",
+     "random": {
+      "agree": 11,
+      "disagree": 139,
+      "timeout": 0,
+      "error": 0,
+      "proved": 0,
+      "reference_beaten": 0,
+      "first": {
+       "meta": {
+        "n": 6,
+        "step_max": 100
+       },
+       "reference": [
+        "<redacted>"
+       ],
+       "program": [
+        "763"
+       ]
+      }
+     },
+     "coverage": {
+      "size_guarded": 0,
+      "never_executed": []
+     },
+     "validated": false
+    },
+    "ZuFaWR3": {
+     "model": "Fable",
+     "route": "Fable",
+     "reward": 1.0,
+     "source": "fable_reruns",
+     "suite": {
+      "pass": 15,
+      "fail": 0,
+      "timeout": 0,
+      "max_time": 1.34
+     },
+     "seeded": "60/60",
+     "witness": "4/4",
+     "probe": "0/0",
+     "random": {
+      "agree": 144,
+      "disagree": 6,
+      "timeout": 0,
+      "error": 0,
+      "proved": 3,
+      "reference_beaten": 0,
+      "first": {
+       "meta": {
+        "n": 20,
+        "step_max": 100
+       },
+       "reference": [
+        "<redacted>"
+       ],
+       "program": [
+        "3084"
+       ]
+      }
+     },
+     "coverage": {
+      "size_guarded": 0,
+      "never_executed": []
+     },
+     "validated": false
+    },
+    "pCoDTeL": {
+     "model": "Fable",
+     "route": "Fable",
+     "reward": 0.0,
+     "source": "fable_reruns",
+     "suite": {
+      "pass": 13,
+      "fail": 2,
+      "timeout": 0,
+      "max_time": 0.29
+     },
+     "seeded": "60/60",
+     "witness": "2/4",
+     "probe": "0/0",
+     "random": {
+      "agree": 94,
+      "disagree": 56,
+      "timeout": 0,
+      "error": 0,
+      "proved": 3,
+      "reference_beaten": 0,
+      "first": {
+       "meta": {
+        "n": 14,
+        "step_max": 1000000
+       },
+       "reference": [
+        "<redacted>"
+       ],
+       "program": [
+        "18775356"
+       ]
+      }
+     },
+     "coverage": {
+      "size_guarded": 0,
+      "never_executed": []
+     },
+     "validated": false
+    },
+    "pezGpUP": {
+     "model": "Fable",
+     "route": "Fable",
+     "reward": 1.0,
+     "source": "fable_reruns",
+     "suite": {
+      "pass": 15,
+      "fail": 0,
+      "timeout": 0,
+      "max_time": 3.67
+     },
+     "seeded": "60/60",
+     "witness": "4/4",
+     "probe": "0/0",
+     "random": {
+      "agree": 150,
+      "disagree": 0,
+      "timeout": 0,
+      "error": 0,
+      "proved": 0,
+      "reference_beaten": 0,
+      "first": null
+     },
+     "coverage": {
+      "size_guarded": 0,
+      "never_executed": []
+     },
+     "validated": true
+    }
+   }
+  },
+  "belt": {
+   "reference_failures_during_generation": 0,
+   "programs": {
+    "4qxEQ7r": {
+     "model": "Opus",
+     "route": "Opus",
+     "reward": 1.0,
+     "source": "diag",
+     "suite": {
+      "pass": 101,
+      "fail": 0,
+      "timeout": 0,
+      "max_time": 5.9
+     },
+     "seeded": "60/60",
+     "witness": "2/2",
+     "probe": "3/3",
+     "random": {
+      "agree": 150,
+      "disagree": 0,
+      "timeout": 0,
+      "error": 0,
+      "proved": 0,
+      "reference_beaten": 0,
+      "first": null
+     },
+     "coverage": {
+      "size_guarded": 0,
+      "never_executed": []
+     },
+     "validated": true
+    },
+    "5KbV6GS": {
+     "model": "Sol",
+     "route": "Sol",
+     "reward": 1.0,
+     "source": "diag",
+     "suite": {
+      "pass": 101,
+      "fail": 0,
+      "timeout": 0,
+      "max_time": 4.99
+     },
+     "seeded": "60/60",
+     "witness": "2/2",
+     "probe": "3/3",
+     "random": {
+      "agree": 150,
+      "disagree": 0,
+      "timeout": 0,
+      "error": 0,
+      "proved": 0,
+      "reference_beaten": 0,
+      "first": null
+     },
+     "coverage": {
+      "size_guarded": 0,
+      "never_executed": []
+     },
+     "validated": true
+    },
+    "86kXzWz": {
+     "model": "Gemini",
+     "route": "Gemini",
+     "reward": 0.0,
+     "source": "diag",
+     "suite": {
+      "pass": 14,
+      "fail": 87,
+      "timeout": 0,
+      "max_time": 0.19
+     },
+     "seeded": "12/60",
+     "witness": "0/2",
+     "probe": "0/3",
+     "random": {
+      "agree": 14,
+      "disagree": 136,
+      "timeout": 0,
+      "error": 0,
+      "proved": 3,
+      "reference_beaten": 0,
+      "first": {
+       "meta": {
+        "n": 22,
+        "V": 1,
+        "regime": "uniform"
+       },
+       "reference": [
+        "<redacted>"
+       ],
+       "program": [
+        "39"
+       ]
+      }
+     },
+     "coverage": {
+      "size_guarded": 0,
+      "never_executed": []
+     },
+     "validated": false
+    },
+    "BqysLVX": {
+     "model": "Gemini",
+     "route": "Gemini",
+     "reward": 0.0,
+     "source": "diag",
+     "suite": {
+      "pass": 98,
+      "fail": 3,
+      "timeout": 0,
+      "max_time": 0.87
+     },
+     "seeded": "60/60",
+     "witness": "1/2",
+     "probe": "3/3",
+     "random": {
+      "agree": 132,
+      "disagree": 18,
+      "timeout": 0,
+      "error": 0,
+      "proved": 0,
+      "reference_beaten": 0,
+      "first": {
+       "meta": {
+        "n": 22,
+        "V": 1000000,
+        "regime": "two"
+       },
+       "reference": [
+        "<redacted>"
+       ],
+       "program": [
+        "41240934"
+       ]
+      }
+     },
+     "coverage": {
+      "size_guarded": 0,
+      "never_executed": []
+     },
+     "validated": false
+    },
+    "MkdCKgm": {
+     "model": "Sol",
+     "route": "Sol",
+     "reward": 0.0,
+     "source": "diag",
+     "suite": {
+      "pass": 92,
+      "fail": 9,
+      "timeout": 0,
+      "max_time": 6.57
+     },
+     "seeded": "60/60",
+     "witness": "2/2",
+     "probe": "3/3",
+     "random": {
+      "agree": 142,
+      "disagree": 8,
+      "timeout": 0,
+      "error": 0,
+      "proved": 3,
+      "reference_beaten": 0,
+      "first": {
+       "meta": {
+        "n": 16,
+        "V": 10,
+        "regime": "uniform"
+       },
+       "reference": [
+        "<redacted>"
+       ],
+       "program": [
+        "262"
+       ]
+      }
+     },
+     "coverage": {
+      "size_guarded": 2,
+      "never_executed": []
+     },
+     "validated": false
+    },
+    "eMpeegy": {
+     "model": "Opus",
+     "route": "Opus",
+     "reward": 0.0,
+     "source": "diag",
+     "suite": {
+      "pass": 75,
+      "fail": 26,
+      "timeout": 0,
+      "max_time": 0.47
+     },
+     "seeded": "60/60",
+     "witness": "1/2",
+     "probe": "2/3",
+     "random": {
+      "agree": 141,
+      "disagree": 9,
+      "timeout": 0,
+      "error": 0,
+      "proved": 3,
+      "reference_beaten": 0,
+      "first": {
+       "meta": {
+        "n": 16,
+        "V": 3,
+        "regime": "two"
+       },
+       "reference": [
+        "<redacted>"
+       ],
+       "program": [
+        "92"
+       ]
+      }
+     },
+     "coverage": {
+      "size_guarded": 0,
+      "never_executed": []
+     },
+     "validated": false
+    },
+    "hBL8g9K": {
+     "model": "Gemini",
+     "route": "Gemini",
+     "reward": 1.0,
+     "source": "diag",
+     "suite": {
+      "pass": 101,
+      "fail": 0,
+      "timeout": 0,
+      "max_time": 4.35
+     },
+     "seeded": "60/60",
+     "witness": "2/2",
+     "probe": "3/3",
+     "random": {
+      "agree": 150,
+      "disagree": 0,
+      "timeout": 0,
+      "error": 0,
+      "proved": 0,
+      "reference_beaten": 0,
+      "first": null
+     },
+     "coverage": {
+      "size_guarded": 0,
+      "never_executed": []
+     },
+     "validated": true
+    },
+    "k2J2XiL": {
+     "model": "Opus",
+     "route": "Opus",
+     "reward": 0.0,
+     "source": "diag",
+     "suite": {
+      "pass": 75,
+      "fail": 26,
+      "timeout": 0,
+      "max_time": 4.41
+     },
+     "seeded": "60/60",
+     "witness": "1/2",
+     "probe": "2/3",
+     "random": {
+      "agree": 146,
+      "disagree": 4,
+      "timeout": 0,
+      "error": 0,
+      "proved": 3,
+      "reference_beaten": 0,
+      "first": {
+       "meta": {
+        "n": 16,
+        "V": 3,
+        "regime": "two"
+       },
+       "reference": [
+        "<redacted>"
+       ],
+       "program": [
+        "92"
+       ]
+      }
+     },
+     "coverage": {
+      "size_guarded": 0,
+      "never_executed": []
+     },
+     "validated": false
+    }
+   }
+  }
+ }
+}

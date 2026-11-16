@@ -1,0 +1,4 @@
+#include <bits/stdc++.h>
+using namespace std;
+int main(){int n,m,k;cin>>n>>m>>k;vector<int>a(n),u(m),v(m);for(int&x:a)cin>>x;for(int&x:u){cin>>x;x--;}for(int&x:v){cin>>x;x--;}vector<vector<int>>g(n);for(int i=0;i<m;i++){g[u[i]].push_back(v[i]);g[v[i]].push_back(u[i]);}vector<int>in(n+1),path,bpath;long long best=-1;
+function<void(int,int,long long)>dfs=[&](int x,int p,long long sum){path.push_back(x);in[a[x]]=1;sum+=a[x];if(g[x].size()<=1){vector<int>vals;for(int y:path)vals.push_back(a[y]);sort(vals.begin(),vals.end());long long score=sum;int z=n;for(int t=0;t<min(k,(int)vals.size());t++){while(z>0&&in[z])z--;if(z<=vals[t])break;score+=z-vals[t];z--;}if(score>best){best=score;bpath=path;}}for(int y:g[x])if(y!=p)dfs(y,x,sum);in[a[x]]=0;path.pop_back();};for(int i=0;i<n;i++)if(g[i].size()<=1)dfs(i,-1,0);cout<<best<<"\n";for(int x:bpath)cout<<x+1<<" ";cout<<"\n";}

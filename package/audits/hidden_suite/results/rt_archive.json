@@ -1,0 +1,295 @@
+{
+ "task": "archive",
+ "seed": 20261007,
+ "results": {
+  "QbzoN8J": {
+   "instances": 3000,
+   "agree": 2946,
+   "disagree": 54,
+   "timeout": 0,
+   "error": 0,
+   "disagreements": [
+    {
+     "k": 50,
+     "meta": {
+      "n": 22,
+      "D": 50,
+      "regime": "uniform"
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "528"
+     ]
+    },
+    {
+     "k": 71,
+     "meta": {
+      "n": 22,
+      "D": 1000000,
+      "regime": "uniform"
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "11148549"
+     ]
+    },
+    {
+     "k": 102,
+     "meta": {
+      "n": 22,
+      "D": 3,
+      "regime": "uniform"
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "26"
+     ]
+    },
+    {
+     "k": 165,
+     "meta": {
+      "n": 16,
+      "D": 50,
+      "regime": "uniform"
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "377"
+     ]
+    },
+    {
+     "k": 233,
+     "meta": {
+      "n": 22,
+      "D": 1000000,
+      "regime": "two_values"
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "5482082"
+     ]
+    },
+    {
+     "k": 237,
+     "meta": {
+      "n": 22,
+      "D": 1000000,
+      "regime": "uniform"
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "9647365"
+     ]
+    },
+    {
+     "k": 324,
+     "meta": {
+      "n": 22,
+      "D": 10,
+      "regime": "two_values"
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "25"
+     ]
+    },
+    {
+     "k": 345,
+     "meta": {
+      "n": 22,
+      "D": 50,
+      "regime": "mostly_erased"
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "775"
+     ]
+    },
+    {
+     "k": 414,
+     "meta": {
+      "n": 22,
+      "D": 1000000,
+      "regime": "uniform"
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "8450735"
+     ]
+    },
+    {
+     "k": 463,
+     "meta": {
+      "n": 16,
+      "D": 1000,
+      "regime": "uniform"
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "6322"
+     ]
+    },
+    {
+     "k": 470,
+     "meta": {
+      "n": 8,
+      "D": 50,
+      "regime": "two_values"
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "136"
+     ]
+    },
+    {
+     "k": 480,
+     "meta": {
+      "n": 20,
+      "D": 1000,
+      "regime": "uniform"
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "10050"
+     ]
+    },
+    {
+     "k": 516,
+     "meta": {
+      "n": 22,
+      "D": 1000,
+      "regime": "uniform"
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "11201"
+     ]
+    },
+    {
+     "k": 552,
+     "meta": {
+      "n": 12,
+      "D": 1000000,
+      "regime": "uniform"
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "5327289"
+     ]
+    },
+    {
+     "k": 583,
+     "meta": {
+      "n": 12,
+      "D": 50,
+      "regime": "two_values"
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "225"
+     ]
+    },
+    {
+     "k": 630,
+     "meta": {
+      "n": 20,
+      "D": 50,
+      "regime": "uniform"
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "473"
+     ]
+    },
+    {
+     "k": 785,
+     "meta": {
+      "n": 22,
+      "D": 50,
+      "regime": "uniform"
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "548"
+     ]
+    },
+    {
+     "k": 827,
+     "meta": {
+      "n": 16,
+      "D": 1000,
+      "regime": "uniform"
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "10945"
+     ]
+    },
+    {
+     "k": 865,
+     "meta": {
+      "n": 22,
+      "D": 1000000,
+      "regime": "two_values"
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "4524760"
+     ]
+    },
+    {
+     "k": 900,
+     "meta": {
+      "n": 22,
+      "D": 1000000,
+      "regime": "two_values"
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "9681205"
+     ]
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,11 @@
+--- a/program.py
++++ b/edited.py
+@@ -72,7 +72,7 @@
+     
+     # If the number of combinations is extremely large, we limit it to avoid TLE
+     # but normally this is an NP-hard chaotic simulation where N is small.
+-    if math.comb(N, S) > 200000:
++    if math.comb(N, S) > 10**12:
+         # Fallback greedy/heuristic approach just in case
+         # We will pick the modules with largest H or largest D
+         # Just score them individually and pick top S

@@ -1,0 +1,331 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Genetic Research</title>
+<style>
+  :root {
+    --bg: #f7f7f4; --card: #ffffff; --ink: #1d1d1b; --muted: #5a5a55; --line: #d8d8d2;
+    --accent: #1f5fa8; --accent-ink: #ffffff; --ok: #1d7a3d; --ok-bg: #e3f3e8;
+    --bad: #a8321f; --bad-bg: #f9e5e1; --pick: #ffe9a8; --pick-line: #b58900; --dim: #efefeb;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #161614; --card: #22221f; --ink: #ecece6; --muted: #b3b3aa; --line: #3b3b36;
+      --accent: #7fb2ee; --accent-ink: #0f1a28; --ok: #7ed29a; --ok-bg: #1d3324;
+      --bad: #f09a88; --bad-bg: #3d1f19; --pick: #4a3d12; --pick-line: #e3b63a; --dim: #1b1b19;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 16px; }
+  h1 { font-size: 1.6rem; margin: 0.4rem 0; }
+  h2 { font-size: 1.2rem; margin: 1.6rem 0 0.4rem; }
+  p { margin: 0.5rem 0; }
+  .muted { color: var(--muted); }
+  details { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 8px 14px; margin: 10px 0; }
+  summary { cursor: pointer; font-weight: 600; }
+  button { font: inherit; border-radius: 8px; border: 1px solid var(--line); background: var(--card); color: var(--ink); padding: 8px 12px; min-height: 44px; cursor: pointer; }
+  button:hover { border-color: var(--accent); }
+  button:focus-visible, input:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+  button.primary { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
+  .row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 10px 0; }
+  .status { min-height: 1.5em; padding: 6px 10px; border-radius: 8px; background: var(--dim); }
+  .status.ok { background: var(--ok-bg); color: var(--ok); }
+  .status.bad { background: var(--bad-bg); color: var(--bad); }
+  .score { font-size: 1.15rem; font-weight: 600; }
+  ul.tree, ul.tree ul { list-style: none; margin: 0; padding-left: 0; }
+  ul.tree ul { padding-left: 22px; border-left: 2px solid var(--line); margin-left: 14px; }
+  ul.tree li { margin: 6px 0; }
+  .node { border-width: 2px; text-align: left; min-height: 44px; }
+  .node .t { display: inline-block; margin-left: 6px; font-size: 0.85rem; color: var(--muted); }
+  .node.picked { background: var(--pick); border-color: var(--pick-line); }
+  .node.picked .t { color: inherit; }
+  .node.blocked { background: var(--dim); border-style: dashed; color: var(--muted); }
+  /* Narrow phones: a smaller indent per level and wrapping node text keep a depth-6 tree inside 360 px. */
+  @media (max-width: 480px) { ul.tree ul { padding-left: 8px; margin-left: 6px; } .node { padding: 6px 8px; white-space: normal; } .node .t { display: block; margin-left: 0; } }
+  .reveal { border-left: 4px solid var(--accent); padding: 6px 12px; background: var(--card); border-radius: 0 8px 8px 0; }
+  table { border-collapse: collapse; width: 100%; font-size: 0.9rem; background: var(--card); }
+  th, td { border: 1px solid var(--line); padding: 4px 6px; text-align: left; }
+  tr.dropped td { color: var(--bad); text-decoration: line-through; }
+  tr.kept td { color: var(--ok); }
+  label.k { display: flex; gap: 10px; align-items: center; }
+  input[type=range] { width: 180px; }
+  .hidden { display: none; }
+  @media (prefers-reduced-motion: no-preference) { .node { transition: background 0.15s, border-color 0.15s; } }
+</style>
+</head>
+<body>
+<main>
+  <h1>Genetic Research</h1>
+  <p class="muted">A small tree puzzle about collecting value and variety (the paper's Genetic Research Trait Selection task). The paper <em>Diagnosing State Validity in Agent-Generated Code</em> used the same game on a larger tree.</p>
+
+  <details open>
+    <summary>How to play</summary>
+    <p>A family tree of research subjects is shown below, root at the top. Each subject has a value and may carry some traits, shown as letters. You choose which subjects to study.</p>
+    <ul>
+      <li>One rule: a parent and its direct child can never both be chosen.</li>
+      <li>Your score is the sum of the chosen values, plus a bonus for every distinct trait that appears on at least one chosen subject. The bonus per trait is shown above the tree.</li>
+    </ul>
+    <p>Tap a subject to choose it or to drop it. Subjects whose parent or child is already chosen are blocked. The goal is the highest possible score.</p>
+  </details>
+
+  <h2>Play</h2>
+  <div class="row">
+    <button id="newBtn">New instance</button>
+    <button id="resetBtn">Start over</button>
+    <span class="muted" id="seedLabel"></span>
+  </div>
+  <div class="row">
+    <span class="score" id="score">Your score: 0</span>
+    <span class="muted" id="detail"></span>
+  </div>
+  <div class="status" id="status" role="status" aria-live="polite">Tap subjects to choose them.</div>
+  <p class="muted" id="bonusLabel"></p>
+  <ul class="tree" id="tree"></ul>
+  <div class="row">
+    <button class="primary" id="revealBtn">Show the best possible</button>
+    <button id="loadBestBtn" class="hidden">Load that selection</button>
+  </div>
+  <div class="reveal hidden" id="reveal" aria-live="polite"></div>
+
+  <h2>The shortlist shortcut, at small scale</h2>
+  <p>This is an illustration of the idea in the paper, built on a tiny tree of our own, not the paper's input. The tree has a root worth 1 with no traits. Each of its three branches has a child worth 2 with no trait, and under it a grandchild worth 1 that carries one trait found nowhere else. A final child of the root is worth 1,000 and carries all three traits. The bonus is 10 per trait.</p>
+  <p>A "shortlist" program we wrote for this page handles the branches one at a time, keeping a list of partial selections grouped by the set of traits collected so far. After each branch it keeps only the K partial selections with the highest current score, value plus bonus for traits collected so far. The selection that takes the value-2 child in every branch has collected no traits, so it ranks last, even though it becomes the best once the final subject supplies every trait at once.</p>
+  <label class="k">Shortlist size K: <input type="range" id="kRange" min="1" max="9" value="7"> <strong id="kVal">7</strong></label>
+  <div class="reveal" id="shortlistOut" aria-live="polite"></div>
+  <div id="trace"></div>
+  <p class="muted">In the paper, the corresponding program kept at most 4,096 partial selections. With 10, 11, and 12 branches of this shape it returned the proved best answers. With 13 branches, 8,192 distinct trait sets competed, the program discarded the selection with no traits, and it returned 1,149 instead of the proved best 1,156. Raising only the list size to 16,384 restored 1,156. This page does not reproduce that result; it shows the same idea at a size you can check by hand.</p>
+</main>
+
+<script id="logic">
+/* LOGIC-BEGIN */
+// A tree: {parent: [-1, p1, p2, ...], value: [...], mask: [...] (bit per trait), T: number of traits, bonus}.
+function popcount(x) { let c = 0; while (x) { x &= x - 1; c++; } return c; }
+function children(tree) {
+  const ch = tree.parent.map(() => []);
+  tree.parent.forEach((p, i) => { if (p >= 0) ch[p].push(i); });
+  return ch;
+}
+function scoreOf(tree, chosen) {
+  let v = 0, m = 0;
+  chosen.forEach(i => { v += tree.value[i]; m |= tree.mask[i]; });
+  return v + tree.bonus * popcount(m);
+}
+// Why can node i not be chosen now? null when it may.
+function whyBlocked(tree, chosenSet, i) {
+  const p = tree.parent[i];
+  if (p >= 0 && chosenSet.has(p)) return 'its parent is already chosen';
+  for (let c = 0; c < tree.parent.length; c++) if (tree.parent[c] === i && chosenSet.has(c)) return 'one of its children is already chosen';
+  return null;
+}
+function isIndependent(tree, chosenSet) {
+  for (const i of chosenSet) { const p = tree.parent[i]; if (p >= 0 && chosenSet.has(p)) return false; }
+  return true;
+}
+// Exact optimum: tree dynamic programming where each subtree returns, for "root of subtree chosen" and
+// "not chosen", a map from trait set to (best value, one selection achieving it). The bonus is applied at the end.
+function solveExact(tree) {
+  const ch = children(tree);
+  function merge(a, b) {   // combine two independent parts: OR the masks, add the values
+    const out = new Map();
+    for (const [ma, xa] of a) for (const [mb, xb] of b) {
+      const m = ma | mb, v = xa.v + xb.v;
+      if (!out.has(m) || out.get(m).v < v) out.set(m, { v, sel: xa.sel.concat(xb.sel) });
+    }
+    return out;
+  }
+  function best(a, b) {   // union of two option maps, keeping the better value per mask
+    const out = new Map(a);
+    for (const [m, x] of b) if (!out.has(m) || out.get(m).v < x.v) out.set(m, x);
+    return out;
+  }
+  function go(v) {
+    let taken = new Map([[tree.mask[v], { v: tree.value[v], sel: [v] }]]);
+    let free = new Map([[0, { v: 0, sel: [] }]]);
+    for (const c of ch[v]) {
+      const r = go(c);
+      taken = merge(taken, r.free);
+      free = merge(free, best(r.taken, r.free));
+    }
+    return { taken, free };
+  }
+  const r = go(0);
+  let bestV = -1, sel = [];
+  for (const [m, x] of best(r.taken, r.free)) {
+    const total = x.v + tree.bonus * popcount(m);
+    if (total > bestV) { bestV = total; sel = x.sel.slice().sort((a, b) => a - b); }
+  }
+  return { best: bestV, selection: sel };
+}
+function rng(seed) {
+  let a = seed >>> 0;
+  return function () {
+    a = (a + 0x6D2B79F5) >>> 0;
+    let t = a;
+    t = Math.imul(t ^ (t >>> 15), t | 1);
+    t ^= t + Math.imul(t ^ (t >>> 7), t | 61);
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+}
+function randomTree(seed, N, T) {
+  const r = rng(seed), ri = (lo, hi) => lo + Math.floor(r() * (hi - lo + 1));
+  const parent = [-1], value = [ri(1, 9)], mask = [0];
+  for (let i = 1; i < N; i++) {
+    parent.push(ri(Math.max(0, i - 4), i - 1));   // parents among recent nodes keep the tree shallow
+    value.push(ri(1, 9));
+    let m = 0; for (let t = 0; t < T; t++) if (r() < 0.3) m |= 1 << t;
+    mask.push(m);
+  }
+  return { parent, value, mask, T, bonus: ri(3, 8) };
+}
+// Curated tree: root (1, no traits); b branches of a value-2 child with a value-1 grandchild carrying trait i;
+// a final root child worth 1,000 carrying every trait. Bonus 10.
+function curatedTree(b) {
+  const parent = [-1], value = [1], mask = [0];
+  for (let i = 0; i < b; i++) {
+    parent.push(0); value.push(2); mask.push(0);
+    parent.push(parent.length - 1); value.push(1); mask.push(1 << i);
+  }
+  parent.push(0); value.push(1000); mask.push((1 << b) - 1);
+  return { parent, value, mask, T: b, bonus: 10 };
+}
+// Illustrative shortlist program for the curated shape. Case 1 (root chosen): no root child may be chosen, so
+// each branch contributes its grandchild at best; computed directly. Case 2 (root not chosen): walk the branches,
+// keep partial selections keyed by trait set, and after each branch keep only the K with the highest current score.
+function solveShortlist(tree, K) {
+  const ch = children(tree);
+  const branches = ch[0].filter(c => ch[c].length);     // root children that have a child of their own
+  const finals = ch[0].filter(c => !ch[c].length);      // leaf children of the root
+  // Case 1: root chosen.
+  let v1 = tree.value[0], m1 = tree.mask[0];
+  for (const b of branches) {
+    let bs = 0, bv = 0, bm = 0;   // best score gained in this branch (value plus bonus for new traits), and its value and mask
+    for (const g of ch[b]) { const s = tree.value[g] + tree.bonus * popcount(tree.mask[g] & ~m1); if (s > bs) { bs = s; bv = tree.value[g]; bm = tree.mask[g]; } }
+    v1 += bv; m1 |= bm;
+  }
+  const case1 = v1 + tree.bonus * popcount(m1);
+  // Case 2: root not chosen, frontier over branches.
+  let frontier = new Map([[0, { v: 0, sel: [] }]]);
+  const trace = [];
+  for (const b of branches) {
+    const next = new Map();
+    const offer = (m, v, sel) => { if (!next.has(m) || next.get(m).v < v) next.set(m, { v, sel }); };
+    for (const [m, x] of frontier) {
+      offer(m, x.v, x.sel);                                                     // take nothing in this branch
+      offer(m | tree.mask[b], x.v + tree.value[b], x.sel.concat([b]));          // take the branch child
+      for (const g of ch[b]) offer(m | tree.mask[g], x.v + tree.value[g], x.sel.concat([g]));   // or a grandchild
+    }
+    const ranked = [...next.entries()].map(([m, x]) => ({ m, v: x.v, sel: x.sel, score: x.v + tree.bonus * popcount(m) }))
+      .sort((p, q) => q.score - p.score || p.m - q.m);
+    frontier = new Map(ranked.slice(0, K).map(s => [s.m, { v: s.v, sel: s.sel }]));
+    trace.push(ranked.map((s, i) => ({ mask: s.m, value: s.v, score: s.score, sel: s.sel, kept: i < K })));
+  }
+  let case2 = -1, sel2 = [];
+  for (const [m, x] of frontier) {
+    let v = x.v + tree.bonus * popcount(m);
+    if (v > case2) { case2 = v; sel2 = x.sel; }
+    for (const f of finals) {
+      const vf = x.v + tree.value[f] + tree.bonus * popcount(m | tree.mask[f]);
+      if (vf > case2) { case2 = vf; sel2 = x.sel.concat([f]); }
+    }
+  }
+  const best = Math.max(case1, case2);
+  return { best, selection: best === case2 ? sel2.slice().sort((a, b) => a - b) : null, trace, case1, case2 };
+}
+/* LOGIC-END */
+</script>
+
+<script>
+(function () {
+  const $ = id => document.getElementById(id);
+  const letters = 'ABCDEF';
+  const traitText = (m, T) => { const s = []; for (let t = 0; t < T; t++) if (m & (1 << t)) s.push(letters[t]); return s.length ? s.join(' ') : 'no traits'; };
+  let seed = 5, tree, chosen = new Set(), opt, revealed = false;
+
+  function pickInstance(s) {
+    for (let k = s; ; k++) {
+      const t = randomTree(k, 10, 3);
+      const o = solveExact(t);
+      // Prefer instances whose best selection has between 3 and 7 of the 10 subjects, so that neither "choose almost
+      // everything" nor "choose almost nothing" is the answer; the check is on the selection's size only.
+      if (o.selection.length >= 3 && o.selection.length <= 7) return { seed: k, tree: t, opt: o };
+    }
+  }
+  function load(s) {
+    const r = pickInstance(s);
+    seed = r.seed; tree = r.tree; opt = r.opt; chosen = new Set(); revealed = false;
+    $('seedLabel').textContent = 'Instance #' + seed;
+    $('bonusLabel').textContent = 'Bonus: ' + tree.bonus + ' per distinct trait. Traits in this tree: ' + traitText((1 << tree.T) - 1, tree.T) + '.';
+    $('reveal').classList.add('hidden'); $('loadBestBtn').classList.add('hidden');
+    setStatus('Tap subjects to choose them.', '');
+    render();
+  }
+  function setStatus(text, kind) { $('status').textContent = text; $('status').className = 'status ' + kind; }
+  // focusNode: after rebuilding the tree, put keyboard focus back on that subject's button.
+  function render(focusNode) {
+    const ch = children(tree);
+    let focusTarget = null;
+    function build(v) {
+      const li = document.createElement('li');
+      const b = document.createElement('button');
+      b.className = 'node';
+      const picked = chosen.has(v);
+      const why = picked ? null : whyBlocked(tree, chosen, v);
+      if (picked) b.classList.add('picked'); else if (why) b.classList.add('blocked');
+      b.setAttribute('aria-pressed', picked ? 'true' : 'false');
+      b.innerHTML = 'Subject ' + (v + 1) + ', value ' + tree.value[v] + '<span class="t">' + traitText(tree.mask[v], tree.T) + '</span>';
+      b.setAttribute('aria-label', 'Subject ' + (v + 1) + ', value ' + tree.value[v] + ', ' + traitText(tree.mask[v], tree.T) + (picked ? ', chosen' : why ? ', blocked because ' + why : ''));
+      b.addEventListener('click', () => tap(v));
+      if (v === focusNode) focusTarget = b;
+      li.appendChild(b);
+      if (ch[v].length) { const ul = document.createElement('ul'); ch[v].forEach(c => ul.appendChild(build(c))); li.appendChild(ul); }
+      return li;
+    }
+    const t = $('tree'); t.innerHTML = ''; t.appendChild(build(0));
+    let m = 0, v = 0; chosen.forEach(i => { m |= tree.mask[i]; v += tree.value[i]; });
+    $('score').textContent = 'Your score: ' + scoreOf(tree, chosen);
+    $('detail').textContent = 'values ' + v + ' + ' + popcount(m) + ' trait' + (popcount(m) === 1 ? '' : 's') + ' x ' + tree.bonus;
+    if (revealed) showReveal();
+    if (focusTarget) focusTarget.focus();
+  }
+  function tap(v) {
+    if (chosen.has(v)) { chosen.delete(v); setStatus('Dropped subject ' + (v + 1) + '.', ''); render(v); return; }
+    const why = whyBlocked(tree, chosen, v);
+    if (why) { setStatus('Subject ' + (v + 1) + ' cannot be chosen: ' + why + '.', 'bad'); return; }
+    chosen.add(v);
+    const s = scoreOf(tree, chosen);
+    setStatus('Chose subject ' + (v + 1) + '.' + (s === opt.best ? ' This is the best possible score.' : ''), 'ok');
+    render(v);
+  }
+  function showReveal() {
+    revealed = true;
+    $('reveal').classList.remove('hidden'); $('loadBestBtn').classList.remove('hidden');
+    $('reveal').innerHTML = '<strong>Best possible score: ' + opt.best + '</strong><br>One selection that reaches it: subjects ' + opt.selection.map(i => i + 1).join(', ') + '. Found by working up the tree and keeping, for every possible set of collected traits, the best value.';
+  }
+  $('newBtn').addEventListener('click', () => load(seed + 1));
+  $('resetBtn').addEventListener('click', () => { chosen = new Set(); revealed = false; $('reveal').classList.add('hidden'); $('loadBestBtn').classList.add('hidden'); setStatus('Tap subjects to choose them.', ''); render(); });
+  $('revealBtn').addEventListener('click', showReveal);
+  $('loadBestBtn').addEventListener('click', () => { chosen = new Set(opt.selection); setStatus('Loaded an optimal selection.', 'ok'); render(); });
+
+  // Illustration.
+  const cur = curatedTree(3), curOpt = solveExact(cur);
+  function runShortlist() {
+    const K = +$('kRange').value; $('kVal').textContent = K;
+    const r = solveShortlist(cur, K);
+    const same = r.best === curOpt.best;
+    $('shortlistOut').innerHTML = '<strong>Shortlist with K = ' + K + ': ' + r.best + '</strong><br><strong>Full search: ' + curOpt.best + '</strong> (subjects ' + curOpt.selection.map(i => i + 1).join(', ') + ')<br>' +
+      (same ? 'With this K the no-trait selection survives and the shortlist matches the full search.' : 'The shortlist dropped the selection with no traits yet. Once the final subject supplies every trait, that selection would have scored highest, so the shortlist returns less than the best possible.');
+    const last = r.trace[r.trace.length - 1];
+    let t = '<table><caption class="muted">Partial selections after the last branch (' + last.length + ' compete for ' + K + ' place' + (K === 1 ? '' : 's') + ')</caption><tr><th>Traits so far</th><th>Value so far</th><th>Score so far</th><th>Kept?</th></tr>';
+    last.forEach(s => { t += '<tr class="' + (s.kept ? 'kept' : 'dropped') + '"><td>' + traitText(s.mask, cur.T) + '</td><td>' + s.value + '</td><td>' + s.score + '</td><td>' + (s.kept ? 'kept' : 'dropped') + '</td></tr>'; });
+    $('trace').innerHTML = t + '</table>';
+  }
+  $('kRange').addEventListener('input', runShortlist);
+  runShortlist();
+  load(seed);
+})();
+</script>
+</body>
+</html>

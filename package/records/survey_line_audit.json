@@ -1,0 +1,90 @@
+{
+ "witness": {
+  "optimum": 10,
+  "outputs": [
+   [
+    "Fable",
+    "ZWmdLce",
+    1.0,
+    "10"
+   ],
+   [
+    "Gemini",
+    "6DNda5T",
+    1.0,
+    "10"
+   ],
+   [
+    "Gemini",
+    "BTt9D2v",
+    0.0,
+    "11"
+   ],
+   [
+    "Gemini",
+    "x7m44Vk",
+    0.0,
+    "11"
+   ],
+   [
+    "Sol",
+    "Neetg2c",
+    0.0,
+    "10"
+   ],
+   [
+    "Sol",
+    "anngWGr",
+    1.0,
+    "9"
+   ]
+  ]
+ },
+ "exhaustive": {
+  "instances": 7290,
+  "wrong": {
+   "anngWGr": 4,
+   "ZWmdLce": 0,
+   "6DNda5T": 0,
+   "Neetg2c": 0
+  },
+  "first_counterexample": {
+   "anngWGr": [
+    [
+     [
+      1,
+      1,
+      1,
+      1
+     ],
+     [
+      2,
+      2,
+      3,
+      5
+     ]
+    ],
+    10,
+    9
+   ]
+  }
+ },
+ "beam": [
+  [
+   "Gemini 6DNda5T, beam 6000 (as submitted)",
+   "11003014"
+  ],
+  [
+   "Gemini 6DNda5T, beam 20000 (only edit)",
+   "12001014"
+  ],
+  [
+   "Fable ZWmdLce (accepted)",
+   "12001014"
+  ],
+  [
+   "Sol anngWGr (accepted)",
+   "12001014"
+  ]
+ ]
+}

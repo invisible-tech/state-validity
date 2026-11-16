@@ -1,0 +1,150 @@
+[
+ {
+  "program": "6gSzpfg",
+  "task": "ember_and_fuse",
+  "N": 22,
+  "S": 11,
+  "oracle": 50864,
+  "program_output": 46320,
+  "side": "under",
+  "witness": "ember_6gSzpfg_N22_S11_0.in"
+ },
+ {
+  "program": "4RiBrgW",
+  "task": "ember_and_fuse",
+  "N": 22,
+  "S": 11,
+  "oracle": 46860,
+  "program_output": 46750,
+  "side": "under",
+  "witness": "ember_4RiBrgW_N22_S11_2.in"
+ },
+ {
+  "program": "PTz8NHw",
+  "task": "ember_and_fuse",
+  "N": 22,
+  "S": 11,
+  "oracle": 46860,
+  "program_output": 46750,
+  "side": "under",
+  "witness": "ember_PTz8NHw_N22_S11_2.in"
+ },
+ {
+  "program": "6gSzpfg",
+  "task": "ember_and_fuse",
+  "N": 22,
+  "S": 11,
+  "oracle": 46860,
+  "program_output": 46750,
+  "side": "under",
+  "witness": "ember_6gSzpfg_N22_S11_2.in"
+ },
+ {
+  "program": "6gSzpfg",
+  "task": "ember_and_fuse",
+  "N": 22,
+  "S": 11,
+  "oracle": 44330,
+  "program_output": 43868,
+  "side": "under",
+  "witness": "ember_6gSzpfg_N22_S11_7.in"
+ },
+ {
+  "program": "6gSzpfg",
+  "task": "ember_and_fuse",
+  "N": 25,
+  "S": 12,
+  "oracle": 56675,
+  "program_output": 52656,
+  "side": "under",
+  "witness": "ember_6gSzpfg_N25_S12_0.in"
+ },
+ {
+  "program": "4RiBrgW",
+  "task": "ember_and_fuse",
+  "N": 25,
+  "S": 12,
+  "oracle": 59600,
+  "program_output": 60550,
+  "side": "over",
+  "witness": "ember_4RiBrgW_N25_S12_1.in"
+ },
+ {
+  "program": "PTz8NHw",
+  "task": "ember_and_fuse",
+  "N": 25,
+  "S": 12,
+  "oracle": 59600,
+  "program_output": 56350,
+  "side": "under",
+  "witness": "ember_PTz8NHw_N25_S12_1.in"
+ },
+ {
+  "program": "BJ5KRJ3",
+  "task": "ember_and_fuse",
+  "N": 25,
+  "S": 12,
+  "oracle": 59600,
+  "program_output": 56800,
+  "side": "under",
+  "witness": "ember_BJ5KRJ3_N25_S12_1.in"
+ },
+ {
+  "program": "6gSzpfg",
+  "task": "ember_and_fuse",
+  "N": 25,
+  "S": 12,
+  "oracle": 59600,
+  "program_output": 59425,
+  "side": "under",
+  "witness": "ember_6gSzpfg_N25_S12_1.in"
+ },
+ {
+  "program": "4RiBrgW",
+  "task": "ember_and_fuse",
+  "N": 25,
+  "S": 12,
+  "oracle": 65800,
+  "program_output": 65425,
+  "side": "under",
+  "witness": "ember_4RiBrgW_N25_S12_3.in"
+ },
+ {
+  "program": "PTz8NHw",
+  "task": "ember_and_fuse",
+  "N": 25,
+  "S": 12,
+  "oracle": 65800,
+  "program_output": 65425,
+  "side": "under",
+  "witness": "ember_PTz8NHw_N25_S12_3.in"
+ },
+ {
+  "program": "BJ5KRJ3",
+  "task": "ember_and_fuse",
+  "N": 25,
+  "S": 12,
+  "oracle": 65800,
+  "program_output": 65425,
+  "side": "under",
+  "witness": "ember_BJ5KRJ3_N25_S12_3.in"
+ },
+ {
+  "program": "6gSzpfg",
+  "task": "ember_and_fuse",
+  "N": 25,
+  "S": 12,
+  "oracle": 65800,
+  "program_output": 65425,
+  "side": "under",
+  "witness": "ember_6gSzpfg_N25_S12_3.in"
+ },
+ {
+  "program": "cXtWhNz",
+  "task": "the_mysterious_land",
+  "oracle": 388,
+  "program_output": 382,
+  "side": "under",
+  "witness": "cases/cases/land/witness.in"
+ }
+]

@@ -1,0 +1,14 @@
+group,S14.1,S14.2,S8.1,S9.7,n
+accepted/falsified,0.97,1.0,0.83,0.87,10
+accepted/other-flagged,1.0,1.0,0.89,1.0,3
+accepted/unflagged,0.99,0.99,0.96,0.74,365
+program/4qqE6mP,0.67,1.0,1.0,0.67,1
+program/thWePv5,1.0,1.0,1.0,1.0,1
+program/PqUjJqN,1.0,1.0,1.0,1.0,1
+program/z2q3JRk,1.0,1.0,1.0,0.67,1
+program/R6DG7sj,1.0,1.0,0.67,0.67,1
+program/4RiBrgW,1.0,1.0,0.33,1.0,1
+program/PTz8NHw,1.0,1.0,1.0,1.0,1
+program/BJ5KRJ3,1.0,1.0,1.0,1.0,1
+program/6gSzpfg,1.0,1.0,0.33,0.67,1
+program/cXtWhNz,1.0,1.0,1.0,1.0,1

@@ -1,0 +1,91 @@
+{
+ "task": "twin_echo",
+ "seed": 7,
+ "results": {
+  "gb5QFNc": {
+   "instances": 18,
+   "agree": 0,
+   "disagree": 0,
+   "timeout": 18,
+   "error": 0,
+   "disagreements": []
+  },
+  "8QPVLV2": {
+   "instances": 18,
+   "agree": 0,
+   "disagree": 0,
+   "timeout": 18,
+   "error": 0,
+   "disagreements": []
+  },
+  "_reference_failures": [
+   {
+    "k": 5,
+    "meta": {
+     "N": 100000,
+     "p0": 0.33,
+     "kab": 31,
+     "tight_z": true,
+     "small_w": true
+    },
+    "returncode": -6
+   },
+   {
+    "k": 15,
+    "meta": {
+     "N": 100000,
+     "p0": 0.64,
+     "kab": 31,
+     "tight_z": true,
+     "small_w": false
+    },
+    "returncode": -6
+   },
+   {
+    "k": 17,
+    "meta": {
+     "N": 100000,
+     "p0": 0.46,
+     "kab": 31,
+     "tight_z": false,
+     "small_w": false
+    },
+    "returncode": -6
+   },
+   {
+    "k": 19,
+    "meta": {
+     "N": 100000,
+     "p0": 0.3,
+     "kab": 1000000000,
+     "tight_z": true,
+     "small_w": false
+    },
+    "returncode": -6
+   },
+   {
+    "k": 21,
+    "meta": {
+     "N": 100000,
+     "p0": 0.45,
+     "kab": 31,
+     "tight_z": false,
+     "small_w": false
+    },
+    "returncode": -6
+   }
+  ],
+  "_reference_timeouts": [
+   {
+    "k": 7,
+    "meta": {
+     "N": 50000,
+     "p0": 0.51,
+     "kab": 1000000000,
+     "tight_z": false,
+     "small_w": false
+    }
+   }
+  ]
+ }
+}

@@ -1,0 +1,4 @@
+basis: exhaustive oracle
+recompute: oracle-py audits/fable/twin_archive/exact_oracle.py
+recompute: compare-json audits/hidden_suite/collision_qbzo.py collision_qbzo.json audits/hidden_suite/results/collision_qbzo.json
+witness.in 16

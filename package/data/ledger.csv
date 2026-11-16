@@ -1,0 +1,18 @@
+run,task,route,basis,repair,repair_edit,counted,specificity,intervention,mechanism_kind
+gb5QFNc,Twin Echo Relay,Gemini,exact proof,True,cap 200 -> N,True,specific,localizing,retention
+8QPVLV2,Twin Echo Relay,Gemini,exact proof,True,K = 120 -> N,True,specific,localizing,retention
+4qqE6mP,Genetic Research,Opus,exact proof,True,cap 4096 -> 16384,True,specific,localizing,retention
+thWePv5,School Manager,Opus,exhaustive oracle,True,cutoff 16 -> 17,False,not-counted,not-counted,not-counted
+PqUjJqN,The Mysterious Land,Opus,exhaustive oracle,True,thresholds 4M -> 5M,True,fallback-level,switch,fallback
+z2q3JRk,Swap Values On Tree,Opus,exhaustive oracle,True,budget 300K -> 4M,True,specific,localizing,retention
+R6DG7sj,Ember and Fuse,Opus,exhaustive oracle,True,guard on the update,True,specific,localizing,transition
+anngWGr,Survey Line,Sol,exhaustive oracle,False,,True,specific,none,omitted-history
+QbzoN8J,Twin Archive Audit,Opus,exhaustive oracle,False,,True,specific,none,collision
+4RiBrgW,Ember and Fuse,Fable,exhaustive oracle,True,threshold lift,True,fallback-level,switch,fallback
+PTz8NHw,Ember and Fuse,Fable,exhaustive oracle,True,threshold lift,True,fallback-level,switch,fallback
+BJ5KRJ3,Ember and Fuse,Opus,exhaustive oracle,True,threshold lift,True,fallback-level,switch,fallback
+6gSzpfg,Ember and Fuse,Gemini,exhaustive oracle,True,threshold lift,True,fallback-level,switch,fallback
+cXtWhNz,The Mysterious Land,Opus,exhaustive oracle,False,,True,fallback-regime,none,none
+6DNda5T,Survey Line,Gemini,constructed plan verified,True,beam 6000 -> 20000,True,specific,localizing,retention
+kTCc33U,Ember and Fuse,Gemini,expert implementation (tie rule),True,per-cycle sort by G alone,False,not-counted,not-counted,not-counted
+ZuFaWR3,Survey Line,Fable,constructed plan verified,False,,True,unlocalized,none,none

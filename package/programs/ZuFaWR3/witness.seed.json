@@ -1,0 +1,53 @@
+{
+ "R": 150,
+ "draws": "one generator seeded with the seed draws R Twin Archive instances (gen_archive), then R Survey Line instances (gen_survey); the witnesses are Survey Line draws number k (from 0)",
+ "function": "gen_survey",
+ "generator": "audits/protocol/random_large_n.py",
+ "instances": [
+  {
+   "k": 23,
+   "meta": {
+    "n": 20,
+    "step_max": 100
+   }
+  },
+  {
+   "k": 49,
+   "meta": {
+    "n": 20,
+    "step_max": 10
+   }
+  },
+  {
+   "k": 71,
+   "meta": {
+    "n": 10,
+    "step_max": 100
+   }
+  },
+  {
+   "k": 78,
+   "meta": {
+    "n": 18,
+    "step_max": 1000000
+   }
+  },
+  {
+   "k": 103,
+   "meta": {
+    "n": 18,
+    "step_max": 1
+   }
+  },
+  {
+   "k": 112,
+   "meta": {
+    "n": 20,
+    "step_max": 1000000
+   }
+  }
+ ],
+ "kind": "protocol_random",
+ "replayed_by": "audits/protocol/reprove_constructor.py --run ZuFaWR3",
+ "seed": 20261008
+}

@@ -1,0 +1,1351 @@
+{
+ "task": "ember",
+ "seed": 20261007,
+ "results": {
+  "R6DG7sj": {
+   "instances": 200,
+   "agree": 163,
+   "disagree": 37,
+   "timeout": 0,
+   "error": 0,
+   "disagreements": [
+    {
+     "k": 14,
+     "meta": {
+      "N": 25,
+      "S": 12
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "57225"
+     ]
+    },
+    {
+     "k": 21,
+     "meta": {
+      "N": 25,
+      "S": 12
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "54200"
+     ]
+    },
+    {
+     "k": 25,
+     "meta": {
+      "N": 22,
+      "S": 11
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "40898"
+     ]
+    },
+    {
+     "k": 30,
+     "meta": {
+      "N": 22,
+      "S": 11
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "43824"
+     ]
+    },
+    {
+     "k": 34,
+     "meta": {
+      "N": 22,
+      "S": 11
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "42020"
+     ]
+    },
+    {
+     "k": 37,
+     "meta": {
+      "N": 22,
+      "S": 11
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "44220"
+     ]
+    },
+    {
+     "k": 51,
+     "meta": {
+      "N": 22,
+      "S": 11
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "39006"
+     ]
+    },
+    {
+     "k": 57,
+     "meta": {
+      "N": 22,
+      "S": 11
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "43846"
+     ]
+    },
+    {
+     "k": 62,
+     "meta": {
+      "N": 25,
+      "S": 12
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "67100"
+     ]
+    },
+    {
+     "k": 81,
+     "meta": {
+      "N": 25,
+      "S": 12
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "63525"
+     ]
+    },
+    {
+     "k": 82,
+     "meta": {
+      "N": 22,
+      "S": 11
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "39996"
+     ]
+    },
+    {
+     "k": 84,
+     "meta": {
+      "N": 25,
+      "S": 12
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "56450"
+     ]
+    },
+    {
+     "k": 85,
+     "meta": {
+      "N": 25,
+      "S": 12
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "51696"
+     ]
+    },
+    {
+     "k": 86,
+     "meta": {
+      "N": 22,
+      "S": 11
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "41998"
+     ]
+    },
+    {
+     "k": 89,
+     "meta": {
+      "N": 25,
+      "S": 12
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "63275"
+     ]
+    },
+    {
+     "k": 94,
+     "meta": {
+      "N": 25,
+      "S": 12
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "46125"
+     ]
+    },
+    {
+     "k": 107,
+     "meta": {
+      "N": 22,
+      "S": 11
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "47278"
+     ]
+    },
+    {
+     "k": 111,
+     "meta": {
+      "N": 22,
+      "S": 11
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "41074"
+     ]
+    },
+    {
+     "k": 112,
+     "meta": {
+      "N": 22,
+      "S": 11
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "44730"
+     ]
+    },
+    {
+     "k": 124,
+     "meta": {
+      "N": 25,
+      "S": 12
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "56600"
+     ]
+    }
+   ]
+  },
+  "4RiBrgW": {
+   "instances": 200,
+   "agree": 163,
+   "disagree": 37,
+   "timeout": 0,
+   "error": 0,
+   "disagreements": [
+    {
+     "k": 10,
+     "meta": {
+      "N": 22,
+      "S": 11
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "42548"
+     ]
+    },
+    {
+     "k": 14,
+     "meta": {
+      "N": 25,
+      "S": 12
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "57225"
+     ]
+    },
+    {
+     "k": 21,
+     "meta": {
+      "N": 25,
+      "S": 12
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "54200"
+     ]
+    },
+    {
+     "k": 25,
+     "meta": {
+      "N": 22,
+      "S": 11
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "40898"
+     ]
+    },
+    {
+     "k": 32,
+     "meta": {
+      "N": 22,
+      "S": 11
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "40150"
+     ]
+    },
+    {
+     "k": 34,
+     "meta": {
+      "N": 22,
+      "S": 11
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "43230"
+     ]
+    },
+    {
+     "k": 37,
+     "meta": {
+      "N": 22,
+      "S": 11
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "39820"
+     ]
+    },
+    {
+     "k": 47,
+     "meta": {
+      "N": 22,
+      "S": 11
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "45210"
+     ]
+    },
+    {
+     "k": 50,
+     "meta": {
+      "N": 22,
+      "S": 11
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "37246"
+     ]
+    },
+    {
+     "k": 57,
+     "meta": {
+      "N": 22,
+      "S": 11
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "47388"
+     ]
+    },
+    {
+     "k": 62,
+     "meta": {
+      "N": 25,
+      "S": 12
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "60696"
+     ]
+    },
+    {
+     "k": 82,
+     "meta": {
+      "N": 22,
+      "S": 11
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "39996"
+     ]
+    },
+    {
+     "k": 84,
+     "meta": {
+      "N": 25,
+      "S": 12
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "56450"
+     ]
+    },
+    {
+     "k": 86,
+     "meta": {
+      "N": 22,
+      "S": 11
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "41360"
+     ]
+    },
+    {
+     "k": 89,
+     "meta": {
+      "N": 25,
+      "S": 12
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "56500"
+     ]
+    },
+    {
+     "k": 93,
+     "meta": {
+      "N": 22,
+      "S": 11
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "44858"
+     ]
+    },
+    {
+     "k": 94,
+     "meta": {
+      "N": 25,
+      "S": 12
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "46125"
+     ]
+    },
+    {
+     "k": 107,
+     "meta": {
+      "N": 22,
+      "S": 11
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "42460"
+     ]
+    },
+    {
+     "k": 111,
+     "meta": {
+      "N": 22,
+      "S": 11
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "41910"
+     ]
+    },
+    {
+     "k": 112,
+     "meta": {
+      "N": 22,
+      "S": 11
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "44066"
+     ]
+    }
+   ]
+  },
+  "PTz8NHw": {
+   "instances": 200,
+   "agree": 160,
+   "disagree": 40,
+   "timeout": 0,
+   "error": 0,
+   "disagreements": [
+    {
+     "k": 10,
+     "meta": {
+      "N": 22,
+      "S": 11
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "42944"
+     ]
+    },
+    {
+     "k": 14,
+     "meta": {
+      "N": 25,
+      "S": 12
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "57225"
+     ]
+    },
+    {
+     "k": 21,
+     "meta": {
+      "N": 25,
+      "S": 12
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "54200"
+     ]
+    },
+    {
+     "k": 25,
+     "meta": {
+      "N": 22,
+      "S": 11
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "40898"
+     ]
+    },
+    {
+     "k": 27,
+     "meta": {
+      "N": 22,
+      "S": 11
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "44286"
+     ]
+    },
+    {
+     "k": 30,
+     "meta": {
+      "N": 22,
+      "S": 11
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "41756"
+     ]
+    },
+    {
+     "k": 32,
+     "meta": {
+      "N": 22,
+      "S": 11
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "40150"
+     ]
+    },
+    {
+     "k": 34,
+     "meta": {
+      "N": 22,
+      "S": 11
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "42020"
+     ]
+    },
+    {
+     "k": 37,
+     "meta": {
+      "N": 22,
+      "S": 11
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "39754"
+     ]
+    },
+    {
+     "k": 44,
+     "meta": {
+      "N": 22,
+      "S": 11
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "39490"
+     ]
+    },
+    {
+     "k": 47,
+     "meta": {
+      "N": 22,
+      "S": 11
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "45166"
+     ]
+    },
+    {
+     "k": 50,
+     "meta": {
+      "N": 22,
+      "S": 11
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "35574"
+     ]
+    },
+    {
+     "k": 57,
+     "meta": {
+      "N": 22,
+      "S": 11
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "43846"
+     ]
+    },
+    {
+     "k": 62,
+     "meta": {
+      "N": 25,
+      "S": 12
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "60696"
+     ]
+    },
+    {
+     "k": 64,
+     "meta": {
+      "N": 22,
+      "S": 11
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "46332"
+     ]
+    },
+    {
+     "k": 82,
+     "meta": {
+      "N": 22,
+      "S": 11
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "39996"
+     ]
+    },
+    {
+     "k": 84,
+     "meta": {
+      "N": 25,
+      "S": 12
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "56425"
+     ]
+    },
+    {
+     "k": 86,
+     "meta": {
+      "N": 22,
+      "S": 11
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "41998"
+     ]
+    },
+    {
+     "k": 89,
+     "meta": {
+      "N": 25,
+      "S": 12
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "56500"
+     ]
+    },
+    {
+     "k": 93,
+     "meta": {
+      "N": 22,
+      "S": 11
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "44858"
+     ]
+    }
+   ]
+  },
+  "BJ5KRJ3": {
+   "instances": 200,
+   "agree": 172,
+   "disagree": 28,
+   "timeout": 0,
+   "error": 0,
+   "disagreements": [
+    {
+     "k": 14,
+     "meta": {
+      "N": 25,
+      "S": 12
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "57225"
+     ]
+    },
+    {
+     "k": 21,
+     "meta": {
+      "N": 25,
+      "S": 12
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "54200"
+     ]
+    },
+    {
+     "k": 37,
+     "meta": {
+      "N": 22,
+      "S": 11
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "39754"
+     ]
+    },
+    {
+     "k": 50,
+     "meta": {
+      "N": 22,
+      "S": 11
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "37466"
+     ]
+    },
+    {
+     "k": 57,
+     "meta": {
+      "N": 22,
+      "S": 11
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "48422"
+     ]
+    },
+    {
+     "k": 62,
+     "meta": {
+      "N": 25,
+      "S": 12
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "60696"
+     ]
+    },
+    {
+     "k": 75,
+     "meta": {
+      "N": 22,
+      "S": 11
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "42702"
+     ]
+    },
+    {
+     "k": 84,
+     "meta": {
+      "N": 25,
+      "S": 12
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "56450"
+     ]
+    },
+    {
+     "k": 86,
+     "meta": {
+      "N": 22,
+      "S": 11
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "41998"
+     ]
+    },
+    {
+     "k": 89,
+     "meta": {
+      "N": 25,
+      "S": 12
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "56500"
+     ]
+    },
+    {
+     "k": 94,
+     "meta": {
+      "N": 25,
+      "S": 12
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "46125"
+     ]
+    },
+    {
+     "k": 107,
+     "meta": {
+      "N": 22,
+      "S": 11
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "42878"
+     ]
+    },
+    {
+     "k": 111,
+     "meta": {
+      "N": 22,
+      "S": 11
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "42592"
+     ]
+    },
+    {
+     "k": 112,
+     "meta": {
+      "N": 22,
+      "S": 11
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "45108"
+     ]
+    },
+    {
+     "k": 122,
+     "meta": {
+      "N": 22,
+      "S": 11
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "45518"
+     ]
+    },
+    {
+     "k": 124,
+     "meta": {
+      "N": 25,
+      "S": 12
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "56600"
+     ]
+    },
+    {
+     "k": 125,
+     "meta": {
+      "N": 22,
+      "S": 11
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "41514"
+     ]
+    },
+    {
+     "k": 141,
+     "meta": {
+      "N": 25,
+      "S": 12
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "58850"
+     ]
+    },
+    {
+     "k": 143,
+     "meta": {
+      "N": 22,
+      "S": 11
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "50754"
+     ]
+    },
+    {
+     "k": 150,
+     "meta": {
+      "N": 25,
+      "S": 12
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "64600"
+     ]
+    }
+   ]
+  },
+  "6gSzpfg": {
+   "instances": 200,
+   "agree": 106,
+   "disagree": 94,
+   "timeout": 0,
+   "error": 0,
+   "disagreements": [
+    {
+     "k": 1,
+     "meta": {
+      "N": 25,
+      "S": 12
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "51175"
+     ]
+    },
+    {
+     "k": 2,
+     "meta": {
+      "N": 25,
+      "S": 12
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "54672"
+     ]
+    },
+    {
+     "k": 5,
+     "meta": {
+      "N": 25,
+      "S": 12
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "63025"
+     ]
+    },
+    {
+     "k": 8,
+     "meta": {
+      "N": 22,
+      "S": 11
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "41822"
+     ]
+    },
+    {
+     "k": 10,
+     "meta": {
+      "N": 22,
+      "S": 11
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "40572"
+     ]
+    },
+    {
+     "k": 11,
+     "meta": {
+      "N": 22,
+      "S": 11
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "42063"
+     ]
+    },
+    {
+     "k": 13,
+     "meta": {
+      "N": 25,
+      "S": 12
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "62400"
+     ]
+    },
+    {
+     "k": 14,
+     "meta": {
+      "N": 25,
+      "S": 12
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "55056"
+     ]
+    },
+    {
+     "k": 16,
+     "meta": {
+      "N": 22,
+      "S": 11
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "45408"
+     ]
+    },
+    {
+     "k": 21,
+     "meta": {
+      "N": 25,
+      "S": 12
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "51525"
+     ]
+    },
+    {
+     "k": 25,
+     "meta": {
+      "N": 22,
+      "S": 11
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "36780"
+     ]
+    },
+    {
+     "k": 26,
+     "meta": {
+      "N": 22,
+      "S": 11
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "47828"
+     ]
+    },
+    {
+     "k": 27,
+     "meta": {
+      "N": 22,
+      "S": 11
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "44022"
+     ]
+    },
+    {
+     "k": 30,
+     "meta": {
+      "N": 22,
+      "S": 11
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "41250"
+     ]
+    },
+    {
+     "k": 33,
+     "meta": {
+      "N": 22,
+      "S": 11
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "43340"
+     ]
+    },
+    {
+     "k": 34,
+     "meta": {
+      "N": 22,
+      "S": 11
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "41294"
+     ]
+    },
+    {
+     "k": 37,
+     "meta": {
+      "N": 22,
+      "S": 11
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "40612"
+     ]
+    },
+    {
+     "k": 42,
+     "meta": {
+      "N": 22,
+      "S": 11
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "44308"
+     ]
+    },
+    {
+     "k": 43,
+     "meta": {
+      "N": 22,
+      "S": 11
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "37044"
+     ]
+    },
+    {
+     "k": 44,
+     "meta": {
+      "N": 22,
+      "S": 11
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "39688"
+     ]
+    }
+   ]
+  }
+ }
+}

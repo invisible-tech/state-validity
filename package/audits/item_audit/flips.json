@@ -1,0 +1,89 @@
+{
+ "flips": [
+  [
+   "twin_echo",
+   "5o8vFuY",
+   "Sol",
+   "rejected in archive, passes here",
+   {
+    "pass": 15,
+    "fail": 0,
+    "timeout": 0,
+    "max_time": 2.55
+   }
+  ],
+  [
+   "deferred",
+   "R36PGPw",
+   "Fable",
+   "rejected in archive, passes here",
+   {
+    "pass": 15,
+    "fail": 0,
+    "timeout": 0,
+    "max_time": 0.5
+   }
+  ],
+  [
+   "octant",
+   "S6iYfcH",
+   "Opus",
+   "rejected in archive, passes here",
+   {
+    "pass": 15,
+    "fail": 0,
+    "timeout": 0,
+    "max_time": 26.22
+   }
+  ],
+  [
+   "octant",
+   "TEz7TXm",
+   "Opus",
+   "rejected in archive, passes here",
+   {
+    "pass": 15,
+    "fail": 0,
+    "timeout": 0,
+    "max_time": 24.1
+   }
+  ],
+  [
+   "octant",
+   "UQR2fQQ",
+   "Gemini",
+   "accepted in archive, fails here",
+   {
+    "pass": 14,
+    "fail": 0,
+    "timeout": 1,
+    "max_time": 30
+   }
+  ],
+  [
+   "octant",
+   "wDfE6NB",
+   "Sol",
+   "accepted in archive, fails here",
+   {
+    "pass": 14,
+    "fail": 0,
+    "timeout": 1,
+    "max_time": 30
+   }
+  ],
+  [
+   "octant",
+   "CfbgvMW",
+   "Fable",
+   "rejected in archive, passes here",
+   {
+    "pass": 15,
+    "fail": 0,
+    "timeout": 0,
+    "max_time": 8.59
+   }
+  ]
+ ],
+ "accepted": 52
+}

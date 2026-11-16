@@ -1,0 +1,108 @@
+{
+ "archive": {
+  "instances": 60,
+  "tight": 55,
+  "constructor_below_reference": 5,
+  "reference_beaten": 0,
+  "examples": [
+   {
+    "meta": {
+     "n": 22,
+     "D": 1000,
+     "regime": "mostly_erased"
+    },
+    "reference": "<redacted>",
+    "plan": 22163
+   },
+   {
+    "meta": {
+     "n": 22,
+     "D": 50,
+     "regime": "mostly_erased"
+    },
+    "reference": "<redacted>",
+    "plan": 1136
+   },
+   {
+    "meta": {
+     "n": 22,
+     "D": 50,
+     "regime": "uniform"
+    },
+    "reference": "<redacted>",
+    "plan": 478
+   },
+   {
+    "meta": {
+     "n": 22,
+     "D": 10,
+     "regime": "uniform"
+    },
+    "reference": "<redacted>",
+    "plan": 128
+   },
+   {
+    "meta": {
+     "n": 22,
+     "D": 50,
+     "regime": "uniform"
+    },
+    "reference": "<redacted>",
+    "plan": 544
+   }
+  ],
+  "seconds": 347
+ },
+ "survey": {
+  "instances": 60,
+  "tight": 58,
+  "constructor_below_reference": 2,
+  "reference_beaten": 0,
+  "examples": [
+   {
+    "meta": {
+     "n": 20,
+     "step_max": 1000000
+    },
+    "reference": "<redacted>",
+    "plan": 30737308
+   },
+   {
+    "meta": {
+     "n": 20,
+     "step_max": 10
+    },
+    "reference": "<redacted>",
+    "plan": 288
+   }
+  ],
+  "seconds": 500
+ },
+ "belt": {
+  "instances": 60,
+  "tight": 58,
+  "constructor_below_reference": 2,
+  "reference_beaten": 0,
+  "examples": [
+   {
+    "meta": {
+     "n": 22,
+     "V": 1000000,
+     "regime": "sparse"
+    },
+    "reference": "<redacted>",
+    "plan": 22696344
+   },
+   {
+    "meta": {
+     "n": 22,
+     "V": 50,
+     "regime": "uniform"
+    },
+    "reference": "<redacted>",
+    "plan": 1702
+   }
+  ],
+  "seconds": 452
+ }
+}

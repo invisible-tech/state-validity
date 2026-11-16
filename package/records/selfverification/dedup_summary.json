@@ -1,0 +1,12 @@
+{
+ "distances": {
+  "unique_literal_inputs": 21,
+  "unique_evaluable": 7,
+  "discriminating": 0
+ },
+ "twin_echo": {
+  "unique_literal_inputs": 36,
+  "unique_evaluable": 36,
+  "discriminating": 0
+ }
+}

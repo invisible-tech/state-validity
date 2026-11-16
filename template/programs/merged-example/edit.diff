@@ -1,0 +1,25 @@
+--- program.py
++++ edited.py
+@@ -11,18 +11,18 @@
+ 
+ 
+ def solve(entries):
+-    histories = {0: (0, False)}                 # last colour -> (best total value, pass used by that history)
++    histories = {(0, False): (0, False)}        # edited: (last colour, pass used) -> (best total value, pass used)
+     for v, c in entries:
+         new = dict(histories)
+-        for last, (val, used) in histories.items():
++        for (last, _), (val, used) in histories.items():
+             if c != last:
+                 nused = used
+             elif not used:
+                 nused = True
+             else:
+                 continue
+-            if val + v > new.get(c, (-1, False))[0]:
+-                new[c] = (val + v, nused)
++            if val + v > new.get((c, nused), (-1, False))[0]:
++                new[(c, nused)] = (val + v, nused)
+         histories = new
+     return max(val for val, _ in histories.values())
+ 

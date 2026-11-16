@@ -1,0 +1,3 @@
+basis: exact oracle (agrees with the program on every instance)
+recompute: script audits/twin_echo/a1_twin_echo.py --out {tmp}/a1_results.json expect="Witness family reproduced: True"
+witness.seed.json 1002
