@@ -1,11 +1,11 @@
 #!/usr/bin/env node
-// Smoke test for the three game pages. Dependency-free; run with `node games/test_logic.mjs` from the repository root
+// Smoke test for the four game pages and the landing page. Dependency-free; run with `node games/test_logic.mjs` from the repository root
 // (or from anywhere: paths are resolved from this file).
 //
 // For each page it (1) checks that the page is self-contained (no http, no src=, no <link>), (2) loads the script
 // between the LOGIC-BEGIN and LOGIC-END markers in a fresh sandbox, (3) asserts the curated values the pages and
 // games/README.md state, and (4) compares the page's exact solver with a brute force on small random instances.
-import { readFileSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import vm from 'node:vm';
@@ -23,7 +23,8 @@ function loadLogic(slug) {
   check(!!m, `${slug}: LOGIC block found`);
   if (!m) return null;   // the page's checks that need its logic are skipped; the other pages still run
   const ctx = vm.createContext({ Map, Set, Math, Number, Array, Object, Infinity });
-  vm.runInContext(m[1] + '\nthis.__exports = typeof solveExact === "function" ? { solveExact, solveShortlist: typeof solveShortlist === "function" ? solveShortlist : null, solveNearSighted: typeof solveNearSighted === "function" ? solveNearSighted : null, curatedInstance: typeof curatedInstance === "function" ? curatedInstance : null, curatedTree: typeof curatedTree === "function" ? curatedTree : null, randomInstance: typeof randomInstance === "function" ? randomInstance : null, randomTree: typeof randomTree === "function" ? randomTree : null, planCost: typeof planCost === "function" ? planCost : null, whyIllegal: typeof whyIllegal === "function" ? whyIllegal : null, planScore: typeof planScore === "function" ? planScore : null, isIndependent: typeof isIndependent === "function" ? isIndependent : null, scoreOf: typeof scoreOf === "function" ? scoreOf : null } : null;', ctx);
+  const names = [...m[1].matchAll(/^function\s+(\w+)/gm)].map(x => x[1]);   // every top-level function of the block
+  vm.runInContext(m[1] + '\nthis.__exports = {' + names.join(',') + '};', ctx);
   return ctx.__exports;
 }
 
@@ -67,6 +68,27 @@ archive: {
   } catch (e) {
     console.log('skip twin-archive-audit: package witness not present (' + e.code + ')');
   }
+  // The page's "two plans that look the same" comparison: after the idle first move and after the parked first move
+  // (row 2: swap slots 4 and 5, wipe the block now in slot 5) round 1 costs 5 and slot 2 shows 3 and 5 in both,
+  // but the best finishes with that first move fixed are 19 and 15.
+  {
+    const n = cur.rows[0].length, moves = [null];
+    for (let b = 0; b < 2; b++) for (let j = 0; j + 1 < n; j++) for (let e = 0; e < 2; e++) moves.push({ b, j, e });
+    const bestAfter = first => {
+      let best = Infinity; const plan = new Array(n).fill(null); plan[0] = first;
+      (function rec(t) {
+        if (t === n) { const c = g.planCost(cur.rows, cur.D, plan); if (c >= 0 && c < best) best = c; return; }
+        for (const m of moves) { plan[t] = m; rec(t + 1); }
+      })(1);
+      return best;
+    };
+    const parked = { b: 1, j: 3, e: 1 };
+    const after = first => first ? g.applyMove(cur.rows, first, cur.D) : cur.rows;
+    check(g.roundCost(after(null), 0) === 5 && g.roundCost(after(parked), 0) === 5, 'twin-archive-audit: round 1 costs 5 after the idle and the parked first move');
+    check([0, 1].every(b => [3, 5].includes(after(null)[b][1]) && [3, 5].includes(after(parked)[b][1])) && after(null)[0][1] + after(null)[1][1] === 8 && after(parked)[0][1] + after(parked)[1][1] === 8, 'twin-archive-audit: slot 2 shows the values 3 and 5 after both first moves');
+    check(bestAfter(null) === 19, 'twin-archive-audit: best finish after the idle first move is 19');
+    check(bestAfter(parked) === 15, 'twin-archive-audit: best finish after the parked first move is 15');
+  }
   // brute force without memoization: enumerate every move sequence for n = 3 (13 options per round)
   function brute(rows, D) {
     const n = rows[0].length, moves = [null];
@@ -107,6 +129,38 @@ genetic: {
     total++; if (g.solveExact(t).best === best) agree++;
   }
   check(agree === total, `genetic-research: exact solver agrees with brute force on ${agree} of ${total} random trees (N = 9)`);
+}
+
+// ---------------------------------------------------------------- Ember and Fuse: legal best 432, invalid five-module update 492
+ember: {
+  const g = loadLogic('ember-and-fuse');
+  if (!g) break ember;
+  const samples = [
+    { modules: [{ H: 6, D: 7, G: 4 }, { H: 14, D: 6, G: 0 }, { H: 10, D: -2, G: 6 }], s: 1, want: 132 },
+    { modules: [{ H: 18, D: 9, G: 6 }, { H: -5, D: -2, G: 4 }, { H: 16, D: -1, G: 0 }], s: 3, want: 75 },
+    { modules: [{ H: 3, D: 3, G: 3 }, { H: 10, D: 8, G: 5 }, { H: 14, D: 9, G: 6 }, { H: 18, D: 3, G: 4 }], s: 0, want: 135 },
+  ];
+  samples.forEach((c, i) => check(g.solveEmberExact(c.modules, c.s).best === c.want, `ember-and-fuse: simulation reproduces the task statement's sample ${i + 1} (${c.want})`));
+  const d = g.demoEmber();
+  check(d.optimum.checked === 20, 'ember-and-fuse: the miniature has 20 legal three-module choices, all checked');
+  check(d.optimum.best === 432 && [...d.optimum.picks].join() === '3,4,5', 'ember-and-fuse: the best legal choice is modules D, E and F, worth 432');
+  check(d.invalid.length === 5 && d.invalidScore === 492 && d.invalidScore > d.optimum.best, 'ember-and-fuse: the invalid five-module update scores 492, above the legal best');
+  check(g.chooseIndices(d.modules.length, 3).every(c => g.simulateEmber(d.modules, c).score <= d.optimum.best), 'ember-and-fuse: no legal three-module choice scores above 432');
+  let threw = false; try { g.simulateEmber(d.modules, [0, 0, 1]); } catch (e) { threw = true; }
+  check(threw, 'ember-and-fuse: selecting a module twice is rejected');
+}
+
+// ---------------------------------------------------------------- Landing page: self-contained, links to all four games
+landing: {
+  const html = readFileSync(join(here, 'index.html'), 'utf8');
+  // The one external reference allowed is an ordinary link to the repository; nothing is loaded from anywhere.
+  const external = html.match(/https?:[^\s"'<>)]*/gi) || [];
+  check(external.every(u => u === 'https://github.com/invisible-tech/state-validity'), 'index: the only external reference is the link to the repository');
+  check(!/\bsrc=/i.test(html) && !/<link\b/i.test(html), 'index: landing page loads nothing external');
+  const hrefs = [...html.matchAll(/href="([^"#]+)"/g)].map(m => m[1]);
+  const slugs = ['twin-echo-relay', 'genetic-research', 'twin-archive-audit', 'ember-and-fuse'];
+  check(slugs.every(s => hrefs.includes(s + '/index.html')), 'index: links to all four game pages');
+  check(hrefs.filter(h => !/^https?:/.test(h)).every(h => existsSync(join(here, h))), 'index: every relative link target exists');
 }
 
 console.log(failures ? `RESULT: ${failures} FAILED` : 'RESULT: REPRODUCED (all game checks passed)');

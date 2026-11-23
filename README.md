@@ -4,7 +4,11 @@ Companion evidence package for the paper **Diagnosing State Validity in Agent-Ge
 
 For researchers and engineers who build or audit agent coding tasks and want to see, case by case, how a program that passes every test can still be wrong, and how to check it.
 
-**Start here:** replay one case with `python3 -B check.py gb5QFNc` (see Quick start), or open `games/twin-echo-relay/index.html` in a browser to play a small version of it.
+## Choose a path
+
+* **Explore four small examples.** Play the interactive puzzles at [PLACEHOLDER: games website URL], or open `games/index.html` from a clone in a browser. Nothing to install, no technical background needed ([`games/`](games/README.md)).
+* **Reproduce one published case.** Replay a single program with `python3 -B check.py gb5QFNc` from `package/` (see Quick start). It takes a second.
+* **Build a synthetic task.** Start from the fill-in skeleton and three worked examples in [`template/`](template/README.md).
 
 An agent's program can pass every hidden test, earn full verifier reward, and still be wrong. The paper asks whether the cause lies in one place: the program's **working state**, the information it represents, updates and retains as it runs. Each task asks for the single best plan among a huge number of possible ones. Keeping every partial plan is often too expensive, so a program must summarize what it has found, merge situations it treats as equivalent, or discard options it believes cannot help. The hard part is deciding which information can safely be removed.
 
@@ -27,7 +31,7 @@ This repository holds the evidence behind those results, program by program, tog
 
 This is not a benchmark and not a leaderboard. It is the reproducible evidence package of a methodology paper: fifteen concrete, program-level cases and the means to check each one.
 
-* Paper (arXiv): coming soon
+* Paper (arXiv): [PLACEHOLDER: arXiv link]
 * Blog post: coming soon
 
 ## Terms
@@ -48,18 +52,18 @@ For each of the fifteen confirmed programs the package holds the pinned program,
 
 ## Quick start
 
-Requirements: Python 3.9 or later (standard library only) and a C++17 compiler invoked as `g++`. The C++ oracles include GCC's `<bits/stdc++.h>`; Apple clang on macOS lacks it, so the `echo ... || export` line below points the compiler at the package's copy only when the header is missing (with GCC it does nothing). With Homebrew GCC on macOS, if compiling fails with errors inside `stdio.h`, run `unset SDKROOT` first or use a python3 other than Apple's `/usr/bin/python3`, which sets `SDKROOT` for its child processes. No network access is needed after cloning.
+Requirements: Python 3.9 or later (standard library only) and a C++17 compiler invoked as `g++`. The C++ oracles include GCC's `<bits/stdc++.h>`; Apple clang on macOS lacks it, so the `echo ... || export` line below points the compiler at the package's copy only when the header is missing (with GCC it does nothing). With Homebrew GCC on macOS, if compiling fails with errors inside `stdio.h`, run `unset SDKROOT` first or use a python3 other than Apple's `/usr/bin/python3`, which sets `SDKROOT` for its child processes. No network access is needed after cloning. The checks below run archived programs written by coding agents, and some compile them: review them first, or use a disposable environment, if you do not normally run downloaded code. The commands need no credentials or secrets.
 
 ```bash
 git clone https://github.com/invisible-tech/state-validity.git
 cd state-validity/package
 echo '#include <bits/stdc++.h>' | g++ -x c++ -std=c++17 -fsyntax-only - 2>/dev/null || export CPLUS_INCLUDE_PATH="$PWD/compat"
 
-shasum -a 256 -c MANIFEST.sha256          # every file is unchanged
+shasum -a 256 -c MANIFEST.sha256          # file integrity only: every file is unchanged, nothing is run
 python3 -B check.py --list                # the program folders
 python3 -B check.py gb5QFNc               # replay the Twin Echo example above: witness, output 1,001, edit, comparison value 1,002
-python3 -B check.py all --fast            # every program, files and outputs only (about a minute)
-python3 -B check.py all                   # every program, with recomputation (about 13 minutes)
+python3 -B check.py all --fast            # every program, files and outputs only, no edits or recomputation (about a minute on a laptop; a slower machine can take several)
+python3 -B check.py all                   # every program, with recomputation (about 13 minutes; run it in the background)
 python3 -B tasks/check_samples.py         # each task's oracle and programs on the statements' sample cases
 python3 -B cases/replay.py                # one confirmed program for each of the four archive tasks, then the Genetic Research program on inputs of 10 to 13 branches (exact up to 12, first wrong at 13) (about 35 seconds)
 ```
@@ -72,7 +76,7 @@ The longer audit replays, and what each command re-runs, are listed in [`package
 
 ```text
 package/    the evidence: one folder per program, the task statements, the audit scripts and records, and check.py to replay them (guide: package/README.md)
-games/      three playable browser puzzles that illustrate the kind of shortcut the paper examines
+games/      four playable browser puzzles that illustrate the kind of failure the paper examines
 template/   build your own task: a fill-in specification skeleton and three synthetic worked examples
 ```
 
@@ -84,7 +88,7 @@ The paper's conclusions are program-level: fifteen programs on seven tasks shown
 
 ## Try the puzzles
 
-[`games/`](games/README.md) holds three small browser games, based on three of the paper's tasks (Twin Echo Relay, Twin Archive Audit and Genetic Research). Each is a single offline web page: open `games/twin-echo-relay/index.html`, `games/twin-archive-audit/index.html` or `games/genetic-research/index.html` in a browser. You play a small instance of the planning puzzle, check your score against the exact best answer, and step through a hand-sized version of the shortcut the paper found in some programs. They are illustrations built on instances of our own: they are not the paper's inputs, do not reproduce its results, and support no claim beyond the paper's.
+[`games/`](games/README.md) holds four small browser games, based on four of the paper's tasks (Twin Echo Relay, Genetic Research, Twin Archive Audit and Ember and Fuse). Each is a single offline web page: open `games/index.html` in a browser to reach all four, or open one directly, for example `games/twin-echo-relay/index.html`. Each starts with a hand-sized experiment that shows a failure of the kind the paper found in some programs, then lets you play a small instance of the planning puzzle and check your score against the exact best answer. They are illustrations built on instances of our own: they are not the paper's inputs, do not reproduce its results, and support no claim beyond the paper's.
 
 ## Build your own task
 

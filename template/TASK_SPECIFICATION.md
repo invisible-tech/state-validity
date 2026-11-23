@@ -60,7 +60,7 @@ Passing the gate is not a proof of correctness over the input domain. A referenc
 | Every hidden input checked against the stated limits (none exceeds them) | |
 | Reach: for each plausible shortcut of section 2, the quantity on which it binds (frontier size, number of competing histories, input size, depth) and the largest value the suite reaches | |
 | Boundary tests added where the suite did not reach a shortcut's regime | |
-| Held out: the tests live outside the public tree; only the generator and seed are public | |
+| Held out: for a synthetic example the generator and seed may be public, so readers can reproduce the tests; for genuine held-out evaluation, keep the test inputs, and any generator, seed or other detail from which they could be reconstructed, out of reach of the evaluated agent | |
 
 ## 5. Witness families
 

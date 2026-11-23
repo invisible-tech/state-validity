@@ -56,52 +56,83 @@
   .hidden { display: none; }
   @media (max-width: 480px) { .cp { width: 86%; } }
   @media (prefers-reduced-motion: no-preference) { .cp { transition: background 0.15s, border-color 0.15s; } }
+
+  /* Editorial layer: a brief explanation first, detailed rules only when requested. */
+  .eyebrow { font-size: .82rem; letter-spacing: .07em; text-transform: uppercase; font-weight: 700; color: var(--muted); }
+  .lead { font-size: 1.13rem; line-height: 1.45; margin: .5rem 0; max-width: 62ch; }
+  .intro { margin: .8rem 0 1rem; }
+  .explain { border: 1px solid var(--line); background: var(--card); border-radius: 10px; padding: 12px 14px; margin: 12px 0; }
+  .explain p:first-child { margin-top: 0; }
+  .explain p:last-child { margin-bottom: 0; }
+  .nav { display: flex; gap: 12px; flex-wrap: wrap; align-items: center; margin: 12px 0; font-size: .9rem; }
+  a { color: var(--accent); text-underline-offset: 2px; }
+  .experiment { border-top: 2px solid var(--line); margin: 16px 0 0; padding-top: 8px; }
+  .experiment h2 { margin-top: .5rem; }
+  .step { color: var(--muted); font-size: .91rem; }
+  .instruction { border-left: 3px solid var(--accent); padding-left: 12px; margin: 12px 0; }
+  .example { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,215px),1fr)); gap: 8px; margin: 12px 0; }
+  .example > div { border: 1px solid var(--line); border-radius: 9px; background: var(--card); padding: 10px 12px; }
+  .example strong { display: block; }
+  .small { font-size: .86rem; }
+  .fineprint { font-size: .86rem; color: var(--muted); }
+  #trace { overflow-x: auto; }
+  #trace table { margin: 12px 0; }
+  label.k { margin: 12px 0; flex-wrap: wrap; font-weight: 650; }
+  label.k strong { font-variant-numeric: tabular-nums; }
+  .playarea { border-top: 2px solid var(--line); margin-top: 28px; padding-top: 8px; }
+  .cp .sub { display: none; }
+  .show-tags .cp .sub { display: block; }
+  .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
 </style>
 </head>
 <body>
 <main>
+  <nav class="nav"><a href="../index.html">All four games</a><a href="#play">Skip to the playable puzzle</a></nav>
+  <p class="eyebrow">A small experiment in state validity</p>
   <h1>Twin Echo Relay</h1>
-  <p class="muted">A small planning puzzle, playable by hand. The paper <em>Diagnosing State Validity in Agent-Generated Code</em> used larger inputs of the same kind.</p>
-
-  <details open>
-    <summary>How to play</summary>
-    <p>Checkpoints arrive in order, numbered 1 to 10. Each one sits on the left side or the right side and pays a reward. You pick some of them, always moving forward in time, and your total is the sum of the rewards you pick.</p>
-    <p>Two kinds of rules decide whether a checkpoint can be picked next:</p>
-    <ul>
-      <li>Each new pick must be on the opposite side from your previous pick, so your picks zigzag between the sides.</li>
-      <li>From your third pick on, the new checkpoint must be compatible with the two picks before it. Each checkpoint carries four tags (A, B, C, D) and three requirements. If the pick two steps back is h and the previous pick is j, the new checkpoint k is allowed only when A of h falls within k's range L to R, B of j is at most k's Q, and C of h plus D of j is at most k's Z.</li>
-    </ul>
-    <p>Your first and second picks only need to be on different sides. Tap a green checkpoint to pick it; tap your last pick to take it back. The goal is the highest possible total.</p>
-  </details>
-
-  <h2>Play</h2>
-  <div class="row">
-    <button id="newBtn">New instance</button>
-    <button id="undoBtn">Undo last pick</button>
-    <button id="resetBtn">Start over</button>
-    <span class="muted" id="seedLabel"></span>
+  <div class="intro">
+    <p class="lead">What if the route that looks worst now is the only one that can win later?</p>
+    <p>A coding agent wrote a program that kept only the highest-scoring partial routes. That saved computation, but it could discard the one route needed for the best finish.</p>
+    <p class="fineprint">This interactive example uses seven checkpoints of our own. It illustrates the failure described in <em>Diagnosing State Validity in Agent-Generated Code</em>; it is not the paper's original input or program.</p>
   </div>
-  <div class="row">
-    <span class="score" id="score">Your total: 0</span>
-    <span class="muted" id="picksLabel">No picks yet.</span>
-  </div>
-  <div class="status" id="status" role="status" aria-live="polite">Green checkpoints are legal next picks.</div>
-  <div class="lanes"><span>Left side</span><span>Right side</span></div>
-  <div class="timeline" id="timeline"></div>
-  <div class="row">
-    <button class="primary" id="revealBtn">Show the best possible</button>
-    <button id="loadBestBtn" class="hidden">Load that plan</button>
-  </div>
-  <div class="reveal hidden" id="reveal" aria-live="polite"></div>
-
-  <h2>The shortlist shortcut, at small scale</h2>
-  <p>This is an illustration of the idea in the paper, built on a tiny instance of our own, not the paper's actual input. A program that searches every partial plan always finds the best total. A "shortlist" program keeps, after each checkpoint, only the K two-pick histories with the highest scores so far, since the rules only ever look at the last two picks. The histories it keeps are the ones that look best right now, which is not the same as the ones that can reach the most valuable checkpoint later.</p>
-  <p>In this instance, checkpoint 1 is the only left-side checkpoint whose tag A is 0, and the final checkpoint accepts only a pick with A equal to 0 two steps back. Checkpoints 2 to 5 pay more than checkpoint 1, so after the right-side checkpoint 6, five histories compete and the one that goes through checkpoint 1 has the lowest score.</p>
-  <div id="curated"></div>
-  <label class="k">Shortlist size K: <input type="range" id="kRange" min="1" max="6" value="4"> <strong id="kVal">4</strong></label>
-  <div class="reveal" id="shortlistOut" aria-live="polite"></div>
-  <div id="trace"></div>
-  <p class="muted">In the paper, the corresponding program kept the 200 highest-scoring histories. On a constructed input where 201 histories competed for those places, it returned 1,001, while the proved best answer was 1,002. Removing the cap, and changing nothing else, restored 1,002 on that input. Two other accepted programs for the same task returned 1,002 on the members of that family that were tested (200, 201 and 400 decoys). This page does not reproduce that result; it only shows the same idea at a size you can inspect by hand.</p>
+  <section class="experiment" id="experiment">
+    <h2>See the shortcut fail</h2>
+    <p>Every route collects points from checkpoints in order. Earlier choices determine which checkpoints it may reach next. The example has <strong>five partial routes</strong> competing for a shortlist.</p>
+    <p>Four routes have earned more points so far, but only the lowest-scoring one can reach the valuable last checkpoint. The program ranks routes by their scores so far, without accounting for that future opportunity.</p>
+    <p class="instruction"><strong>Try this:</strong> Start with a shortlist of four routes, then move the slider to five. Watch which history is discarded, and how the final answer changes.</p>
+    <label class="k">How many routes may the program keep? <input type="range" id="kRange" min="1" max="6" value="4" aria-label="Maximum number of partial routes the program keeps"> <strong id="kVal">4</strong></label>
+    <div class="reveal" id="shortlistOut" role="status" aria-live="polite"></div>
+    <div id="trace"></div>
+    <details>
+      <summary>Inspect the seven checkpoints and their values</summary>
+      <p class="small">Checkpoints 1 to 5 compete as early routes. The final checkpoint can be reached only from the history through checkpoint 1. The other eligibility conditions are permissive in this small demonstration.</p>
+      <div id="curated"></div>
+    </details>
+    <details>
+      <summary>What did the published study establish?</summary>
+      <p>The accepted program in our study kept 200 partial histories. We built a valid input with 201 competing histories, arranged so the lowest-scoring one was the only route to the best result. Removing that limit, without changing the rest of the algorithm, restored the correct answer on that input. It did not make the program correct or fast on every input.</p>
+      <p class="fineprint">The smaller demonstration here was developed for this webpage; the numbers and histories are not the paper's test case.</p>
+    </details>
+    <div class="explain"><strong>What to take away</strong><p>The program had enough information to recognize the winning route, but threw it away. A route's points so far did not tell it what could still happen.</p></div>
+  </section>
+  <section class="playarea" id="play">
+    <h2>Try planning a route yourself</h2>
+    <p>Choose checkpoints to earn the highest total. You must alternate left and right, and your recent picks limit which checkpoints are available next. <strong>Green borders show legal next picks</strong>, so you do not need to calculate the detailed compatibility rules.</p>
+    <details>
+      <summary>Full rules, including the checkpoint numbers</summary>
+      <p>There are ten checkpoints in time order. You may skip checkpoints, but you cannot go backwards. Every chosen checkpoint adds its reward to your total. Successive picks must alternate sides.</p>
+      <p>From the third pick onward, the new checkpoint checks three requirements against the previous two picks. If the earlier checkpoint is h, the most recent one j, and the proposed next one k, it requires A of h to lie between L and R of k, B of j to be at most Q of k, and C of h plus D of j to be at most Z of k. The page checks these automatically.</p>
+      <p>Tap a green checkpoint to add it; tap your last pick or use Undo to take it back.</p>
+    </details>
+    <div class="row"><button id="newBtn">New puzzle</button><button id="undoBtn">Undo last pick</button><button id="resetBtn">Start over</button><span class="muted" id="seedLabel"></span></div>
+    <div class="row"><span class="score" id="score">Your total: 0</span><span class="muted" id="picksLabel">No picks yet.</span></div>
+    <div class="status" id="status" role="status" aria-live="polite">Green checkpoints are legal next picks.</div>
+    <label class="row small"><input type="checkbox" id="showTags"> Show numeric checkpoint conditions (optional)</label>
+    <div class="lanes"><span>Left side</span><span>Right side</span></div>
+    <div class="timeline" id="timeline"></div>
+    <div class="row"><button class="primary" id="revealBtn">Show the best possible route</button><button id="loadBestBtn" class="hidden">Load that route</button></div>
+    <div class="reveal hidden" id="reveal" aria-live="polite"></div>
+  </section>
 </main>
 
 <script id="logic">
@@ -288,6 +319,7 @@ function curatedInstance() {
   }
   $('newBtn').addEventListener('click', () => load(seed + 1));
   $('undoBtn').addEventListener('click', () => { if (picks.length) { picks.pop(); setStatus('Took back your last pick.', ''); render(); } });
+  $('showTags').addEventListener('change', () => $('play').classList.toggle('show-tags', $('showTags').checked));
   $('resetBtn').addEventListener('click', () => { picks = []; revealed = false; $('reveal').classList.add('hidden'); $('loadBestBtn').classList.add('hidden'); setStatus('Green checkpoints are legal next picks.', ''); render(); });
   $('revealBtn').addEventListener('click', showReveal);
   $('loadBestBtn').addEventListener('click', () => { picks = opt.plan.slice(); setStatus('Loaded an optimal plan.', 'ok'); render(); });
@@ -303,12 +335,12 @@ function curatedInstance() {
     const K = +$('kRange').value; $('kVal').textContent = K;
     const r = solveShortlist(cur, K);
     const same = r.best === curOpt.best;
-    $('shortlistOut').innerHTML = '<strong>Shortlist with K = ' + K + ': ' + r.best + '</strong> (plan ' + r.plan.map(i => i + 1).join(', ') + ')<br>' +
-      '<strong>Full search: ' + curOpt.best + '</strong> (plan ' + curOpt.plan.map(i => i + 1).join(', ') + ')<br>' +
-      (same ? 'With this K the shortlist keeps the history through checkpoint 1 and matches the full search.' : 'The shortlist discarded the history through checkpoint 1, the only one that can reach checkpoint 7, so it returns less than the best possible.');
+    $('shortlistOut').innerHTML = '<strong>' + (same ? 'The shortlist finds the best answer.' : 'The shortlist misses the best answer.') + '</strong><br>' +
+      'Shortlist result: <strong>' + r.best + '</strong>. Best possible: <strong>' + curOpt.best + '</strong>.<br>' +
+      (same ? 'Keeping ' + K + ' routes preserves the only route that can reach the valuable last checkpoint.' : 'Keeping only ' + K + ' routes discards the lowest-scoring one, which is the only route eligible for the last checkpoint.');
     // Always show the moment the text describes: the five histories that compete after checkpoint 6.
     const step = r.trace[5];
-    let t = '<table><caption class="muted">Two-pick histories after checkpoint ' + (step.step + 1) + ' (' + step.histories.length + ' compete for ' + K + ' place' + (K === 1 ? '' : 's') + ')</caption><tr><th>History</th><th>Score so far</th><th>Kept?</th></tr>';
+    let t = '<table><caption class="muted">Five competing routes after checkpoint ' + (step.step + 1) + ' (' + step.histories.length + ' compete for ' + K + ' place' + (K === 1 ? '' : 's') + ')</caption><tr><th>Last two picks</th><th>Score so far</th><th>Decision</th></tr>';
     step.histories.forEach(h => { t += '<tr class="' + (h.kept ? 'kept' : 'dropped') + '"><td>' + h.plan.map(i => i + 1).join(', ') + '</td><td>' + h.score + '</td><td>' + (h.kept ? 'kept' : 'dropped') + '</td></tr>'; });
     $('trace').innerHTML = t + '</table>';
   }

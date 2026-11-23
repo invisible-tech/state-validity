@@ -55,46 +55,80 @@
   .hidden { display: none; }
   .log { font-size: 0.9rem; }
   @media (prefers-reduced-motion: no-preference) { .slot { transition: background 0.15s, border-color 0.15s; } }
+
+  /* Editorial layer: a brief explanation first, detailed rules only when requested. */
+  .eyebrow { font-size: .82rem; letter-spacing: .07em; text-transform: uppercase; font-weight: 700; color: var(--muted); }
+  .lead { font-size: 1.13rem; line-height: 1.45; margin: .5rem 0; max-width: 62ch; }
+  .intro { margin: .8rem 0 1rem; }
+  .explain { border: 1px solid var(--line); background: var(--card); border-radius: 10px; padding: 12px 14px; margin: 12px 0; }
+  .explain p:first-child { margin-top: 0; }
+  .explain p:last-child { margin-bottom: 0; }
+  .nav { display: flex; gap: 12px; flex-wrap: wrap; align-items: center; margin: 12px 0; font-size: .9rem; }
+  a { color: var(--accent); text-underline-offset: 2px; }
+  .experiment { border-top: 2px solid var(--line); margin: 16px 0 0; padding-top: 8px; }
+  .experiment h2 { margin-top: .5rem; }
+  .step { color: var(--muted); font-size: .91rem; }
+  .instruction { border-left: 3px solid var(--accent); padding-left: 12px; margin: 12px 0; }
+  .example { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,215px),1fr)); gap: 8px; margin: 12px 0; }
+  .example > div { border: 1px solid var(--line); border-radius: 9px; background: var(--card); padding: 10px 12px; }
+  .example strong { display: block; }
+  .example p strong { display: inline; }
+  .small { font-size: .86rem; }
+  .fineprint { font-size: .86rem; color: var(--muted); }
+  #trace { overflow-x: auto; }
+  #trace table { margin: 12px 0; }
+  label.k { margin: 12px 0; flex-wrap: wrap; font-weight: 650; }
+  label.k strong { font-variant-numeric: tabular-nums; }
+  .playarea { border-top: 2px solid var(--line); margin-top: 28px; padding-top: 8px; }
+  .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
 </style>
 </head>
 <body>
 <main>
+  <nav class="nav"><a href="../index.html">All four games</a><a href="#play">Skip to the playable puzzle</a></nav>
+  <p class="eyebrow">A small experiment in state validity</p>
   <h1>Twin Archive Audit</h1>
-  <p class="muted">A small two-row puzzle where lower is better. The paper <em>Diagnosing State Validity in Agent-Generated Code</em> used the same game on a six-slot input.</p>
-
-  <details open>
-    <summary>How to play</summary>
-    <p>Two shelves (rows) each hold five numbered blocks in slots 1 to 5. The number on a block is the penalty you pay if an inspector finds it. An inspector visits slot 1 in both rows, then slot 2, and so on; each round you pay the two numbers in the inspected slot. Your total penalty is the sum over all five rounds, and the goal is the lowest possible total.</p>
-    <p>Before each inspection you may make at most one move: pick a row and two neighboring slots, swap their blocks, then wipe one of the two blocks you just moved. A wiped block's penalty becomes the maximum, 9, and it stays that way. You may also make no move. Moves may touch slots that were already inspected, and may involve blocks that were already wiped.</p>
-    <p>Press a <em>swap</em> button between two slots, choose which of the two moved blocks to wipe, and the round plays out. Press <em>No move</em> to skip. The highlighted slot is the one about to be inspected.</p>
-  </details>
-
-  <h2>Play</h2>
-  <div class="row">
-    <button id="newBtn">New instance</button>
-    <button id="undoBtn">Undo last round</button>
-    <button id="resetBtn">Start over</button>
-    <span class="muted" id="seedLabel"></span>
+  <div class="intro">
+    <p class="lead">What happens when two different situations look identical in a program's records?</p>
+    <p>A coding agent wrote a program that did not keep track of blocks placed farther ahead. Two partial plans could look identical to that program even though one allowed a better finish.</p>
+    <p class="fineprint">The example below is an original five-slot illustration of the same missing distinction, not a replay of the paper's input or generated program.</p>
   </div>
-  <div class="row">
-    <span class="score" id="score">Total penalty so far: 0</span>
-    <span class="muted" id="roundLabel"></span>
-  </div>
-  <div class="status" id="status" role="status" aria-live="polite"></div>
-  <div class="board" id="board"></div>
-  <div class="row" id="choice" aria-live="polite"></div>
-  <ol class="log" id="log"></ol>
-  <div class="row">
-    <button class="primary" id="revealBtn">Show the best possible</button>
-  </div>
-  <div class="reveal hidden" id="reveal" aria-live="polite"></div>
-
-  <h2>What this shows about the paper</h2>
-  <p>In this game the best plan sometimes moves a block well ahead of the slot about to be inspected and leaves it parked there for later. A program that records only what sits in the next slot cannot tell a plan that parked a block further ahead from a plan that did nothing, even though the two plans have different best finishes.</p>
-  <p>Below, a curated instance of our own compares a full search with a <em>near-sighted</em> program we wrote for this page, which only considers moves that touch the slot about to be inspected. This is an illustration at small scale, not the paper's input and not the paper's program.</p>
-  <p>Restricting the moves this way has the same effect on this instance as a program that cannot tell the parked plan from the idle one: the best plan, whose first move parks a block far ahead of the inspector, is never scored, and the near-sighted program returns a higher total than the full search. The paper's program has the second kind of defect, a collision in its working state: it considered such moves but then kept the plan that had parked a block and the plan that had done nothing under one state. The near-sighted program stands in for that defect; it is not a copy of it.</p>
-  <div class="reveal" id="illus"></div>
-  <p class="muted">In the paper, one program for this task recorded nothing about slots beyond the one directly ahead. On a six-slot input the paper constructed, the best plan's first move acted far ahead of the inspector, on slots 5 and 6, and left a block parked there. After that round, the program could not distinguish the plan that had parked the block from the plan that had done nothing. It returned 17 on this task where lower is better; the best possible, found by trying every possibility, was 16. This page does not reproduce that result; it shows the same kind of situation at a size you can check by hand.</p>
+  <section class="experiment" id="experiment">
+    <h2>Two plans that look the same, but aren't</h2>
+    <p>Imagine an inspector checking five slots, one per round. You may rearrange blocks before each inspection to keep your total penalty low. In round one, the inspector is about to check slot 1.</p>
+    <div class="example">
+      <div><strong>Plan A: do nothing</strong><p>The blocks stay in place. Slot 2, which the inspector checks next, contains <strong>3 and 5</strong>.</p></div>
+      <div><strong>Plan B: prepare for later</strong><p>Swap blocks in slots 4 and 5 of the second row, then wipe the block now in slot 5. Slot 2 still contains <strong>3 and 5</strong>.</p></div>
+    </div>
+    <p>Both plans pay the same penalty in round one. A program that records only the next slot sees the same numbers, <strong>3 and 5</strong>, for both plans. But the blocks farther ahead are different, and those differences change the best possible finish.</p>
+    <div class="reveal" id="illus" aria-live="polite"></div>
+    <p class="instruction"><strong>What to notice:</strong> A larger list would not solve this problem. If the program records only the next slot, it cannot distinguish these two histories no matter how many entries it keeps.</p>
+    <details>
+      <summary>What did the published study establish?</summary>
+      <p>In the original six-slot case, the accepted program represented a history that parked a block in slots 5 and 6 and a history that made no move as the same state. Those histories had different possible finishes. The program returned a worse penalty than the independently verified optimum. No repairing edit was tested for this case.</p>
+      <p class="fineprint">This webpage uses an independently constructed five-slot example. It shows why retaining only the next slot is insufficient, but it does not reproduce the paper's generated program or its specific failed run.</p>
+    </details>
+    <div class="explain"><strong>What to take away</strong><p>The problem is not that the program kept too few plans. It is that its description of a plan left out information needed for future moves.</p></div>
+  </section>
+  <section class="playarea" id="play">
+    <h2>Try the inspection puzzle yourself</h2>
+    <p>The inspector checks slot 1 in both rows, then slot 2, and so on. The numbers in a slot are penalties, and <strong>lower is better</strong>. Before each inspection you can make one move, or skip.</p>
+    <p class="fineprint"><strong>Important:</strong> "Wiping" a block does not remove its penalty. It sets that block's number to 9, the highest penalty. Moving a block can still help by changing what the inspector encounters in other slots.</p>
+    <details>
+      <summary>Full rules, including how swapping and wiping work</summary>
+      <p>Two rows each contain five numbered blocks. In each of five rounds, the inspector checks the same numbered slot in both rows; those two numbers are added to your total penalty.</p>
+      <p>Before each round, you may choose two neighboring slots in either row, swap their blocks, and wipe one of the two moved blocks. Wiping permanently changes that block's number to 9. You can also make no move. You may move blocks in slots already checked or not yet checked, and you may move already-wiped blocks.</p>
+      <p>Press a <em>swap</em> button between two slots. After swapping, choose which of the two moved blocks to wipe. The round then completes. You can use Undo to retry.</p>
+    </details>
+    <div class="row"><button id="newBtn">New puzzle</button><button id="undoBtn">Undo last round</button><button id="resetBtn">Start over</button><span class="muted" id="seedLabel"></span></div>
+    <div class="row"><span class="score" id="score">Total penalty so far: 0</span><span class="muted" id="roundLabel"></span></div>
+    <div class="status" id="status" role="status" aria-live="polite"></div>
+    <div class="board" id="board"></div>
+    <div class="row" id="choice" aria-live="polite"></div>
+    <ol class="log" id="log"></ol>
+    <div class="row"><button class="primary" id="revealBtn">Show the lowest possible penalty</button></div>
+    <div class="reveal hidden" id="reveal" aria-live="polite"></div>
+  </section>
 </main>
 
 <script id="logic">
@@ -290,10 +324,16 @@ function curatedInstance() { return { rows: [[0, 3, 4, 9, 1], [5, 5, 4, 5, 0]], 
   // Illustration.
   const cur = curatedInstance();
   const full = solveExact(cur.rows, cur.D), near = solveNearSighted(cur.rows, cur.D);
-  $('illus').innerHTML = '<strong>Curated instance:</strong> row 1 holds ' + cur.rows[0].join(', ') + '; row 2 holds ' + cur.rows[1].join(', ') + '.<br>' +
-    '<strong>Full search: ' + full.cost + '.</strong> Its first move is ' + describeMove(full.plan[0]) + ', far ahead of slot 1, and the block it moves is used only in a later round.<br>' +
-    '<strong>Near-sighted program: ' + near.cost + '.</strong> It never considers that first move, so the best plan it can see costs more.' +
-    ' <button id="loadCur">Play this instance</button>';
+  // In this original five-slot example, both histories have the same immediate cost (5)
+  // and same next-slot values (3,5), but different optimal continuations:
+  // idle: remaining penalty 14, total 19; park: remaining penalty 10, total 15.
+  // These values were independently checked by exhaustive search from round 2.
+  $('illus').innerHTML = '<strong>What the program would record:</strong> slot 2 contains 3 and 5 in both cases.<br>' +
+    '<strong>What it misses:</strong> a block is parked in a later slot in Plan B, changing the best possible continuation.<br>' +
+    '<div class="example"><div><strong>Plan A: no move</strong>Lowest penalty if the first move is skipped: <strong>19</strong></div>' +
+    '<div><strong>Plan B: prepare ahead</strong>Lowest penalty if we prepare ahead: <strong>15</strong></div></div>' +
+    '<p class="small">Both plans are legal. Lower is better. A record of only the next slot would merge the two even though they have different futures.</p>' +
+    '<button id="loadCur">Play these starting blocks</button>';
   $('loadCur').addEventListener('click', () => { start = cur.rows; opt = full; $('seedLabel').textContent = 'Curated instance'; reset(); window.scrollTo({ top: $('score').offsetTop - 80 }); });
   load(seed);
 })();

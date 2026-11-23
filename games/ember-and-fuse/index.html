@@ -1,0 +1,308 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ember and Fuse | What happens when a program breaks the rules?</title>
+<style>
+  :root {
+    --bg:#f7f7f4; --card:#ffffff; --ink:#1d1d1b; --muted:#5a5a55; --line:#d8d8d2;
+    --accent:#1f5fa8; --accent-ink:#ffffff; --ok:#1d7a3d; --ok-bg:#e3f3e8;
+    --bad:#a8321f; --bad-bg:#f9e5e1; --pick:#ffe9a8; --pick-line:#b58900; --dim:#efefeb;
+  }
+  @media(prefers-color-scheme:dark) {
+    :root:not([data-theme="light"]) {
+      --bg:#161614; --card:#22221f; --ink:#ecece6; --muted:#b3b3aa; --line:#3b3b36;
+      --accent:#7fb2ee; --accent-ink:#0f1a28; --ok:#7ed29a; --ok-bg:#1d3324;
+      --bad:#f09a88; --bad-bg:#3d1f19; --pick:#4a3d12; --pick-line:#e3b63a; --dim:#1b1b19;
+    }
+  }
+  * {box-sizing:border-box}
+  body {margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+  main {max-width:760px;margin:0 auto;padding:16px 16px 60px}
+  h1 {font-size:1.6rem;line-height:1.25;margin:.4rem 0}
+  h2 {font-size:1.2rem;margin:1.6rem 0 .45rem}
+  p {margin:.5rem 0}
+  .muted,.fineprint {color:var(--muted)}
+  .fineprint,.small {font-size:.88rem}
+  a {color:var(--accent);text-underline-offset:2px}
+  .nav {display:flex;flex-wrap:wrap;gap:12px;margin:12px 0;font-size:.9rem}
+  .eyebrow {font-size:.82rem;letter-spacing:.07em;text-transform:uppercase;font-weight:700;color:var(--muted)}
+  .lead {font-size:1.13rem;line-height:1.45;max-width:62ch;margin:.5rem 0}
+  .intro {margin:.8rem 0 1rem}
+  .experiment {border-top:2px solid var(--line);margin:16px 0 0;padding-top:8px}
+  .experiment h2 {margin-top:.5rem}
+  .playarea {border-top:2px solid var(--line);margin:28px 0 0;padding-top:8px}
+  button {font:inherit;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:8px 12px;min-height:44px;cursor:pointer}
+  button:hover {border-color:var(--accent)}
+  button:focus-visible,input:focus-visible,summary:focus-visible {outline:3px solid var(--accent);outline-offset:2px}
+  button.primary {background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+  button:disabled {background:var(--dim);color:var(--muted);cursor:default}
+  .row {display:flex;align-items:center;flex-wrap:wrap;gap:9px;margin:12px 0}
+  .instruction {border-left:3px solid var(--accent);padding-left:12px;margin:12px 0}
+  .explain {background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin:12px 0}
+  .explain p:first-child {margin-top:0}.explain p:last-child {margin-bottom:0}
+  .result {border-radius:10px;border:1px solid var(--line);background:var(--card);padding:14px;margin:12px 0}
+  .result.bad {border-color:var(--bad);background:var(--bad-bg)}
+  .result.good {border-color:var(--ok);background:var(--ok-bg)}
+  .result h3 {font-size:1rem;margin:0 0 6px}
+  .result p {margin:.25rem 0}
+  .result strong.score {font-size:1.35rem;font-variant-numeric:tabular-nums}
+  .result .compare {font-size:.91rem}
+  .tag {display:inline-block;border:1px solid var(--line);background:var(--card);border-radius:6px;padding:2px 7px;margin:3px 4px 3px 0;font-weight:700;font-variant-numeric:tabular-nums}
+  .tag.added {border-color:var(--bad);background:var(--bad-bg)}
+  .tag.kept {border-color:var(--ok);background:var(--ok-bg)}
+  .legend {font-size:.9rem;color:var(--muted);margin:5px 0 10px}
+  .stepgrid {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:10px;margin:12px 0}
+  .stepgrid > div {border:1px solid var(--line);border-radius:9px;background:var(--card);padding:10px 12px}
+  .stepgrid strong {display:block}
+  .modules {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:14px 0}
+  .module {display:block;width:100%;text-align:left;min-width:0;padding:10px;line-height:1.35;border:2px solid var(--line)}
+  .module strong {font-size:1.04rem;display:block;margin-bottom:4px}
+  .module small {font-size:.8rem;color:var(--muted)}
+  .module.picked {background:var(--pick);border-color:var(--pick-line)}
+  .module.picked small {color:var(--ink)}
+  .module .mark {font-size:.75rem;float:right;color:var(--muted)}
+  .module.picked .mark {color:var(--ink)}
+  .status {min-height:1.6em;border-radius:8px;background:var(--dim);padding:8px 10px;margin:8px 0}
+  .status.ok {background:var(--ok-bg);color:var(--ok)}
+  .status.bad {background:var(--bad-bg);color:var(--bad)}
+  details {background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px 14px;margin:10px 0}
+  summary {cursor:pointer;font-weight:600}
+  ul,ol {margin:.35rem 0;padding-left:1.4rem}
+  .reveal {background:var(--card);border-left:4px solid var(--accent);border-radius:0 8px 8px 0;padding:8px 12px;margin:10px 0}
+  .hidden {display:none}
+  table {border-collapse:collapse;width:100%;font-size:.88rem;margin:10px 0;background:var(--card)}
+  th,td {border:1px solid var(--line);text-align:left;padding:6px 7px}
+  th {background:var(--dim)}
+  @media(max-width:430px) {
+    .modules {grid-template-columns:repeat(2,minmax(0,1fr))}
+    .module {padding:8px}
+    .row button {flex:1 1 auto}
+  }
+</style>
+</head>
+<body>
+<main>
+  <nav class="nav"><a href="../index.html">All four games</a><a href="#play">Skip to the playable puzzle</a></nav>
+  <p class="eyebrow">A small experiment in state validity</p>
+  <h1>Ember and Fuse</h1>
+  <div class="intro">
+    <p class="lead">What if a program finds a score by breaking the rules of the problem?</p>
+    <p>A coding agent wrote a program that was supposed to choose <strong>exactly ten modules</strong>. During a later update, its chosen set silently grew to fifteen. It produced a score higher than the best possible legal score.</p>
+    <p class="fineprint">Below is a smaller demonstration of that kind of invalid update. It uses the original task's simulation rules, but not the paper's original input or generated code.</p>
+  </div>
+  <section class="experiment" id="experiment">
+    <h2>See an impossible score appear</h2>
+    <p>First, choose <strong>exactly three of six modules</strong> to ignite before the simulation starts. The simulation then follows the task's rules and produces a score. There are only twenty legal three-module choices, so we can check all of them to find the best.</p>
+    <p>Suppose the program has found the best legal choice, modules D, E and F. It now tries to update that choice. A correct update must still leave exactly three modules selected. A faulty update accidentally <em>adds</em> modules A and B instead of replacing any.</p>
+    <div class="stepgrid" aria-label="How the update changes the selected modules">
+      <div><strong>Before the update</strong><span class="tag kept">D</span><span class="tag kept">E</span><span class="tag kept">F</span><p class="small">3 selected, as required</p></div>
+      <div><strong>After a faulty update</strong><span class="tag kept">D</span><span class="tag kept">E</span><span class="tag kept">F</span><span class="tag added">+ A</span><span class="tag added">+ B</span><p class="small">5 selected, breaking the rule</p></div>
+    </div>
+    <p class="instruction"><strong>Try this:</strong> Run the faulty update. Then turn on the rule check to see what changes when the extra modules are rejected.</p>
+    <div class="row">
+      <button class="primary" id="bugBtn" type="button">Run the faulty update</button>
+      <button id="guardBtn" type="button">Apply the rule check</button>
+    </div>
+    <div id="demoResult" class="result" role="status" aria-live="polite"></div>
+    <div class="explain"><strong>What to take away</strong><p>The program did not find a cleverer legal solution. It had changed the set it was keeping in a way the task did not allow. A check on the update prevents that invalid state from being used.</p></div>
+    <details>
+      <summary>What did the published study establish?</summary>
+      <p>The original task required exactly <strong>ten</strong> pre-ignited modules. One accepted program used a local search that could increase its selected set to <strong>fifteen</strong> because of a stale index. On an independently checked input, the program returned <strong>44,079</strong>, above the proven legal maximum of <strong>39,375</strong>. Adding a guard to that update restored the maximum on the failing input.</p>
+      <p>The paper identifies an invalid state transition. The numerical discrepancy alone does not determine whether the program evaluated an invalid selection or calculated its value incorrectly. The six-module experiment is our own illustration of the same rule violation, not a replay of the original program.</p>
+    </details>
+  </section>
+  <section class="playarea" id="play">
+    <h2>Try choosing modules yourself</h2>
+    <p>Pick exactly three modules to pre-ignite, then see the result of the full simulation. Your aim is to get the highest score, but <strong>selecting four or five is not allowed</strong>, however tempting their scores might look.</p>
+    <p class="fineprint">Each module has <strong>heat</strong>, <strong>drift</strong> and a <strong>glow sign</strong>. These numbers control which modules ignite during later cycles. You can play without calculating those rules yourself.</p>
+    <div class="modules" id="moduleChoices" aria-label="Choose exactly three modules"></div>
+    <div id="pickStatus" class="status" role="status" aria-live="polite"></div>
+    <div class="row"><button id="resetBtn" type="button">Clear selection</button><button id="loadBtn" type="button">Load the winning selection</button></div>
+    <div class="row"><button id="runBtn" class="primary" type="button">Run the simulation</button><button id="bestBtn" type="button">Show the best legal score</button></div>
+    <div id="playResult" class="reveal hidden" aria-live="polite"></div>
+    <details>
+      <summary>Full task rules: what happens during the simulation?</summary>
+      <ol>
+        <li>Pre-ignite exactly three selected modules, processing them in increasing order of glow sign.</li>
+        <li>In each later cycle, sort modules by glow sign. Process them in that order. A module ignites when its heat modulo (drift + 1) equals the number already processed in that cycle. Ignition changes its heat and drift using the task's formulas.</li>
+        <li>After the cycle, adjacent modules with matching drifts merge. Repeat merges until no neighboring pair has the same drift.</li>
+        <li>Stop after a cycle with no new ignitions. Multiply the sum of remaining module heats by the number of modules remaining to calculate the final score.</li>
+      </ol>
+      <p class="small">The actual rules are more complicated than the three-module limit. They are retained here because the playable puzzle runs the original task's simulation, not a substitute scoring formula. The trace below summarizes what happened.</p>
+    </details>
+    <details>
+      <summary>See the cycle-by-cycle simulation trace</summary>
+      <p class="small">After running a selection, this lists pre-ignitions, later ignitions and merges. The exact updates use heat H, drift D and glow G as defined by the original task.</p>
+      <div id="trace" class="small">Run a selection first.</div>
+    </details>
+  </section>
+</main>
+<script id="logic">
+/* LOGIC-BEGIN */
+// Original task's simulation for small, bounded inputs. Modules contain {H, D, G}.
+// Pre-ignitions happen in G order; subsequent ignitions can recur on later cycles.
+// Integer arithmetic and XOR mirror the task's Python semantics for these bounded examples.
+function pythonMod(a, b) { return a - Math.floor(a / b) * b; }
+function simulateEmber(modules, selected, maxCycles = 100) {
+  const cells = modules.map((m, i) => ({ H: m.H, D: m.D, G: m.G, ids: [i] }));
+  if (new Set(selected).size !== selected.length || selected.some(i => !Number.isInteger(i) || i < 0 || i >= cells.length)) throw Error('Invalid selected indices');
+  let totalIgnited = 0;
+  const events = [];
+  function ignite(m, phase) {
+    m.H += m.D + totalIgnited;
+    m.D = m.D ^ m.H;
+    totalIgnited++;
+    events.push({ phase, type: 'ignite', ids: m.ids.slice(), H: m.H, D: m.D });
+  }
+  for (const i of selected.slice().sort((a, b) => cells[a].G - cells[b].G || a - b)) ignite(cells[i], 'Pre-ignition');
+  for (let cycle = 1; cycle <= maxCycles; cycle++) {
+    cells.sort((a, b) => a.G - b.G);
+    let ignitions = 0;
+    for (let processed = 0; processed < cells.length; processed++) {
+      const m = cells[processed];
+      if (m.D + 1 === 0) throw Error('Drift + 1 was zero in this input');
+      if (pythonMod(m.H, m.D + 1) === processed) {
+        ignite(m, 'Cycle ' + cycle);
+        ignitions++;
+      }
+    }
+    while (true) {
+      const j = cells.findIndex((m, i) => i + 1 < cells.length && m.D === cells[i + 1].D);
+      if (j < 0) break;
+      const a = cells[j], b = cells[j + 1];
+      const merged = { H: a.H + b.H, D: a.D + cycle, G: (a.G + b.G) % 7, ids: a.ids.concat(b.ids) };
+      events.push({ phase: 'Cycle ' + cycle, type: 'merge', ids: merged.ids.slice(), H: merged.H, D: merged.D });
+      cells.splice(j, 2, merged);
+    }
+    if (ignitions === 0) {
+      return { score: cells.reduce((s, m) => s + m.H, 0) * cells.length, remaining: cells.length, cycles: cycle, events };
+    }
+  }
+  throw Error('Simulation did not settle within the cycle limit');
+}
+function chooseIndices(n, k) {
+  const result = [];
+  function walk(i, picked) {
+    if (picked.length === k) { result.push(picked.slice()); return; }
+    if (i === n || n - i < k - picked.length) return;
+    picked.push(i); walk(i + 1, picked); picked.pop(); walk(i + 1, picked);
+  }
+  walk(0, []);
+  return result;
+}
+function solveEmberExact(modules, count) {
+  let best = -Infinity, picks = [], checked = 0;
+  for (const choice of chooseIndices(modules.length, count)) {
+    const score = simulateEmber(modules, choice).score;
+    checked++;
+    if (score > best) { best = score; picks = choice.slice(); }
+  }
+  return { best, picks, checked };
+}
+function emberFixture() {
+  // Six-module miniature designed for this webpage. Valid S=3 best 432 from D,E,F.
+  // An unchecked update adds A and B, producing a five-module set scoring 492.
+  return [{H:10,D:1,G:4},{H:6,D:0,G:5},{H:7,D:6,G:1},
+          {H:9,D:6,G:5},{H:13,D:4,G:1},{H:3,D:2,G:3}];
+}
+function demoEmber() {
+  const modules = emberFixture();
+  const legal = [3, 4, 5], added = [0, 1], invalid = legal.concat(added);
+  return { modules, legal, added, invalid, legalScore: simulateEmber(modules, legal).score,
+    invalidScore: simulateEmber(modules, invalid).score, optimum: solveEmberExact(modules, 3) };
+}
+/* LOGIC-END */
+</script>
+<script>
+(function () {
+  const $ = id => document.getElementById(id);
+  const letter = i => 'ABCDEF'[i];
+  const demo = demoEmber();
+  let stage = 'initial', chosen = new Set(), lastResult = null;
+  const names = list => list.map(letter).join(', ');
+  function renderDemo() {
+    const box = $('demoResult');
+    if (stage === 'initial') {
+      box.className = 'result';
+      box.innerHTML = '<h3>Starting with a legal selection</h3><p><strong>3 of 3 modules:</strong> D, E, F.</p><p>Its score is <strong class="score">' + demo.legalScore + '</strong>, the best among all ' + demo.optimum.checked + ' legal selections. What happens if an update adds two more modules?</p>';
+    } else if (stage === 'bad') {
+      box.className = 'result bad';
+      box.innerHTML = '<h3>The update broke the rule</h3><p><strong>5 selected instead of 3:</strong> D, E, F, <strong>A and B</strong>.</p><p>Reported score: <strong class="score">' + demo.invalidScore + '</strong></p><p class="compare">The highest legal score is ' + demo.optimum.best + '. This higher number is not a better solution; it came from a selection the task forbids.</p>';
+    } else {
+      box.className = 'result good';
+      box.innerHTML = '<h3>The rule check catches it</h3><p>The attempted five-module update is rejected. The selection stays at <strong>3 of 3</strong>: D, E, F.</p><p>Verified legal score: <strong class="score">' + demo.legalScore + '</strong></p><p class="compare">No invalid five-module selection is accepted as a solution.</p>';
+    }
+    $('bugBtn').setAttribute('aria-pressed', stage === 'bad' ? 'true' : 'false');
+    $('guardBtn').setAttribute('aria-pressed', stage === 'guard' ? 'true' : 'false');
+  }
+  $('bugBtn').addEventListener('click', () => { stage = 'bad'; renderDemo(); });
+  $('guardBtn').addEventListener('click', () => { stage = 'guard'; renderDemo(); });
+  function renderChoices() {
+    const host = $('moduleChoices');
+    host.innerHTML = '';
+    demo.modules.forEach((m, i) => {
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.className = 'module' + (chosen.has(i) ? ' picked' : '');
+      button.setAttribute('aria-pressed', chosen.has(i) ? 'true' : 'false');
+      button.innerHTML = '<span class="mark">' + (chosen.has(i) ? 'Selected' : 'Choose') + '</span><strong>Module ' + letter(i) + '</strong><small>Heat ' + m.H + ' · Drift ' + m.D + ' · Glow ' + m.G + '</small>';
+      button.addEventListener('click', () => {
+        if (chosen.has(i)) chosen.delete(i);
+        else if (chosen.size >= 3) {
+          $('pickStatus').className = 'status bad';
+          $('pickStatus').textContent = 'You can choose exactly three modules. Deselect one before adding another.';
+          return;
+        } else chosen.add(i);
+        lastResult = null;
+        $('playResult').classList.add('hidden');
+        $('trace').textContent = 'Run a selection first.';
+        renderChoices();
+      });
+      host.appendChild(button);
+    });
+    $('pickStatus').className = 'status' + (chosen.size === 3 ? ' ok' : '');
+    $('pickStatus').textContent = chosen.size === 3 ? '3 of 3 selected. You can run the simulation.' : chosen.size + ' of 3 selected. Choose ' + (3 - chosen.size) + ' more.';
+    $('runBtn').disabled = chosen.size !== 3;
+  }
+  function renderTrace(result, choice) {
+    const lines = ['<p><strong>Pre-ignited:</strong> ' + names(choice) + '. <strong>Settled after:</strong> ' + result.cycles + ' cycle' + (result.cycles === 1 ? '' : 's') + '. <strong>Modules remaining:</strong> ' + result.remaining + '.</p>'];
+    if (result.events.length === 0) lines.push('<p>No changes.</p>');
+    else {
+      lines.push('<ol>');
+      for (const event of result.events) {
+        const subject = event.ids.length === 1 ? 'module ' + names(event.ids) : 'modules ' + names(event.ids);
+        lines.push('<li><strong>' + event.phase + ':</strong> ' + (event.type === 'ignite' ? 'Ignited ' : 'Merged ') + subject + '. Resulting heat ' + event.H + ', drift ' + event.D + '.</li>');
+      }
+      lines.push('</ol>');
+    }
+    $('trace').innerHTML = lines.join('');
+  }
+  $('resetBtn').addEventListener('click', () => {
+    chosen = new Set(); lastResult = null;
+    $('playResult').classList.add('hidden'); $('trace').textContent = 'Run a selection first.'; renderChoices();
+  });
+  $('loadBtn').addEventListener('click', () => {
+    chosen = new Set(demo.optimum.picks); lastResult = null;
+    $('playResult').classList.add('hidden'); $('trace').textContent = 'Run a selection first.'; renderChoices();
+    $('pickStatus').textContent = 'Loaded the best legal selection: ' + names(demo.optimum.picks) + '. Press Run the simulation to see its score.';
+  });
+  $('runBtn').addEventListener('click', () => {
+    if (chosen.size !== 3) return;
+    const pick = [...chosen].sort((a, b) => a - b);
+    const result = simulateEmber(demo.modules, pick); lastResult = result;
+    $('playResult').classList.remove('hidden');
+    const win = result.score === demo.optimum.best;
+    $('playResult').innerHTML = '<strong>Your legal score: ' + result.score + '</strong><p>You selected ' + names(pick) + '. ' + (win ? 'This is the highest legal score for this puzzle.' : 'There is a legal selection with a higher score.') + '</p>';
+    renderTrace(result, pick);
+  });
+  $('bestBtn').addEventListener('click', () => {
+    $('playResult').classList.remove('hidden');
+    $('playResult').innerHTML = '<strong>Best legal score: ' + demo.optimum.best + '</strong><p>We checked all ' + demo.optimum.checked + ' ways to select exactly three of six modules. Modules ' + names(demo.optimum.picks) + ' achieve this score. The five-module score in the demonstration is invalid.</p>';
+  });
+  renderDemo(); renderChoices();
+})();
+</script>
+</body>
+</html>

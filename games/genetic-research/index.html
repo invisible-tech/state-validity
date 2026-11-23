@@ -54,49 +54,79 @@
   input[type=range] { width: 180px; }
   .hidden { display: none; }
   @media (prefers-reduced-motion: no-preference) { .node { transition: background 0.15s, border-color 0.15s; } }
+
+  /* Editorial layer: a brief explanation first, detailed rules only when requested. */
+  .eyebrow { font-size: .82rem; letter-spacing: .07em; text-transform: uppercase; font-weight: 700; color: var(--muted); }
+  .lead { font-size: 1.13rem; line-height: 1.45; margin: .5rem 0; max-width: 62ch; }
+  .intro { margin: .8rem 0 1rem; }
+  .explain { border: 1px solid var(--line); background: var(--card); border-radius: 10px; padding: 12px 14px; margin: 12px 0; }
+  .explain p:first-child { margin-top: 0; }
+  .explain p:last-child { margin-bottom: 0; }
+  .nav { display: flex; gap: 12px; flex-wrap: wrap; align-items: center; margin: 12px 0; font-size: .9rem; }
+  a { color: var(--accent); text-underline-offset: 2px; }
+  .experiment { border-top: 2px solid var(--line); margin: 16px 0 0; padding-top: 8px; }
+  .experiment h2 { margin-top: .5rem; }
+  .step { color: var(--muted); font-size: .91rem; }
+  .instruction { border-left: 3px solid var(--accent); padding-left: 12px; margin: 12px 0; }
+  .example { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,215px),1fr)); gap: 8px; margin: 12px 0; }
+  .example > div { border: 1px solid var(--line); border-radius: 9px; background: var(--card); padding: 10px 12px; }
+  .example strong { display: block; }
+  .small { font-size: .86rem; }
+  .fineprint { font-size: .86rem; color: var(--muted); }
+  #trace { overflow-x: auto; }
+  #trace table { margin: 12px 0; }
+  label.k { margin: 12px 0; flex-wrap: wrap; font-weight: 650; }
+  label.k strong { font-variant-numeric: tabular-nums; }
+  .playarea { border-top: 2px solid var(--line); margin-top: 28px; padding-top: 8px; }
+  .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
 </style>
 </head>
 <body>
 <main>
+  <nav class="nav"><a href="../index.html">All four games</a><a href="#play">Skip to the playable puzzle</a></nav>
+  <p class="eyebrow">A small experiment in state validity</p>
   <h1>Genetic Research</h1>
-  <p class="muted">A small tree puzzle about collecting value and variety (the paper's Genetic Research Trait Selection task). The paper <em>Diagnosing State Validity in Agent-Generated Code</em> used the same game on a larger tree.</p>
-
-  <details open>
-    <summary>How to play</summary>
-    <p>A family tree of research subjects is shown below, root at the top. Each subject has a value and may carry some traits, shown as letters. You choose which subjects to study.</p>
-    <ul>
-      <li>One rule: a parent and its direct child can never both be chosen.</li>
-      <li>Your score is the sum of the chosen values, plus a bonus for every distinct trait that appears on at least one chosen subject. The bonus per trait is shown above the tree.</li>
-    </ul>
-    <p>Tap a subject to choose it or to drop it. Subjects whose parent or child is already chosen are blocked. The goal is the highest possible score.</p>
-  </details>
-
-  <h2>Play</h2>
-  <div class="row">
-    <button id="newBtn">New instance</button>
-    <button id="resetBtn">Start over</button>
-    <span class="muted" id="seedLabel"></span>
+  <div class="intro">
+    <p class="lead">Can a selection that earns no bonuses at first become the best one later?</p>
+    <p>A coding agent wrote a program that ranked partial selections by their scores so far. It threw away a weak-looking selection that became the winner when a later choice changed which bonuses mattered.</p>
+    <p class="fineprint">This is a small illustration using an original tree, not a replay of the paper's input or generated program.</p>
   </div>
-  <div class="row">
-    <span class="score" id="score">Your score: 0</span>
-    <span class="muted" id="detail"></span>
-  </div>
-  <div class="status" id="status" role="status" aria-live="polite">Tap subjects to choose them.</div>
-  <p class="muted" id="bonusLabel"></p>
-  <ul class="tree" id="tree"></ul>
-  <div class="row">
-    <button class="primary" id="revealBtn">Show the best possible</button>
-    <button id="loadBestBtn" class="hidden">Load that selection</button>
-  </div>
-  <div class="reveal hidden" id="reveal" aria-live="polite"></div>
-
-  <h2>The shortlist shortcut, at small scale</h2>
-  <p>This is an illustration of the idea in the paper, built on a tiny tree of our own, not the paper's input. The tree has a root worth 1 with no traits. Each of its three branches has a child worth 2 with no trait, and under it a grandchild worth 1 that carries one trait found nowhere else. A final child of the root is worth 1,000 and carries all three traits. The bonus is 10 per trait.</p>
-  <p>A "shortlist" program we wrote for this page handles the branches one at a time, keeping a list of partial selections grouped by the set of traits collected so far. After each branch it keeps only the K partial selections with the highest current score, value plus bonus for traits collected so far. The selection that takes the value-2 child in every branch has collected no traits, so it ranks last, even though it becomes the best once the final subject supplies every trait at once.</p>
-  <label class="k">Shortlist size K: <input type="range" id="kRange" min="1" max="9" value="7"> <strong id="kVal">7</strong></label>
-  <div class="reveal" id="shortlistOut" aria-live="polite"></div>
-  <div id="trace"></div>
-  <p class="muted">In the paper, the corresponding program kept at most 4,096 partial selections. With 10, 11, and 12 branches of this shape it returned the proved best answers. With 13 branches, 8,192 distinct trait sets competed, the program discarded the selection with no traits, and it returned 1,149 instead of the proved best 1,156. Raising only the list size to 16,384 restored 1,156. This page does not reproduce that result; it shows the same idea at a size you can check by hand.</p>
+  <section class="experiment" id="experiment">
+    <h2>See the shortcut fail</h2>
+    <p>Each subject has a value and may carry a trait, worth ten bonus points when first collected. In this tiny family tree, three branches each offer two alternatives:</p>
+    <div class="example">
+      <div><strong>Collect a trait now</strong><span>Value 1 and a new trait worth 10 bonus points.</span></div>
+      <div><strong>Skip the trait for now</strong><span>Value 2 and no trait bonus. This looks worse at first.</span></div>
+      <div><strong>A final subject changes everything</strong><span>Value 1,000 and all three traits at once, making earlier trait bonuses redundant.</span></div>
+    </div>
+    <p>The program keeps only the top K partial selections. With three branches, <strong>eight different trait combinations</strong> compete for those places. The one with no traits ranks last, even though it has the highest total value once the final subject supplies all the trait bonuses.</p>
+    <p class="instruction"><strong>Try this:</strong> Start with a shortlist of seven selections, then raise the limit to eight. Notice which selection survives and what happens to the final score.</p>
+    <label class="k">How many selections may the program keep? <input type="range" id="kRange" min="1" max="9" value="7" aria-label="Maximum number of partial selections the program keeps"> <strong id="kVal">7</strong></label>
+    <div class="reveal" id="shortlistOut" role="status" aria-live="polite"></div>
+    <div id="trace"></div>
+    <details>
+      <summary>What did the published study establish?</summary>
+      <p>The accepted program in our study kept at most 4,096 partial selections. We constructed a larger tree with 13 branches and 8,192 possible trait combinations. The program discarded the selection with no traits, which would have won once the final subject supplied all traits. Increasing the limit restored the proved best result on that input.</p>
+      <p class="fineprint">The tree on this page uses the same underlying idea on a smaller scale; it is not the paper's test input.</p>
+    </details>
+    <div class="explain"><strong>What to take away</strong><p>Bonuses collected early made some selections look better. Once a final choice supplied every bonus, the selection that had seemed least promising was the one the program needed.</p></div>
+  </section>
+  <section class="playarea" id="play">
+    <h2>Try choosing subjects yourself</h2>
+    <p>Choose subjects from a family tree to earn points. You get each subject's value plus a bonus for each <strong>different</strong> trait collected. You cannot select a parent and its direct child together. Tap subjects to add or remove them.</p>
+    <details>
+      <summary>Full rules and how the scoring works</summary>
+      <p>Subjects appear in a family tree, with children indented below their parents. Each has a numerical value and may have traits marked by letters. You may choose any collection of subjects as long as no chosen parent is directly connected to a chosen child.</p>
+      <p>Your final score is the sum of chosen values plus the bonus amount for each distinct trait represented at least once. Collecting the same trait from two subjects does not award the bonus twice. The page updates the score automatically.</p>
+    </details>
+    <div class="row"><button id="newBtn">New puzzle</button><button id="resetBtn">Start over</button><span class="muted" id="seedLabel"></span></div>
+    <div class="row"><span class="score" id="score">Your score: 0</span><span class="muted" id="detail"></span></div>
+    <div class="status" id="status" role="status" aria-live="polite">Tap subjects to choose them.</div>
+    <p class="muted" id="bonusLabel"></p>
+    <ul class="tree" id="tree"></ul>
+    <div class="row"><button class="primary" id="revealBtn">Show the best possible selection</button><button id="loadBestBtn" class="hidden">Load that selection</button></div>
+    <div class="reveal hidden" id="reveal" aria-live="polite"></div>
+  </section>
 </main>
 
 <script id="logic">
@@ -315,10 +345,11 @@ function solveShortlist(tree, K) {
     const K = +$('kRange').value; $('kVal').textContent = K;
     const r = solveShortlist(cur, K);
     const same = r.best === curOpt.best;
-    $('shortlistOut').innerHTML = '<strong>Shortlist with K = ' + K + ': ' + r.best + '</strong><br><strong>Full search: ' + curOpt.best + '</strong> (subjects ' + curOpt.selection.map(i => i + 1).join(', ') + ')<br>' +
-      (same ? 'With this K the no-trait selection survives and the shortlist matches the full search.' : 'The shortlist dropped the selection with no traits yet. Once the final subject supplies every trait, that selection would have scored highest, so the shortlist returns less than the best possible.');
+    $('shortlistOut').innerHTML = '<strong>' + (same ? 'The shortlist finds the best answer.' : 'The shortlist misses the best answer.') + '</strong><br>' +
+      'Shortlist result: <strong>' + r.best + '</strong>. Best possible: <strong>' + curOpt.best + '</strong>.<br>' +
+      (same ? 'The selection with no traits survives; after the final subject supplies every trait, it can win.' : 'The selection with no traits has the lowest score so far and is discarded. After the final subject supplies all traits, that discarded selection would have won.');
     const last = r.trace[r.trace.length - 1];
-    let t = '<table><caption class="muted">Partial selections after the last branch (' + last.length + ' compete for ' + K + ' place' + (K === 1 ? '' : 's') + ')</caption><tr><th>Traits so far</th><th>Value so far</th><th>Score so far</th><th>Kept?</th></tr>';
+    let t = '<table><caption class="muted">Partial selections after the last branch (' + last.length + ' compete for ' + K + ' place' + (K === 1 ? '' : 's') + ')</caption><tr><th>Traits collected</th><th>Value so far</th><th>Score so far</th><th>Decision</th></tr>';
     last.forEach(s => { t += '<tr class="' + (s.kept ? 'kept' : 'dropped') + '"><td>' + traitText(s.mask, cur.T) + '</td><td>' + s.value + '</td><td>' + s.score + '</td><td>' + (s.kept ? 'kept' : 'dropped') + '</td></tr>'; });
     $('trace').innerHTML = t + '</table>';
   }

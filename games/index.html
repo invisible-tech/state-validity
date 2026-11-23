@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Explore state validity | Four interactive puzzles</title>
+<style>
+:root{--bg:#f7f7f4;--card:#fff;--ink:#1d1d1b;--muted:#5a5a55;--line:#d8d8d2;--accent:#1f5fa8}
+@media(prefers-color-scheme:dark){:root{--bg:#161614;--card:#22221f;--ink:#ecece6;--muted:#b3b3aa;--line:#3b3b36;--accent:#7fb2ee}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+main{max-width:850px;margin:auto;padding:34px 18px 70px}h1{font-size:2rem;line-height:1.2;margin:.35rem 0 1rem}h2{font-size:1.23rem;margin:.15rem 0 .5rem}.lead{font-size:1.12rem;max-width:65ch}
+.eyebrow{font-weight:700;letter-spacing:.07em;font-size:.8rem;text-transform:uppercase;color:var(--muted)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:12px;margin:25px 0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px;display:flex;flex-direction:column;gap:10px}.card p{margin:0}.card a{margin-top:auto;display:inline-block;font-weight:700;color:var(--accent);text-underline-offset:3px}
+.muted{color:var(--muted)}.foot{font-size:.92rem;max-width:68ch;border-top:1px solid var(--line);padding-top:14px}
+</style></head><body><main>
+<p class="eyebrow">Diagnosing State Validity in Agent-Generated Code</p>
+<h1>When an algorithm loses the best answer</h1>
+<p class="lead">A program searching for the best solution has to decide what information to keep. These four interactive examples show what can go wrong when a program discards a useful route, treats different situations as identical, or updates its records in a way the task forbids.</p>
+<p>Each page starts with a small, controlled example of the failure. Change a setting or compare two plans to see why the program misses the best result. You can then play a larger puzzle yourself if you wish.</p>
+<div class="cards">
+<section class="card"><h2>Twin Echo Relay</h2><p><strong>The route that looks worst wins.</strong> Five partial routes compete for four places. Raise the limit by one and see why the correct answer comes back.</p><a href="twin-echo-relay/index.html">Explore Twin Echo Relay</a></section>
+<section class="card"><h2>Genetic Research</h2><p><strong>Today's bonuses can mislead.</strong> The selection with no traits looks weak, until a final choice makes every earlier trait bonus redundant.</p><a href="genetic-research/index.html">Explore Genetic Research</a></section>
+<section class="card"><h2>Twin Archive Audit</h2><p><strong>Two plans look identical, but aren't.</strong> Compare two legal first moves that give the program the same immediate record but different possible futures.</p><a href="twin-archive-audit/index.html">Explore Twin Archive Audit</a></section>
+<section class="card"><h2>Ember and Fuse</h2><p><strong>The impossible score.</strong> A program should select exactly three modules, but an unchecked update selects five. See why the higher score is invalid.</p><a href="ember-and-fuse/index.html">Explore Ember and Fuse</a></section>
+</div>
+<p class="foot muted">These are small illustrations made for the webpage, not reproductions of the paper's original failing inputs or generated programs. The paper's conclusions concern the specific cases it independently verified. Each game also includes a separate, optional puzzle to play. <a href="https://github.com/invisible-tech/state-validity">The evidence behind the paper, and how to check it, is in the repository.</a><!-- PLACEHOLDER: add a link to the paper on arXiv here once it is public --></p>
+</main></body></html>
