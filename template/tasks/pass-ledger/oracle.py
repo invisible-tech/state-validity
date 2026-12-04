@@ -1,0 +1,38 @@
+#!/usr/bin/env python3
+"""Exhaustive oracle for the synthetic task Pass Ledger (template example; not a task of the study).
+
+Enumerates every subsequence of the N entries, keeps the permitted ones (consecutive chosen colours differ, except
+for at most one repeat, the pass) and returns the best total value. Exact by construction on N <= 16.
+
+    python3 -B oracle.py < instance.in
+"""
+import sys
+
+MAX_N = 16
+
+
+def permitted(colours):
+    repeats = sum(1 for i in range(1, len(colours)) if colours[i] == colours[i - 1])
+    return repeats <= 1
+
+
+def solve(entries):
+    n = len(entries)
+    if n > MAX_N:
+        raise SystemExit(f'oracle domain is N <= {MAX_N}; got N = {n}')
+    best = 0
+    for mask in range(1 << n):
+        chosen = [entries[i] for i in range(n) if mask >> i & 1]
+        if permitted([c for _, c in chosen]):
+            best = max(best, sum(v for v, _ in chosen))
+    return best
+
+
+def read(stream):
+    data = stream.read().split()
+    n = int(data[0])
+    return [(int(data[1 + 2 * i]), int(data[2 + 2 * i])) for i in range(n)]
+
+
+if __name__ == '__main__':
+    print(solve(read(sys.stdin)))

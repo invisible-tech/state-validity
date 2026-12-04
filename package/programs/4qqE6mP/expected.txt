@@ -1,0 +1,3 @@
+basis: exact proof
+recompute: script cases/replay.py expect="Genetic Research boundary controls reproduced"
+witness.in 1156

@@ -1,0 +1,7 @@
+{
+ "k": 49,
+ "plan": [[1, 3, 0], [1, 2, 0], [1, 1, 0], [0, 2, 0], [0, 3, 0], [0, 4, 0], [0, 5, 0], [0, 6, 0], [1, 10, 1], [0, 8, 0], [0, 9, 0], [1, 10, 0], [1, 11, 0], [0, 13, 1], [0, 13, 0], [0, 14, 0], [1, 15, 0], [0, 16, 0], [0, 17, 0], [1, 18, 0]],
+ "plan_format": "the constructor's plan, as verify_plan.py re-scores it: one entry per round t = 0..n-1, null (no operation) or [b, j, e] (bank b, adjacent slots j and j+1, e = 0 erases the block at j, e = 1 the one at j+1); for Survey Line it is the plan of the time-reversed game, which verify_plan.survey converts to a start arrangement and forward operations",
+ "run": "ZuFaWR3",
+ "width": 40000
+}

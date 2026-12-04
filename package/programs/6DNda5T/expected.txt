@@ -1,0 +1,3 @@
+basis: constructed plan verified
+recompute: script audits/protocol/replay_6DNda5T_witness.py expect="RESULT: REPRODUCED"
+witness.in 12001014

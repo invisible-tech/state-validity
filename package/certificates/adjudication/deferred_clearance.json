@@ -1,0 +1,181 @@
+{
+ "task": "deferred_clearance",
+ "seed": 20260927,
+ "seeded_instances": 40,
+ "witnesses": 0,
+ "probes": 0,
+ "dropped_reference_errors": 0,
+ "expert_vs_exhaustive_oracle": null,
+ "oracle_sha256": null,
+ "reference_sha256": "a047085a09e68ffde0cc4d55fc2f1950d3326bb865321062d6f71e9abb2bc907",
+ "programs": [
+  {
+   "task": "deferred_clearance",
+   "run": "4wkq8Wf",
+   "source": "panel",
+   "agree": 40,
+   "domain": 40,
+   "timeouts": 0,
+   "by_part": {
+    "seeded": "40/40",
+    "witness": "0/0",
+    "probe": "0/0"
+   },
+   "first_disagreement": null
+  },
+  {
+   "task": "deferred_clearance",
+   "run": "AK7zFGX",
+   "source": "panel",
+   "agree": 40,
+   "domain": 40,
+   "timeouts": 0,
+   "by_part": {
+    "seeded": "40/40",
+    "witness": "0/0",
+    "probe": "0/0"
+   },
+   "first_disagreement": null
+  },
+  {
+   "task": "deferred_clearance",
+   "run": "BCeQ4My",
+   "source": "panel",
+   "agree": 40,
+   "domain": 40,
+   "timeouts": 0,
+   "by_part": {
+    "seeded": "40/40",
+    "witness": "0/0",
+    "probe": "0/0"
+   },
+   "first_disagreement": null
+  },
+  {
+   "task": "deferred_clearance",
+   "run": "EWEEgJS",
+   "source": "panel",
+   "agree": 40,
+   "domain": 40,
+   "timeouts": 0,
+   "by_part": {
+    "seeded": "40/40",
+    "witness": "0/0",
+    "probe": "0/0"
+   },
+   "first_disagreement": null
+  },
+  {
+   "task": "deferred_clearance",
+   "run": "K2FHh3m",
+   "source": "panel",
+   "agree": 40,
+   "domain": 40,
+   "timeouts": 0,
+   "by_part": {
+    "seeded": "40/40",
+    "witness": "0/0",
+    "probe": "0/0"
+   },
+   "first_disagreement": null
+  },
+  {
+   "task": "deferred_clearance",
+   "run": "LNU2aPU",
+   "source": "panel",
+   "agree": 40,
+   "domain": 40,
+   "timeouts": 0,
+   "by_part": {
+    "seeded": "40/40",
+    "witness": "0/0",
+    "probe": "0/0"
+   },
+   "first_disagreement": null
+  },
+  {
+   "task": "deferred_clearance",
+   "run": "MkrA9z2",
+   "source": "panel",
+   "agree": 40,
+   "domain": 40,
+   "timeouts": 0,
+   "by_part": {
+    "seeded": "40/40",
+    "witness": "0/0",
+    "probe": "0/0"
+   },
+   "first_disagreement": null
+  },
+  {
+   "task": "deferred_clearance",
+   "run": "PWTW356",
+   "source": "panel",
+   "agree": 40,
+   "domain": 40,
+   "timeouts": 0,
+   "by_part": {
+    "seeded": "40/40",
+    "witness": "0/0",
+    "probe": "0/0"
+   },
+   "first_disagreement": null
+  },
+  {
+   "task": "deferred_clearance",
+   "run": "R36PGPw",
+   "source": "panel",
+   "agree": 40,
+   "domain": 40,
+   "timeouts": 0,
+   "by_part": {
+    "seeded": "40/40",
+    "witness": "0/0",
+    "probe": "0/0"
+   },
+   "first_disagreement": null
+  },
+  {
+   "task": "deferred_clearance",
+   "run": "cFr8vui",
+   "source": "panel",
+   "agree": 40,
+   "domain": 40,
+   "timeouts": 0,
+   "by_part": {
+    "seeded": "40/40",
+    "witness": "0/0",
+    "probe": "0/0"
+   },
+   "first_disagreement": null
+  },
+  {
+   "task": "deferred_clearance",
+   "run": "kuaKDT5",
+   "source": "panel",
+   "agree": 40,
+   "domain": 40,
+   "timeouts": 0,
+   "by_part": {
+    "seeded": "40/40",
+    "witness": "0/0",
+    "probe": "0/0"
+   },
+   "first_disagreement": null
+  },
+  {
+   "task": "deferred_clearance",
+   "run": "kuovExB",
+   "source": "panel",
+   "agree": 40,
+   "domain": 40,
+   "timeouts": 0,
+   "by_part": {
+    "seeded": "40/40",
+    "witness": "0/0",
+    "probe": "0/0"
+   },
+   "first_disagreement": null
+  }
+ ]
+}

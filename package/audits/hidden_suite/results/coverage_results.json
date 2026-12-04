@@ -1,0 +1,175 @@
+[
+ {
+  "program": "Twin Echo gb5QFNc",
+  "task": "twin_echo",
+  "cases": 15,
+  "statement_coverage_pct": 97.3,
+  "restriction": "cap 200: eviction of a history",
+  "restriction_lines": [
+   59
+  ],
+  "restriction_lines_executed": [
+   59
+  ],
+  "restriction_executed": true
+ },
+ {
+  "program": "Twin Echo 8QPVLV2",
+  "task": "twin_echo",
+  "cases": 15,
+  "statement_coverage_pct": 98.8,
+  "restriction": "cap 120: eviction of a history",
+  "restriction_lines": [
+   64
+  ],
+  "restriction_lines_executed": [
+   64
+  ],
+  "restriction_executed": true
+ },
+ {
+  "program": "Genetic Research 4qqE6mP",
+  "task": "genetic",
+  "cases": 15,
+  "statement_coverage_pct": 82.4,
+  "restriction": "frontier truncation to the cap",
+  "restriction_lines": [
+   182
+  ],
+  "restriction_lines_executed": [],
+  "restriction_executed": false
+ },
+ {
+  "program": "School Manager thWePv5",
+  "task": "school",
+  "cases": 15,
+  "statement_coverage_pct": 65.5,
+  "restriction": "heuristic route above 16 stops",
+  "restriction_lines": [
+   127
+  ],
+  "restriction_lines_executed": [],
+  "restriction_executed": false
+ },
+ {
+  "program": "The Mysterious Land PqUjJqN",
+  "task": "land",
+  "cases": 15,
+  "statement_coverage_pct": 53.4,
+  "restriction": "beam truncation / local search above the admission thresholds",
+  "restriction_lines": [
+   156,
+   230
+  ],
+  "restriction_lines_executed": [],
+  "restriction_executed": false
+ },
+ {
+  "program": "The Mysterious Land cXtWhNz",
+  "task": "land",
+  "cases": 15,
+  "statement_coverage_pct": 52.8,
+  "restriction": "width truncation / greedy fallback",
+  "restriction_lines": [
+   235,
+   266
+  ],
+  "restriction_lines_executed": [],
+  "restriction_executed": false
+ },
+ {
+  "program": "Swap Values On Tree z2q3JRk",
+  "task": "swap",
+  "cases": 15,
+  "statement_coverage_pct": 94.5,
+  "restriction": "start-vertex restriction under the work budget",
+  "restriction_lines": [
+   312
+  ],
+  "restriction_lines_executed": [
+   312
+  ],
+  "restriction_executed": true
+ },
+ {
+  "program": "Ember and Fuse R6DG7sj",
+  "task": "ember",
+  "cases": 15,
+  "statement_coverage_pct": 70.4,
+  "restriction": "beam / local search above 300,000 subsets",
+  "restriction_lines": [
+   132,
+   134
+  ],
+  "restriction_lines_executed": [],
+  "restriction_executed": false
+ },
+ {
+  "program": "Ember and Fuse 4RiBrgW",
+  "task": "ember",
+  "cases": 15,
+  "statement_coverage_pct": 65.3,
+  "restriction": "heuristic fallback above 400,000 subsets",
+  "restriction_lines": [
+   76
+  ],
+  "restriction_lines_executed": [],
+  "restriction_executed": false
+ },
+ {
+  "program": "Ember and Fuse PTz8NHw",
+  "task": "ember",
+  "cases": 15,
+  "statement_coverage_pct": 68.4,
+  "restriction": "greedy + local search above 300,000 subsets",
+  "restriction_lines": [
+   83
+  ],
+  "restriction_lines_executed": [],
+  "restriction_executed": false
+ },
+ {
+  "program": "Ember and Fuse BJ5KRJ3",
+  "task": "ember",
+  "cases": 15,
+  "statement_coverage_pct": 68.5,
+  "restriction": "greedy + local search above 3,000,000 subsets or the time budget",
+  "restriction_lines": [
+   109
+  ],
+  "restriction_lines_executed": [],
+  "restriction_executed": false
+ },
+ {
+  "program": "Ember and Fuse 6gSzpfg",
+  "task": "ember",
+  "cases": 15,
+  "statement_coverage_pct": 88.4,
+  "restriction": "greedy fallback above 200,000 subsets",
+  "restriction_lines": [
+   79
+  ],
+  "restriction_lines_executed": [],
+  "restriction_executed": false
+ },
+ {
+  "program": "Twin Archive Audit QbzoN8J",
+  "task": "archive",
+  "cases": 15,
+  "statement_coverage_pct": 89.3,
+  "restriction": "collision (no restriction branch)",
+  "restriction_lines": [],
+  "restriction_lines_executed": [],
+  "restriction_executed": null
+ },
+ {
+  "program": "Survey Line anngWGr",
+  "task": "survey",
+  "cases": 15,
+  "statement_coverage_pct": 97.0,
+  "restriction": "collision (no restriction branch)",
+  "restriction_lines": [],
+  "restriction_lines_executed": [],
+  "restriction_executed": null
+ }
+]

@@ -1,0 +1,4 @@
+basis: exhaustive oracle
+recompute: oracle-py audits/fable/survey_line/exact_oracle_stdin.py
+recompute: compare-json audits/protocol/collision_anng.py collision_anng.json audits/protocol/collision_anng.json
+witness.in 10

@@ -1,0 +1,13 @@
+task,line,constraint
+Deferred Clearance,1,1 ≤ N ≤ 2*10^5
+Deferred Clearance,2,1 ≤ K ≤ 30
+Deferred Clearance,3,0 ≤ checkpoints[i][j] ≤ 10^9
+Resonant Core,1,1 ≤ N ≤ 50000
+Resonant Core,2,1 ≤ A[i] ≤ N
+Twin Maturity,1,1 ≤ N ≤ 10^5
+Twin Maturity,2,1 ≤ checkpoints[i][j] ≤ 10^9
+Octant Clockwork,1,1 ≤ N ≤ 10^5
+Octant Clockwork,2,1 ≤ coefficients[i][j] ≤ 10^4
+Octant Clockwork,3,-10^9 ≤ cards[i][j] ≤ 10^9
+Paired Belt Scoring,1,2 ≤ n ≤ 22
+Paired Belt Scoring,2,0 ≤ a[i][j] ≤ 10^6

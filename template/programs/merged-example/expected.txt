@@ -1,0 +1,3 @@
+basis: exhaustive oracle (tasks/pass-ledger/oracle.py, every subsequence, N <= 16)
+recompute: oracle-py tasks/pass-ledger/oracle.py
+witness.in 206

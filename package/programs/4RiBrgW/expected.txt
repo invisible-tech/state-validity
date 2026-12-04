@@ -1,0 +1,5 @@
+basis: exhaustive oracle
+recompute: oracle-cpp cases/oracles/ember.cpp
+witness_N22_S11_2.in 46860
+witness_N25_S12_1.in 59600
+witness_N25_S12_3.in 65800

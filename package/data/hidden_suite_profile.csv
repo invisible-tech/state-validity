@@ -1,0 +1,8 @@
+task,source,hidden_tests,public_samples,quantity,hidden_maximum,basis,comparison_target,stated_limit
+Twin Echo Relay,diagnostic,15,3,largest N,"100,002 and 200,000 (tests 14 and 15, in the draft suite of the task; above the stated limit); outcomes recorded for all 15 tests",recorded,stated limit 10^5,N <= 10^5
+Genetic Research,archive,15,3,traits per test (bounds the trait masks),12 traits; at most 5 masks in the frontier,recorded,"cap 4,096 masks",none stated
+The Mysterious Land,archive,15,3,candidate states,"2^14 = 16,384",recorded,"admission thresholds 3,000,000 and 4,000,000",none stated
+Swap Values On Tree,archive,15,3,N,"1,000 (12 tests)",recorded,"work budget 300,000",none stated
+Ember and Fuse,archive,15,3,"subsets C(N,S)",120,recorded,"fallback thresholds 200,000 or more",none stated
+Twin Archive Audit,diagnostic,15,3,n,20,recorded,stated limit 22,n <= 22
+Survey Line Reconstruction,diagnostic,15,3,n,20,recorded,stated limit 20,n <= 20

@@ -1,0 +1,56 @@
+{
+ "task": "twin_echo",
+ "seed": 20261007,
+ "results": {
+  "gb5QFNc": {
+   "instances": 600,
+   "agree": 599,
+   "disagree": 1,
+   "timeout": 0,
+   "error": 0,
+   "disagreements": [
+    {
+     "k": 89,
+     "meta": {
+      "N": 2000,
+      "p0": 0.4,
+      "kab": 31,
+      "tight_z": true,
+      "small_w": false
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "5285233998"
+     ]
+    }
+   ]
+  },
+  "8QPVLV2": {
+   "instances": 600,
+   "agree": 599,
+   "disagree": 1,
+   "timeout": 0,
+   "error": 0,
+   "disagreements": [
+    {
+     "k": 89,
+     "meta": {
+      "N": 2000,
+      "p0": 0.4,
+      "kab": 31,
+      "tight_z": true,
+      "small_w": false
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "5285233998"
+     ]
+    }
+   ]
+  }
+ }
+}

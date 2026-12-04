@@ -1,0 +1,584 @@
+{
+ "task": "land",
+ "seed": 20261007,
+ "results": {
+  "PqUjJqN": {
+   "instances": 30,
+   "agree": 1,
+   "disagree": 29,
+   "timeout": 0,
+   "error": 0,
+   "disagreements": [
+    {
+     "k": 0,
+     "meta": {
+      "n": 335,
+      "m": 22,
+      "vmax": 5
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "66"
+     ]
+    },
+    {
+     "k": 1,
+     "meta": {
+      "n": 333,
+      "m": 22,
+      "vmax": 5
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "66"
+     ]
+    },
+    {
+     "k": 2,
+     "meta": {
+      "n": 309,
+      "m": 22,
+      "vmax": 5
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "70"
+     ]
+    },
+    {
+     "k": 3,
+     "meta": {
+      "n": 338,
+      "m": 22,
+      "vmax": 100
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "2056"
+     ]
+    },
+    {
+     "k": 4,
+     "meta": {
+      "n": 332,
+      "m": 22,
+      "vmax": 20
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "350"
+     ]
+    },
+    {
+     "k": 5,
+     "meta": {
+      "n": 317,
+      "m": 22,
+      "vmax": 100
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "2093"
+     ]
+    },
+    {
+     "k": 6,
+     "meta": {
+      "n": 326,
+      "m": 22,
+      "vmax": 100
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "2015"
+     ]
+    },
+    {
+     "k": 7,
+     "meta": {
+      "n": 387,
+      "m": 22,
+      "vmax": 100
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "2046"
+     ]
+    },
+    {
+     "k": 8,
+     "meta": {
+      "n": 322,
+      "m": 22,
+      "vmax": 20
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "360"
+     ]
+    },
+    {
+     "k": 9,
+     "meta": {
+      "n": 323,
+      "m": 22,
+      "vmax": 100
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "2050"
+     ]
+    },
+    {
+     "k": 10,
+     "meta": {
+      "n": 367,
+      "m": 22,
+      "vmax": 20
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "361"
+     ]
+    },
+    {
+     "k": 11,
+     "meta": {
+      "n": 339,
+      "m": 22,
+      "vmax": 100
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "2017"
+     ]
+    },
+    {
+     "k": 12,
+     "meta": {
+      "n": 328,
+      "m": 22,
+      "vmax": 100
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "2021"
+     ]
+    },
+    {
+     "k": 13,
+     "meta": {
+      "n": 327,
+      "m": 22,
+      "vmax": 20
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "368"
+     ]
+    },
+    {
+     "k": 15,
+     "meta": {
+      "n": 360,
+      "m": 22,
+      "vmax": 100
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "2086"
+     ]
+    },
+    {
+     "k": 16,
+     "meta": {
+      "n": 355,
+      "m": 22,
+      "vmax": 5
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "68"
+     ]
+    },
+    {
+     "k": 17,
+     "meta": {
+      "n": 318,
+      "m": 22,
+      "vmax": 100
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "2108"
+     ]
+    },
+    {
+     "k": 18,
+     "meta": {
+      "n": 342,
+      "m": 22,
+      "vmax": 100
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "2006"
+     ]
+    },
+    {
+     "k": 19,
+     "meta": {
+      "n": 309,
+      "m": 22,
+      "vmax": 20
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "365"
+     ]
+    },
+    {
+     "k": 20,
+     "meta": {
+      "n": 322,
+      "m": 22,
+      "vmax": 5
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "69"
+     ]
+    }
+   ]
+  },
+  "cXtWhNz": {
+   "instances": 30,
+   "agree": 7,
+   "disagree": 23,
+   "timeout": 0,
+   "error": 0,
+   "disagreements": [
+    {
+     "k": 0,
+     "meta": {
+      "n": 335,
+      "m": 22,
+      "vmax": 5
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "67"
+     ]
+    },
+    {
+     "k": 1,
+     "meta": {
+      "n": 333,
+      "m": 22,
+      "vmax": 5
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "66"
+     ]
+    },
+    {
+     "k": 2,
+     "meta": {
+      "n": 309,
+      "m": 22,
+      "vmax": 5
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "71"
+     ]
+    },
+    {
+     "k": 4,
+     "meta": {
+      "n": 332,
+      "m": 22,
+      "vmax": 20
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "350"
+     ]
+    },
+    {
+     "k": 5,
+     "meta": {
+      "n": 317,
+      "m": 22,
+      "vmax": 100
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "2100"
+     ]
+    },
+    {
+     "k": 7,
+     "meta": {
+      "n": 387,
+      "m": 22,
+      "vmax": 100
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "2069"
+     ]
+    },
+    {
+     "k": 8,
+     "meta": {
+      "n": 322,
+      "m": 22,
+      "vmax": 20
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "361"
+     ]
+    },
+    {
+     "k": 10,
+     "meta": {
+      "n": 367,
+      "m": 22,
+      "vmax": 20
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "361"
+     ]
+    },
+    {
+     "k": 11,
+     "meta": {
+      "n": 339,
+      "m": 22,
+      "vmax": 100
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "2027"
+     ]
+    },
+    {
+     "k": 12,
+     "meta": {
+      "n": 328,
+      "m": 22,
+      "vmax": 100
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "2045"
+     ]
+    },
+    {
+     "k": 13,
+     "meta": {
+      "n": 327,
+      "m": 22,
+      "vmax": 20
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "369"
+     ]
+    },
+    {
+     "k": 14,
+     "meta": {
+      "n": 331,
+      "m": 22,
+      "vmax": 100
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "2068"
+     ]
+    },
+    {
+     "k": 16,
+     "meta": {
+      "n": 355,
+      "m": 22,
+      "vmax": 5
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "68"
+     ]
+    },
+    {
+     "k": 17,
+     "meta": {
+      "n": 318,
+      "m": 22,
+      "vmax": 100
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "2117"
+     ]
+    },
+    {
+     "k": 19,
+     "meta": {
+      "n": 309,
+      "m": 22,
+      "vmax": 20
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "366"
+     ]
+    },
+    {
+     "k": 20,
+     "meta": {
+      "n": 322,
+      "m": 22,
+      "vmax": 5
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "70"
+     ]
+    },
+    {
+     "k": 21,
+     "meta": {
+      "n": 357,
+      "m": 22,
+      "vmax": 5
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "63"
+     ]
+    },
+    {
+     "k": 23,
+     "meta": {
+      "n": 359,
+      "m": 22,
+      "vmax": 5
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "61"
+     ]
+    },
+    {
+     "k": 25,
+     "meta": {
+      "n": 349,
+      "m": 22,
+      "vmax": 5
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "67"
+     ]
+    },
+    {
+     "k": 26,
+     "meta": {
+      "n": 340,
+      "m": 22,
+      "vmax": 20
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "340"
+     ]
+    }
+   ]
+  }
+ }
+}

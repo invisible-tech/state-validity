@@ -1,0 +1,90 @@
+name: Package and template checks
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  package:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ['3.9', '3.12']
+    defaults:
+      run:
+        working-directory: package
+    steps:
+      - name: Checkout
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+
+      - name: Set up Python ${{ matrix.python-version }}
+        uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
+        with:
+          python-version: ${{ matrix.python-version }}
+
+      - name: Verify the manifest
+        run: shasum -a 256 -c MANIFEST.sha256
+
+      - name: Replay every program folder (files and outputs)
+        run: python3 -B check.py all --fast
+
+      - name: Replay the sample cases of the seven task statements
+        run: python3 -B tasks/check_samples.py
+
+      - name: Replay the four archive cases and the Genetic Research boundary controls
+        run: python3 -B cases/replay.py
+
+      - name: Check the three synthetic template examples with the package's checker
+        working-directory: template
+        run: |
+          shasum -a 256 -c MANIFEST.sha256
+          python3 -B run_checks.py all
+          python3 -B tasks/relay-ledger/gate.py
+          python3 -B tasks/shift-ledger/gate.py
+          python3 -B tasks/pass-ledger/gate.py
+
+      - name: The package and template trees are unchanged after the runs
+        working-directory: .
+        run: |
+          changes="$(git status --porcelain -- package template)"
+          echo "$changes"
+          test -z "$changes"
+          (cd package && shasum -a 256 -c MANIFEST.sha256 > /dev/null)
+
+  macos:
+    runs-on: macos-latest
+    timeout-minutes: 45
+    defaults:
+      run:
+        working-directory: package
+    steps:
+      - name: Checkout
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+
+      - name: Replay with Apple clang and the package's compat header
+        run: |
+          echo '#include <bits/stdc++.h>' | g++ -x c++ -std=c++17 -fsyntax-only - 2>/dev/null || export CPLUS_INCLUDE_PATH="$PWD/compat"
+          shasum -a 256 -c MANIFEST.sha256
+          python3 -B check.py all --fast
+          python3 -B tasks/check_samples.py
+          python3 -B cases/replay.py
+
+      - name: Check the three synthetic template examples (Apple clang)
+        working-directory: template
+        run: |
+          shasum -a 256 -c MANIFEST.sha256
+          python3 -B run_checks.py all
+          python3 -B tasks/relay-ledger/gate.py
+          python3 -B tasks/shift-ledger/gate.py
+          python3 -B tasks/pass-ledger/gate.py

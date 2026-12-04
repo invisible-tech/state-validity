@@ -1,0 +1,44 @@
+cff-version: 1.2.0
+message: "If you use this evidence package, please cite the paper."
+title: "Diagnosing State Validity in Agent-Generated Code: companion evidence package"
+type: dataset
+authors:
+  - family-names: Kaushik
+    given-names: Abhishek
+    affiliation: Invisible Technologies Inc.
+  - family-names: Feldstein
+    given-names: Jordan
+    affiliation: Invisible Technologies Inc.
+  - family-names: Pîrvu
+    given-names: Dalila
+    affiliation: Invisible Technologies Inc.
+  - family-names: Ray
+    given-names: Krishnendu
+    affiliation: Invisible Technologies Inc.
+  - family-names: Tsourides
+    given-names: Leo
+    affiliation: Invisible Technologies Inc.
+repository-code: "https://github.com/invisible-tech/state-validity"
+license: MIT
+preferred-citation:
+  type: article
+  title: "Diagnosing State Validity in Agent-Generated Code"
+  authors:
+    - family-names: Kaushik
+      given-names: Abhishek
+    - family-names: Feldstein
+      given-names: Jordan
+    - family-names: Pîrvu
+      given-names: Dalila
+    - family-names: Ray
+      given-names: Krishnendu
+    - family-names: Tsourides
+      given-names: Leo
+  year: 2026
+  journal: "arXiv preprint arXiv:2612.05893"
+  doi: "10.48550/arXiv.2612.05893"
+  url: "https://arxiv.org/abs/2612.05893"
+  identifiers:
+    - type: other
+      value: "arXiv:2612.05893"
+      description: "arXiv identifier"

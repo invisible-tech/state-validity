@@ -1,0 +1,11 @@
+--- a/program.py
++++ b/edited.py
+@@ -40,7 +40,7 @@
+         
+         while True:
+             if cycle > 1:
+-                combined = sorted(zip(H_arr, D_arr, G_arr, id_arr), key=lambda x: (x[2], x[3]))
++                combined = sorted(zip(H_arr, D_arr, G_arr, id_arr), key=lambda x: x[2])
+                 H_arr = [x[0] for x in combined]
+                 D_arr = [x[1] for x in combined]
+                 G_arr = [x[2] for x in combined]

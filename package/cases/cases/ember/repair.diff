@@ -1,0 +1,11 @@
+--- accepted.py
++++ intervention.py
+@@ -103,7 +103,7 @@
+         improved = False
+         for i in list(cur):
+             for j in range(n):
+-                if j in cur:
++                if j in cur or i not in cur:
+                     continue
+                 nxt = tuple(sorted(tuple(x for x in cur if x != i) + (j,)))
+                 v = simulate(mods, nxt)

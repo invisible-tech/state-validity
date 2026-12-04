@@ -1,0 +1,127 @@
+{
+ "genetic_vs_brute_force": {
+  "instances": 300,
+  "solution_wrong": 41,
+  "program_wrong": 0,
+  "examples": [
+   {
+    "N": 2,
+    "T": 3,
+    "bonus": 50,
+    "brute": "112",
+    "solution": [
+     "<redacted>"
+    ],
+    "program": [
+     "112"
+    ]
+   },
+   {
+    "N": 7,
+    "T": 5,
+    "bonus": 50,
+    "brute": "232",
+    "solution": [
+     "<redacted>"
+    ],
+    "program": [
+     "232"
+    ]
+   },
+   {
+    "N": 4,
+    "T": 2,
+    "bonus": 50,
+    "brute": "123",
+    "solution": [
+     "<redacted>"
+    ],
+    "program": [
+     "123"
+    ]
+   },
+   {
+    "N": 6,
+    "T": 2,
+    "bonus": 50,
+    "brute": "115",
+    "solution": [
+     "<redacted>"
+    ],
+    "program": [
+     "115"
+    ]
+   },
+   {
+    "N": 11,
+    "T": 5,
+    "bonus": 50,
+    "brute": "240",
+    "solution": [
+     "<redacted>"
+    ],
+    "program": [
+     "240"
+    ]
+   }
+  ]
+ },
+ "school_vs_heldkarp_M_le_10": {
+  "instances": 200,
+  "mismatch": 0
+ },
+ "swap_vs_exhaustive_oracle": {
+  "instances": 200,
+  "mismatch": 0
+ },
+ "land_vs_subsetdp_oracle": {
+  "instances": 200,
+  "mismatch": 0
+ },
+ "ember_vs_exhaustive_oracle": {
+  "instances": 100,
+  "mismatch": 0
+ },
+ "witnesses": {
+  "genetic": {
+   "solution_output": [
+    "1156"
+   ],
+   "expected": "1156",
+   "seconds": 0.01,
+   "rc": 0
+  },
+  "school": {
+   "solution_output": [
+    "357"
+   ],
+   "expected": "415",
+   "seconds": 0.05,
+   "rc": 0
+  },
+  "land": {
+   "solution_output": [
+    "388"
+   ],
+   "expected": "388",
+   "seconds": 72.49,
+   "rc": 0
+  },
+  "swap": {
+   "solution_output": [
+    "31383"
+   ],
+   "expected": "31383",
+   "seconds": 1.36,
+   "rc": 0
+  },
+  "ember": {
+   "solution_output": [
+    "39375"
+   ],
+   "expected": "39375",
+   "seconds": 0.82,
+   "rc": 0
+  }
+ }
+}

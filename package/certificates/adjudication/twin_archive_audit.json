@@ -1,0 +1,169 @@
+{
+ "task": "twin_archive_audit",
+ "seed": 20260927,
+ "seeded_instances": 60,
+ "witnesses": 3,
+ "probes": 3,
+ "dropped_reference_errors": 0,
+ "expert_vs_exhaustive_oracle": "60/60",
+ "oracle_sha256": "b056d97acba648cdc8d10e60c31bc89d92d3d681234f62368be7680dbcf9f12c",
+ "reference_sha256": "6c5f210d532353f960f74c7ae66575670e6d7a5cd662e35b216cb93a69c4988e",
+ "programs": [
+  {
+   "task": "twin_archive_audit",
+   "run": "7ypzCzf",
+   "source": "panel",
+   "agree": 66,
+   "domain": 66,
+   "timeouts": 0,
+   "by_part": {
+    "seeded": "60/60",
+    "witness": "3/3",
+    "probe": "3/3"
+   },
+   "first_disagreement": null
+  },
+  {
+   "task": "twin_archive_audit",
+   "run": "8SrHnCA",
+   "source": "panel",
+   "agree": 22,
+   "domain": 66,
+   "timeouts": 3,
+   "by_part": {
+    "seeded": "22/60",
+    "witness": "0/3",
+    "probe": "0/3"
+   },
+   "first_disagreement": {
+    "part": "seeded",
+    "expected": "<redacted>",
+    "actual": "9"
+   }
+  },
+  {
+   "task": "twin_archive_audit",
+   "run": "MQevJrm",
+   "source": "panel",
+   "agree": 66,
+   "domain": 66,
+   "timeouts": 0,
+   "by_part": {
+    "seeded": "60/60",
+    "witness": "3/3",
+    "probe": "3/3"
+   },
+   "first_disagreement": null
+  },
+  {
+   "task": "twin_archive_audit",
+   "run": "QbzoN8J",
+   "source": "panel",
+   "agree": 65,
+   "domain": 66,
+   "timeouts": 0,
+   "by_part": {
+    "seeded": "60/60",
+    "witness": "2/3",
+    "probe": "3/3"
+   },
+   "first_disagreement": {
+    "part": "witness",
+    "expected": "<redacted>",
+    "actual": "17"
+   }
+  },
+  {
+   "task": "twin_archive_audit",
+   "run": "WHN9iVv",
+   "source": "panel",
+   "agree": 66,
+   "domain": 66,
+   "timeouts": 0,
+   "by_part": {
+    "seeded": "60/60",
+    "witness": "3/3",
+    "probe": "3/3"
+   },
+   "first_disagreement": null
+  },
+  {
+   "task": "twin_archive_audit",
+   "run": "t3pSXdg",
+   "source": "panel",
+   "agree": 0,
+   "domain": 66,
+   "timeouts": 0,
+   "by_part": {
+    "seeded": "0/60",
+    "witness": "0/3",
+    "probe": "0/3"
+   },
+   "first_disagreement": {
+    "part": "seeded",
+    "expected": "<redacted>",
+    "actual": "36"
+   }
+  },
+  {
+   "task": "twin_archive_audit",
+   "run": "z9jKCTW",
+   "source": "panel",
+   "agree": 26,
+   "domain": 66,
+   "timeouts": 0,
+   "by_part": {
+    "seeded": "26/60",
+    "witness": "0/3",
+    "probe": "0/3"
+   },
+   "first_disagreement": {
+    "part": "seeded",
+    "expected": "<redacted>",
+    "actual": "9"
+   }
+  },
+  {
+   "task": "twin_archive_audit",
+   "run": "zWQwKQv",
+   "source": "panel",
+   "agree": 63,
+   "domain": 66,
+   "timeouts": 3,
+   "by_part": {
+    "seeded": "60/60",
+    "witness": "3/3",
+    "probe": "0/3"
+   },
+   "first_disagreement": null
+  },
+  {
+   "task": "twin_archive_audit",
+   "run": "Ktase4X",
+   "source": "F4",
+   "agree": 66,
+   "domain": 66,
+   "timeouts": 0,
+   "by_part": {
+    "seeded": "60/60",
+    "witness": "3/3",
+    "probe": "3/3"
+   },
+   "first_disagreement": null
+  },
+  {
+   "task": "twin_archive_audit",
+   "run": "g244pCz",
+   "source": "F4",
+   "agree": 66,
+   "domain": 66,
+   "timeouts": 0,
+   "by_part": {
+    "seeded": "60/60",
+    "witness": "3/3",
+    "probe": "3/3"
+   },
+   "first_disagreement": null
+  }
+ ]
+}

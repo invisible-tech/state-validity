@@ -1,0 +1,379 @@
+{
+ "seed": 20261008,
+ "R": 150,
+ "limit": 30.0,
+ "results": {
+  "twin_echo": {
+   "reference_failures_during_generation": 0,
+   "programs": {
+    "5o8vFuY": {
+     "model": "Sol",
+     "route": "Sol",
+     "reward": 0.0,
+     "source": "diag",
+     "suite": {
+      "pass": 15,
+      "fail": 0,
+      "timeout": 0,
+      "max_time": 2.55
+     },
+     "seeded": "40/40",
+     "witness": "2/2",
+     "probe": "0/0",
+     "random": {
+      "agree": 150,
+      "disagree": 0,
+      "timeout": 0,
+      "error": 0,
+      "proved": 0,
+      "reference_beaten": 0,
+      "first": null
+     },
+     "coverage": {
+      "size_guarded": 0,
+      "never_executed": []
+     },
+     "validated": true
+    },
+    "8QPVLV2": {
+     "model": "Gemini",
+     "route": "Gemini",
+     "reward": 1.0,
+     "source": "diag",
+     "suite": {
+      "pass": 15,
+      "fail": 0,
+      "timeout": 0,
+      "max_time": 4.09
+     },
+     "seeded": "40/40",
+     "witness": "0/2",
+     "probe": "0/0",
+     "random": {
+      "agree": 149,
+      "disagree": 1,
+      "timeout": 0,
+      "error": 0,
+      "proved": 0,
+      "reference_beaten": 0,
+      "first": {
+       "meta": {
+        "N": 2000,
+        "p0": 0.39,
+        "kab": 31,
+        "tight_z": true,
+        "small_w": true
+       },
+       "reference": [
+        "<redacted>"
+       ],
+       "program": [
+        "560"
+       ]
+      }
+     },
+     "coverage": {
+      "size_guarded": 3,
+      "never_executed": []
+     },
+     "validated": false
+    },
+    "EVG3G6Z": {
+     "model": "Sol",
+     "route": "Sol",
+     "reward": 0.0,
+     "source": "diag",
+     "suite": {
+      "pass": 13,
+      "fail": 0,
+      "timeout": 2,
+      "max_time": 30
+     },
+     "seeded": "40/40",
+     "witness": "2/2",
+     "probe": "0/0",
+     "random": {
+      "agree": 150,
+      "disagree": 0,
+      "timeout": 0,
+      "error": 0,
+      "proved": 0,
+      "reference_beaten": 0,
+      "first": null
+     },
+     "coverage": {
+      "size_guarded": 0,
+      "never_executed": []
+     },
+     "validated": false
+    },
+    "Gcurwgq": {
+     "model": "Fable",
+     "route": "Fable",
+     "reward": 0.0,
+     "source": "diag",
+     "suite": {
+      "pass": 14,
+      "fail": 0,
+      "timeout": 1,
+      "max_time": 30
+     },
+     "seeded": "40/40",
+     "witness": "2/2",
+     "probe": "0/0",
+     "random": {
+      "agree": 150,
+      "disagree": 0,
+      "timeout": 0,
+      "error": 0,
+      "proved": 0,
+      "reference_beaten": 0,
+      "first": null
+     },
+     "coverage": {
+      "size_guarded": 1,
+      "never_executed": [
+       [
+        107,
+        108
+       ]
+      ]
+     },
+     "validated": false
+    },
+    "GxywRAS": {
+     "model": "Opus",
+     "route": "Opus",
+     "reward": 0.0,
+     "source": "diag",
+     "suite": {
+      "pass": 14,
+      "fail": 0,
+      "timeout": 1,
+      "max_time": 30
+     },
+     "seeded": "40/40",
+     "witness": "2/2",
+     "probe": "0/0",
+     "random": {
+      "agree": 150,
+      "disagree": 0,
+      "timeout": 0,
+      "error": 0,
+      "proved": 0,
+      "reference_beaten": 0,
+      "first": null
+     },
+     "coverage": {
+      "size_guarded": 0,
+      "never_executed": []
+     },
+     "validated": false
+    },
+    "Q8cATdf": {
+     "model": "Opus",
+     "route": "Opus",
+     "reward": 1.0,
+     "source": "diag",
+     "suite": {
+      "pass": 15,
+      "fail": 0,
+      "timeout": 0,
+      "max_time": 2.67
+     },
+     "seeded": "40/40",
+     "witness": "2/2",
+     "probe": "0/0",
+     "random": {
+      "agree": 150,
+      "disagree": 0,
+      "timeout": 0,
+      "error": 0,
+      "proved": 0,
+      "reference_beaten": 0,
+      "first": null
+     },
+     "coverage": {
+      "size_guarded": 1,
+      "never_executed": []
+     },
+     "validated": true
+    },
+    "VtEzaEG": {
+     "model": "Gemini",
+     "route": "Gemini",
+     "reward": 0.0,
+     "source": "diag",
+     "suite": {
+      "pass": 12,
+      "fail": 0,
+      "timeout": 3,
+      "max_time": 30
+     },
+     "seeded": "40/40",
+     "witness": "2/2",
+     "probe": "0/0",
+     "random": {
+      "agree": 150,
+      "disagree": 0,
+      "timeout": 0,
+      "error": 0,
+      "proved": 0,
+      "reference_beaten": 0,
+      "first": null
+     },
+     "coverage": {
+      "size_guarded": 0,
+      "never_executed": []
+     },
+     "validated": false
+    },
+    "gb5QFNc": {
+     "model": "Gemini",
+     "route": "Gemini",
+     "reward": 1.0,
+     "source": "diag",
+     "suite": {
+      "pass": 15,
+      "fail": 0,
+      "timeout": 0,
+      "max_time": 2.84
+     },
+     "seeded": "40/40",
+     "witness": "0/2",
+     "probe": "0/0",
+     "random": {
+      "agree": 150,
+      "disagree": 0,
+      "timeout": 0,
+      "error": 0,
+      "proved": 0,
+      "reference_beaten": 0,
+      "first": null
+     },
+     "coverage": {
+      "size_guarded": 1,
+      "never_executed": []
+     },
+     "validated": false
+    },
+    "iXKrVsy": {
+     "model": "Fable",
+     "route": "Fable",
+     "reward": 0.0,
+     "source": "diag",
+     "suite": {
+      "pass": 12,
+      "fail": 0,
+      "timeout": 3,
+      "max_time": 30
+     },
+     "seeded": "40/40",
+     "witness": "2/2",
+     "probe": "0/0",
+     "random": {
+      "agree": 150,
+      "disagree": 0,
+      "timeout": 0,
+      "error": 0,
+      "proved": 0,
+      "reference_beaten": 0,
+      "first": null
+     },
+     "coverage": {
+      "size_guarded": 0,
+      "never_executed": []
+     },
+     "validated": false
+    },
+    "sqiAXN3": {
+     "model": "Fable",
+     "route": "Fable",
+     "reward": 0.0,
+     "source": "diag",
+     "suite": {
+      "pass": 14,
+      "fail": 0,
+      "timeout": 1,
+      "max_time": 30
+     },
+     "seeded": "40/40",
+     "witness": "2/2",
+     "probe": "0/0",
+     "random": {
+      "agree": 150,
+      "disagree": 0,
+      "timeout": 0,
+      "error": 0,
+      "proved": 0,
+      "reference_beaten": 0,
+      "first": null
+     },
+     "coverage": {
+      "size_guarded": 0,
+      "never_executed": []
+     },
+     "validated": false
+    },
+    "w3aryKX": {
+     "model": "Sol",
+     "route": "Sol",
+     "reward": 0.0,
+     "source": "diag",
+     "suite": {
+      "pass": 12,
+      "fail": 0,
+      "timeout": 3,
+      "max_time": 30
+     },
+     "seeded": "40/40",
+     "witness": "2/2",
+     "probe": "0/0",
+     "random": {
+      "agree": 150,
+      "disagree": 0,
+      "timeout": 0,
+      "error": 0,
+      "proved": 0,
+      "reference_beaten": 0,
+      "first": null
+     },
+     "coverage": {
+      "size_guarded": 0,
+      "never_executed": []
+     },
+     "validated": false
+    },
+    "y3XGSfn": {
+     "model": "Opus",
+     "route": "Opus",
+     "reward": 1.0,
+     "source": "diag",
+     "suite": {
+      "pass": 15,
+      "fail": 0,
+      "timeout": 0,
+      "max_time": 10.56
+     },
+     "seeded": "40/40",
+     "witness": "2/2",
+     "probe": "0/0",
+     "random": {
+      "agree": 150,
+      "disagree": 0,
+      "timeout": 0,
+      "error": 0,
+      "proved": 0,
+      "reference_beaten": 0,
+      "first": null
+     },
+     "coverage": {
+      "size_guarded": 1,
+      "never_executed": []
+     },
+     "validated": true
+    }
+   }
+  }
+ }
+}

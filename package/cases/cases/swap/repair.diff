@@ -1,0 +1,11 @@
+--- accepted.py
++++ intervention.py
+@@ -304,7 +304,7 @@
+         LOG += 1
+     HIGH = 1 << LOG
+ 
+-    budget = 300000
++    budget = 4000000
+     max_roots = max(2, budget // max(1, n))
+     if max_roots >= n:
+         roots = list(range(n))

@@ -1,0 +1,58 @@
+[
+  {
+    "task": "genetic",
+    "original_sha256": "62d818497832581ad9d3eca8ccf90504c2ea0eb3fb9453b25694777ea38560ff",
+    "edited_sha256": "146affae8d829df60e031c5fbc9ef1f0d6b00745a916a32bcb6dd8a5fcdb237b",
+    "edits": [
+      [
+        "FRONT_CAP = 1 << 12",
+        "FRONT_CAP = 1 << 14"
+      ]
+    ],
+    "stdout": "1156",
+    "stderr": "",
+    "seconds": 4.40982723236084
+  },
+  {
+    "task": "land",
+    "original_sha256": "adc61b7d7a212b4a6cda4f6947a97e3dd79ecb09c5f0c63893466c3a75aa2fe0",
+    "edited_sha256": "d65eef2b6780a4609661ca5321a5a081e20390e7b7716c2ab028a80c115f2faf",
+    "edits": [
+      [
+        "S <= 4000000 and S * D <= 60000000",
+        "S <= 5000000 and S * D <= 100000000"
+      ]
+    ],
+    "stdout": "388",
+    "stderr": "",
+    "seconds": 7.062152147293091
+  },
+  {
+    "task": "swap",
+    "original_sha256": "e20de7aca146cba8b939b67842202bd945a49d244c6039669c10197069ad1533",
+    "edited_sha256": "12d17e6b4118b6f22291992b4dac594e02c83ab499a64f055d9fe2167c32b7a3",
+    "edits": [
+      [
+        "budget = 300000",
+        "budget = 4000000"
+      ]
+    ],
+    "stdout": "31383",
+    "stderr": "",
+    "seconds": 8.565202713012695
+  },
+  {
+    "task": "ember",
+    "original_sha256": "8432b1c523683477bb067ba4d1f46ea98cb53a01666bae1e67113f19459fde64",
+    "edited_sha256": "e464943859efe96604fa09f93a9b56c9feda54eab16fac163c00aac5081ab5b9",
+    "edits": [
+      [
+        "if j in cur:\n                    continue",
+        "if j in cur or i not in cur:\n                    continue"
+      ]
+    ],
+    "stdout": "39375",
+    "stderr": "",
+    "seconds": 0.03168487548828125
+  }
+]

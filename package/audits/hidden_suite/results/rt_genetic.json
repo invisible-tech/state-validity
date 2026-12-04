@@ -1,0 +1,63 @@
+{
+ "task": "genetic",
+ "seed": 20261007,
+ "results": {
+  "4qqE6mP": {
+   "instances": 200,
+   "agree": 197,
+   "disagree": 3,
+   "timeout": 0,
+   "error": 0,
+   "disagreements": [
+    {
+     "k": 34,
+     "meta": {
+      "N": 100,
+      "T": 16,
+      "bits": 1,
+      "shape": "path",
+      "bonus": 50
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "3479"
+     ]
+    },
+    {
+     "k": 100,
+     "meta": {
+      "N": 100,
+      "T": 13,
+      "bits": 1,
+      "shape": "path",
+      "bonus": 50
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "3500"
+     ]
+    },
+    {
+     "k": 179,
+     "meta": {
+      "N": 100,
+      "T": 14,
+      "bits": 1,
+      "shape": "path",
+      "bonus": 50
+     },
+     "expected": [
+      "<redacted>"
+     ],
+     "got": [
+      "3761"
+     ]
+    }
+   ]
+  }
+ }
+}

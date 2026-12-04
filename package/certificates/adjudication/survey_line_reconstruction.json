@@ -1,0 +1,201 @@
+{
+ "task": "survey_line_reconstruction",
+ "seed": 20260927,
+ "seeded_instances": 60,
+ "witnesses": 4,
+ "probes": 0,
+ "dropped_reference_errors": 0,
+ "expert_vs_exhaustive_oracle": "60/60",
+ "oracle_sha256": "1a0720b2ab5e26aeaacc451ec4bc47bf349894a3ee59faa03e36ebbacbfd8f86",
+ "reference_sha256": "28d6c69e19a4c74b164ccb0a36641f5dcfbe186131d7822a9da1a8baab1f3aa4",
+ "programs": [
+  {
+   "task": "survey_line_reconstruction",
+   "run": "6DNda5T",
+   "source": "panel",
+   "agree": 63,
+   "domain": 64,
+   "timeouts": 0,
+   "by_part": {
+    "seeded": "60/60",
+    "witness": "3/4",
+    "probe": "0/0"
+   },
+   "first_disagreement": {
+    "part": "witness",
+    "expected": "<redacted>",
+    "actual": "11003014"
+   }
+  },
+  {
+   "task": "survey_line_reconstruction",
+   "run": "BTt9D2v",
+   "source": "panel",
+   "agree": 45,
+   "domain": 64,
+   "timeouts": 0,
+   "by_part": {
+    "seeded": "43/60",
+    "witness": "2/4",
+    "probe": "0/0"
+   },
+   "first_disagreement": {
+    "part": "seeded",
+    "expected": "<redacted>",
+    "actual": "16"
+   }
+  },
+  {
+   "task": "survey_line_reconstruction",
+   "run": "DBQyFjM",
+   "source": "panel",
+   "agree": 64,
+   "domain": 64,
+   "timeouts": 0,
+   "by_part": {
+    "seeded": "60/60",
+    "witness": "4/4",
+    "probe": "0/0"
+   },
+   "first_disagreement": null
+  },
+  {
+   "task": "survey_line_reconstruction",
+   "run": "Neetg2c",
+   "source": "panel",
+   "agree": 64,
+   "domain": 64,
+   "timeouts": 0,
+   "by_part": {
+    "seeded": "60/60",
+    "witness": "4/4",
+    "probe": "0/0"
+   },
+   "first_disagreement": null
+  },
+  {
+   "task": "survey_line_reconstruction",
+   "run": "ZWmdLce",
+   "source": "panel",
+   "agree": 64,
+   "domain": 64,
+   "timeouts": 0,
+   "by_part": {
+    "seeded": "60/60",
+    "witness": "4/4",
+    "probe": "0/0"
+   },
+   "first_disagreement": null
+  },
+  {
+   "task": "survey_line_reconstruction",
+   "run": "anngWGr",
+   "source": "panel",
+   "agree": 63,
+   "domain": 64,
+   "timeouts": 0,
+   "by_part": {
+    "seeded": "60/60",
+    "witness": "3/4",
+    "probe": "0/0"
+   },
+   "first_disagreement": {
+    "part": "witness",
+    "expected": "<redacted>",
+    "actual": "9"
+   }
+  },
+  {
+   "task": "survey_line_reconstruction",
+   "run": "q3EGJpm",
+   "source": "panel",
+   "agree": 64,
+   "domain": 64,
+   "timeouts": 0,
+   "by_part": {
+    "seeded": "60/60",
+    "witness": "4/4",
+    "probe": "0/0"
+   },
+   "first_disagreement": null
+  },
+  {
+   "task": "survey_line_reconstruction",
+   "run": "uvsuh2s",
+   "source": "panel",
+   "agree": 64,
+   "domain": 64,
+   "timeouts": 0,
+   "by_part": {
+    "seeded": "60/60",
+    "witness": "4/4",
+    "probe": "0/0"
+   },
+   "first_disagreement": null
+  },
+  {
+   "task": "survey_line_reconstruction",
+   "run": "x7m44Vk",
+   "source": "panel",
+   "agree": 45,
+   "domain": 64,
+   "timeouts": 0,
+   "by_part": {
+    "seeded": "43/60",
+    "witness": "2/4",
+    "probe": "0/0"
+   },
+   "first_disagreement": {
+    "part": "seeded",
+    "expected": "<redacted>",
+    "actual": "16"
+   }
+  },
+  {
+   "task": "survey_line_reconstruction",
+   "run": "ZuFaWR3",
+   "source": "F4",
+   "agree": 64,
+   "domain": 64,
+   "timeouts": 0,
+   "by_part": {
+    "seeded": "60/60",
+    "witness": "4/4",
+    "probe": "0/0"
+   },
+   "first_disagreement": null
+  },
+  {
+   "task": "survey_line_reconstruction",
+   "run": "pCoDTeL",
+   "source": "F4",
+   "agree": 62,
+   "domain": 64,
+   "timeouts": 0,
+   "by_part": {
+    "seeded": "60/60",
+    "witness": "2/4",
+    "probe": "0/0"
+   },
+   "first_disagreement": {
+    "part": "witness",
+    "expected": "<redacted>",
+    "actual": "4"
+   }
+  },
+  {
+   "task": "survey_line_reconstruction",
+   "run": "pezGpUP",
+   "source": "F4",
+   "agree": 64,
+   "domain": 64,
+   "timeouts": 0,
+   "by_part": {
+    "seeded": "60/60",
+    "witness": "4/4",
+    "probe": "0/0"
+   },
+   "first_disagreement": null
+  }
+ ]
+}

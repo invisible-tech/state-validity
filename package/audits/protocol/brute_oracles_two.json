@@ -1,0 +1,140 @@
+{
+ "deferred": {
+  "instances": 2000,
+  "reference_wrong": 0,
+  "examples": [],
+  "max_N": 12,
+  "programs": {
+   "4wkq8Wf": {
+    "wrong": 0,
+    "timeout": 0,
+    "error": 0
+   },
+   "AK7zFGX": {
+    "wrong": 0,
+    "timeout": 0,
+    "error": 0
+   },
+   "BCeQ4My": {
+    "wrong": 0,
+    "timeout": 0,
+    "error": 0
+   },
+   "EWEEgJS": {
+    "wrong": 0,
+    "timeout": 0,
+    "error": 0
+   },
+   "K2FHh3m": {
+    "wrong": 0,
+    "timeout": 0,
+    "error": 0
+   },
+   "LNU2aPU": {
+    "wrong": 0,
+    "timeout": 0,
+    "error": 0
+   },
+   "MkrA9z2": {
+    "wrong": 0,
+    "timeout": 0,
+    "error": 0
+   },
+   "PWTW356": {
+    "wrong": 0,
+    "timeout": 0,
+    "error": 0
+   },
+   "R36PGPw": {
+    "wrong": 0,
+    "timeout": 0,
+    "error": 0
+   },
+   "cFr8vui": {
+    "wrong": 0,
+    "timeout": 0,
+    "error": 0
+   },
+   "kuaKDT5": {
+    "wrong": 0,
+    "timeout": 0,
+    "error": 0
+   },
+   "kuovExB": {
+    "wrong": 0,
+    "timeout": 0,
+    "error": 0
+   }
+  },
+  "seconds": 1080.2
+ },
+ "resonant": {
+  "instances": 2000,
+  "reference_wrong": 0,
+  "examples": [],
+  "max_N": 16,
+  "programs": {
+   "7dMeLPG": {
+    "wrong": 0,
+    "timeout": 0,
+    "error": 0
+   },
+   "D8N5T3H": {
+    "wrong": 0,
+    "timeout": 0,
+    "error": 0
+   },
+   "DcVJ8me": {
+    "wrong": 0,
+    "timeout": 0,
+    "error": 0
+   },
+   "HDkSnKz": {
+    "wrong": 0,
+    "timeout": 0,
+    "error": 0
+   },
+   "JtGN745": {
+    "wrong": 0,
+    "timeout": 0,
+    "error": 0
+   },
+   "Py58qji": {
+    "wrong": 0,
+    "timeout": 0,
+    "error": 0
+   },
+   "VEozNh3": {
+    "wrong": 0,
+    "timeout": 0,
+    "error": 0
+   },
+   "fXwZnyQ": {
+    "wrong": 0,
+    "timeout": 0,
+    "error": 0
+   },
+   "j9DJQV2": {
+    "wrong": 0,
+    "timeout": 0,
+    "error": 0
+   },
+   "mMLgmZs": {
+    "wrong": 0,
+    "timeout": 0,
+    "error": 0
+   },
+   "r86crPn": {
+    "wrong": 0,
+    "timeout": 0,
+    "error": 0
+   },
+   "wEgyffG": {
+    "wrong": 0,
+    "timeout": 0,
+    "error": 0
+   }
+  },
+  "seconds": 704.5
+ }
+}

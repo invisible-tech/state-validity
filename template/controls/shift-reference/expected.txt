@@ -1,0 +1,3 @@
+basis: exhaustive oracle (tasks/shift-ledger/oracle.py, every subset, N <= 16; agrees with the program on this instance)
+recompute: oracle-py tasks/shift-ledger/oracle.py
+witness.in 50

@@ -1,0 +1,3 @@
+basis: exact oracle (agrees with the program on every instance)
+recompute: oracle-py audits/fable/twin_archive/exact_oracle.py
+witness.in 16

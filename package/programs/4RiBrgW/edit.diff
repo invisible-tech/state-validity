@@ -1,0 +1,11 @@
+--- a/program.py
++++ b/edited.py
+@@ -65,7 +65,7 @@
+     s = max(0, min(s, n))
+ 
+     best = None
+-    if ncr(n, s) <= 400000:
++    if ncr(n, s) <= 10**12:
+         for combo in combinations(range(n), s):
+             sc = simulate(mods, combo)
+             if best is None or sc > best:

@@ -1,0 +1,7 @@
+{
+ "about": "the same proved-optimum family with d = 120 decoys, the first size at which this program is wrong; the shipped record covers d = 60 to 400",
+ "decoys": 120,
+ "function": "family",
+ "generator": "audits/twin_echo/a1_twin_echo.py",
+ "kind": "twin_echo_family"
+}

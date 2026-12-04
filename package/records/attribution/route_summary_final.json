@@ -1,0 +1,29 @@
+{
+ "cells": 86,
+ "state": 8,
+ "mechanism": {
+  "collision": 4,
+  "transition": 3,
+  "pruning": 1
+ },
+ "tier": {
+  "A": 6,
+  "B": 2
+ },
+ "route": {
+  "Fable": 1,
+  "Gemini": 4,
+  "Opus": 2,
+  "Sol": 1
+ },
+ "categories": {
+  "spec_io_contract": 25,
+  "no_solution": 3,
+  "other_semantic": 20,
+  "unresolved": 17,
+  "collision": 4,
+  "closure": 13,
+  "transition": 3,
+  "pruning": 1
+ }
+}

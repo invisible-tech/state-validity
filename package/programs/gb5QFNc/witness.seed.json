@@ -1,0 +1,7 @@
+{
+ "about": "the proved-optimum family of the paper's Twin Echo proof with d = 200 decoys; the shipped record covers d = 0 to 400",
+ "decoys": 200,
+ "function": "family",
+ "generator": "audits/twin_echo/a1_twin_echo.py",
+ "kind": "twin_echo_family"
+}

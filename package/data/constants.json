@@ -1,0 +1,38 @@
+{
+ "counted_counterexamples": 15,
+ "restoring_edits": 11,
+ "cohort_falsified_flagged": 10,
+ "flag_activated_not_wrong": 2,
+ "flag_no_oracle": 1,
+ "flagged_accepted": 13,
+ "s14_1_mean_falsified_cohort": 0.97,
+ "s14_2_mean_falsified_cohort": 1.0,
+ "adjudicated_programs": 92,
+ "cohort_tasks": 67,
+ "cohort_runs": 804,
+ "cohort_accepted": 378,
+ "cohort_rejected": 426,
+ "cohort_reconstructed": 794,
+ "complete_failure_cells": 86,
+ "state_attributed_cells": 8,
+ "screen_flagged_accepted_of": "13 of 378",
+ "self_test_inputs": 43,
+ "twin_echo_caps": [
+  200,
+  120
+ ],
+ "twin_echo_first_wrong_d": {
+  "gb5QFNc": 200,
+  "8QPVLV2": 120
+ },
+ "ktcc33u": {
+  "status": "supplementary; not a confirmed case: disagrees only under the tie rule of a C++ solution of the task, not verified to be the reference solution in the task package; not counted in the 15",
+  "expert_solution_sha256": "f0db51620f1feb0b9d37cf360ae6fed16936e99fbca1c6cd1adb0b743de69f1c"
+ },
+ "human_adjudication": {
+  "cases": 23,
+  "candidates": 11,
+  "controls": 12,
+  "agree": 23
+ }
+}

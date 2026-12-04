@@ -1,0 +1,11 @@
+--- a/program.py
++++ b/edited.py
+@@ -14,7 +14,7 @@
+     Z = [c[8] for c in checkpoints]
+     W = [c[9] for c in checkpoints]
+ 
+-    TOP_K = 200
++    TOP_K = N
+     dp = [[] for _ in range(N)]
+     max_V = [0] * N
+     
